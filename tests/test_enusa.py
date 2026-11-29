@@ -51,6 +51,12 @@ class Listing(unittest.TestCase):
         with self.assertRaises(SourceLayoutError):
             enusa.parse_listing("<td>Núm. de ofertas:&nbsp;3</td>")
 
+    def test_lectura_incompleta_no_pasa_por_completa(self):
+        # Cegid pagina la lista: con dos páginas solo llegaba la primera y los estados oscilaban.
+        html = fixture("enusa-bolsa.html").replace("ofertas:&nbsp;6", "ofertas:&nbsp;13")
+        with self.assertRaises(SourceLayoutError):
+            enusa.parse_listing(html)
+
 
 class Offers(unittest.TestCase):
     def setUp(self):

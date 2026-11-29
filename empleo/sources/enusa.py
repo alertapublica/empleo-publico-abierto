@@ -1,7 +1,7 @@
 """Enusa Industrias Avanzadas.
 
 Bolsa de trabajo de Cegid (Talent), con sesión de invitado: una petición a la página de entrada
-y un POST a `/servlet/login` con `_TYPE_LOGON=ANONYMOUS` devuelven una sola página con la lista
+y un POST a `/servlet/login` con `_TYPE_LOGON=ANONYMOUS` devuelven una página con la lista
 de procesos y, oculta, la descripción completa de cada uno.
 
 Un proceso con plazo de inscripción es una oferta. Uno sin plazo, porque ya publica el resultado
@@ -83,8 +83,9 @@ def parse_listing(html: str) -> list[dict]:
     if counter is None:
         raise SourceLayoutError("Enusa: no aparece «Núm. de ofertas» en la bolsa de trabajo")
     links = soup.select("tr.fuentecampo a[onclick^=visible_procesos]")
-    if int(counter.group(1)) and not links:
-        raise SourceLayoutError("Enusa: la bolsa declara ofertas pero no se lee ninguna fila")
+    # Con más de una página solo llega la primera, y el resto se daría por retirado: mejor fallar.
+    if len(links) < int(counter.group(1)):
+        raise SourceLayoutError(f"Enusa: la bolsa declara {counter.group(1)} ofertas y se leen {len(links)} filas")
     processes = []
     for link in links:
         match = re.search(r"visible_procesos\((\d+)\)", link["onclick"])
