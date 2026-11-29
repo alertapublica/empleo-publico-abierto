@@ -238,12 +238,16 @@ def _area_name(plain: str) -> bool:
             or plain in {_normalize(name) for name in CCAA})
 
 
+# Código de centro delante de la localidad: Navantia pone «FE - Ferrol» o «SF - San Fernando».
+_SITE_CODE = re.compile(r"^[A-Z]{2,3}\s*-\s*(?=\S)")
+
+
 def municipality_of(text: str | None) -> tuple[str, str] | None:
     """(código, comunidad) si el texto es un municipio sin ambigüedad: «Rubí», «Langreo (Asturias)»,
-    «Moncada, Valencia». Un nombre que es también provincia o comunidad («Sevilla») no cuenta."""
+    «Moncada, Valencia», «FE - Ferrol». Un nombre que es también provincia o comunidad («Sevilla») no cuenta."""
     if not text:
         return None
-    parts = re.split(r"\s*[(,]\s*", text.strip(), maxsplit=1)
+    parts = re.split(r"\s*[(,]\s*", _SITE_CODE.sub("", text.strip()), maxsplit=1)
     name, rest = _normalize(parts[0]), _normalize(parts[1]) if len(parts) > 1 else ""
     if not name or _area_name(name):
         return None

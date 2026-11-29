@@ -84,6 +84,17 @@ class CodigosINE(unittest.TestCase):
         self.assertIsNone(municipality_of("Villanueva"))   # no existe tal cual
         self.assertIsNone(municipality_of(None))
 
+    def test_codigo_de_centro_delante_de_la_localidad(self):  # Navantia, desde el 21/11
+        self.assertEqual(municipality_of("FE - Ferrol"), ("15036", "12"))
+        self.assertEqual(municipality_of("FE- Ferrol"), ("15036", "12"))
+        self.assertEqual(municipality_of("PR - Puerto Real"), ("11028", "01"))
+        self.assertEqual(municipality_of("SF - San Fernando"), ("11031", "01"))
+        self.assertIsNone(municipality_of("CA - Cádiz"))  # provincia: la resuelve la tabla de comunidades
+        self.assertEqual(region_of("FE - Ferrol"), "Galicia")
+        self.assertEqual(region_of("CA - Cádiz"), "Andalucía")
+        self.assertEqual(codes_of("Andalucía", "SF - San Fernando"),
+                         {"ccaa": "01", "provincia": "11", "municipio": "11031"})
+
     def test_pais_iso(self):
         cases = {"España": "ES", "México": "MX", "Perú": "PE", "Costa Rica": "CR", "Otros Países": None,
                  "Madrid": None, None: None}
