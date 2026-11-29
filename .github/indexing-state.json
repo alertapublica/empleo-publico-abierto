@@ -1,7 +1,72 @@
 {
- "dia": "2026-11-28",
- "enviados": 200,
+ "dia": "2026-11-29",
+ "enviados": 18,
  "urls": {
+  "https://alertapublica.es/ofertas/bsm-1356558055/": {
+   "acuse": "2026-11-29T09:30:39+00:00",
+   "huella": "b04ab0e785d06348b59a62e9fc98aeaf747677e1048ac04cbed0917ccfd0deb5",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/bsm-1367208655/": {
+   "acuse": "2026-11-29T09:30:39+00:00",
+   "huella": "27588543019de52f68b16108082e4045cec54906deeb7baf07f9a4f5f9690f34",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/bsm-1368200755/": {
+   "acuse": "2026-11-29T09:30:39+00:00",
+   "huella": "973a7899d14d0f430faa4e91d702fd02cf86ff332f9166126cb770655e7c0245",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/bsm-1373793455/": {
+   "acuse": "2026-11-29T09:30:39+00:00",
+   "huella": "5fe652e078a3b90607570d6e31700f1ffae54ad8f2d5a1c1a7018508f5b05481",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/bsm-1375747655/": {
+   "acuse": "2026-11-29T09:30:40+00:00",
+   "huella": "bb100857bd374f6ce79e6fad609d029dcbbf47d7b81aaa34074804d924752d63",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/bsm-1376768855/": {
+   "acuse": "2026-11-29T09:30:40+00:00",
+   "huella": "62f0f2f19a277f184b8b9fb19f51d4d65ddc94b36d7892c346b83911a841d250",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/bsm-1376774055/": {
+   "acuse": "2026-11-29T09:30:40+00:00",
+   "huella": "68989306b8e11288a0ff91f35fb5558cf1cb9f3bde76ab056eabf5988fca2df4",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/bsm-1377220955/": {
+   "acuse": "2026-11-29T09:30:40+00:00",
+   "huella": "1c43735c93c0286bcb2e43492476b5d60583e9d3225d755613af812fa2039253",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/bsm-1377371755/": {
+   "acuse": "2026-11-29T09:30:41+00:00",
+   "huella": "44857f6564b40ca86fd71ef7b9646ebcc1ecd90482c0a5d6c77c2aa1aab365cd",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/bsm-1377684155/": {
+   "acuse": "2026-11-29T09:30:41+00:00",
+   "huella": "611ac0c568506ed36b8a50151ca253faf6cf1fefacf69168ca4ccead5358960e",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/bsm-1377687555/": {
+   "acuse": "2026-11-29T09:30:41+00:00",
+   "huella": "52d9c42111badea8c953b9fe3cd1f4acee959780a9ae0c63856c687112c59bc9",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/bsm-1378044955/": {
+   "acuse": "2026-11-29T09:30:41+00:00",
+   "huella": "f1179687756cc9d10090d30d08cb2c2c46788b0cc2106e046bb1fd91a9c2a504",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/bsm-1378831355/": {
+   "acuse": "2026-11-29T09:30:41+00:00",
+   "huella": "a5aa4fcad5e064441a422b12133e3feea08d9d6582db0d93c30193b96170f300",
+   "tipo": "URL_UPDATED"
+  },
   "https://alertapublica.es/ofertas/correos-1413479333/": {
    "acuse": "2026-11-28T10:18:53+00:00",
    "huella": "203483e90ea07763c5e2ff27643f49669b2fe8f6afa37a72bed344d04dfbe398",
@@ -30,6 +95,31 @@
   "https://alertapublica.es/ofertas/enusa-878-ttofyd/": {
    "acuse": "2026-11-28T10:18:56+00:00",
    "huella": "39707d80f225b2d48362ee5dc1fe28d3926580cc83aa551986ed3cb71cefbe39",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/enusa-879-ttcyce/": {
+   "acuse": "2026-11-29T09:30:38+00:00",
+   "huella": "64a361734faa4b47616fedd80e6330312e37284eadff3ece1fbef6002f8603ac",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/enusa-885-admcte/": {
+   "acuse": "2026-11-29T09:30:38+00:00",
+   "huella": "e27aa802425fbf44411a6254ab3011eea2a2bf449e1e825036d6c4ae75eaed43",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/enusa-886-opemant/": {
+   "acuse": "2026-11-29T09:30:38+00:00",
+   "huella": "f0f677513984422042491d9dfc95d56d6c6a21ce112e9db4023975927b25a88d",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/gesplan-ftv-gestor-a-de-recursos-emergencias/": {
+   "acuse": "2026-11-29T09:30:39+00:00",
+   "huella": "de7fd22c55e377a4f67ee6a247c26ff3bcf2731490ad3dbdcee252292237269e",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/isdefe-2657/": {
+   "acuse": "2026-11-29T09:30:38+00:00",
+   "huella": "00a74b1493826eefd1d826081a7c9786d6e1acc85bc2265468256ee338ab56bb",
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/navantia-1377749655/": {
