@@ -4,7 +4,9 @@ Una página de WordPress por año (`/empleo-2026/`). Cada sección («Ofertas de
 Convocatoria Libre», «Bolsas… – Activas», «… – Promoción Interna», «… – Finalizadas») agrupa
 convocatorias en bloques desplegables, y cada una trae una tabla con fecha y descripción de
 cada documento publicado. El plazo no está en un campo: es una fila de texto («Se establece
-plazo de solicitudes hasta el 16 de Noviembre las 14:00 horas del 2026»).
+plazo de solicitudes hasta el 16 de Noviembre las 14:00 horas del 2026»); si lo amplían, otra fila
+(«… el nuevo plazo de presentación de solicitudes finalizará el día 23 de Noviembre de 2026 a las 14:00
+horas»), y la oferta vuelve a abrirse.
 
 Es oferta una convocatoria libre o bolsa activa cuyo plazo sigue abierto. La promoción
 interna no admite candidaturas externas: solo se anuncia. Del resto de convocatorias activas se
@@ -31,6 +33,12 @@ COMPANY = "Cetarsa"
 APPLICATION = re.compile(
     r"(?:plazo\s+de\s+solicitudes|ampliaci[óo]n\s+del\s+plazo)[^.]*?hasta\s+el\s+(\d{1,2})\s+de\s+"
     r"([A-Za-záéíóú]+)([^.]*?)(\d{4})", re.I)
+# Las ampliaciones dan la fecha en otra frase y con la hora detrás del año («… ha acordado ampliar el plazo
+# de presentación de solicitudes en cinco (5) días hábiles adicionales. En consecuencia, el nuevo plazo de
+# presentación de solicitudes finalizará el día 23 de Noviembre de 2026 a las 14:00 horas.»).
+EXTENSION = re.compile(
+    r"nuevo\s+plazo\s+de\s+presentaci[óo]n\s+de\s+solicitudes\s+finalizar[áa]\s+el\s+d[íi]a\s+(\d{1,2})\s+de\s+"
+    r"([A-Za-záéíóú]+)\s+de\s+(\d{4})((?:[^.]|\.(?=\d))*)", re.I)  # el punto de «14.00» no acaba la frase
 JOB = re.compile(r".*(?:Trabajo de|puestos? de)\s+(.+?)\s+en la Compañ", re.I)
 POSITIONS = re.compile(r"\((\d+)\)")
 ISO = re.compile(r"\d{4}-\d{2}-\d{2}")
@@ -49,6 +57,10 @@ def _deadline(rows: list[dict]) -> tuple[date | None, str | None]:
             found = spanish_date(day, month, year)
             if found:
                 days.append((found, clock(between)))
+        for day, month, year, after in EXTENSION.findall(row["text"]):
+            found = spanish_date(day, month, year)
+            if found:
+                days.append((found, clock(after)))
     return latest(days)
 
 

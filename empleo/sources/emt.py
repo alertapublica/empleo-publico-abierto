@@ -11,6 +11,8 @@ formulario de suscripción en la misma ficha (no se copia).
 Se leen todas las fichas de la lista (hoy, 17): si se filtrara por antigüedad, el motor daría por
 retirados procesos que la web sigue mostrando. Es oferta la que tiene el periodo de inscripción sin
 vencer; las demás son procesos, cuyos comunicados son sus documentos, con la fecha que trae su nombre.
+Un proceso está finalizado cuando EMT publica «Finalización convocatoria» o «Resolución definitiva
+convocatoria», aunque siga en la lista de activos.
 """
 from __future__ import annotations
 
@@ -32,6 +34,9 @@ COMPANY = "EMT Madrid"
 TRAILING_DAY = re.compile(r"\s*(\d{2})-(\d{2})-(\d{4})\s*$")
 PERIOD = re.compile(r"(\d{2})/(\d{2})/(\d{4})\s*-\s*(\d{2})/(\d{2})/(\d{4})")
 POSITIONS = re.compile(r"^Convocatoria (\d+) plazas?\b", re.I)
+# Documentos con los que EMT da la convocatoria por concluida («2. Finalización convocatoria 10-09-2026»,
+# «12. Resolución definitiva convocatoria 23-11-2026»). La lista de «activos» los conserva meses o años.
+FINAL = re.compile(r"^\d+\.\s*(?:Finalizaci[óo]n|Resoluci[óo]n definitiva) convocatoria\b", re.I)
 
 
 def _clean(text: str) -> str:
@@ -125,9 +130,17 @@ class EmtSource(Source):
         return OfferDetail(location="Madrid", sections=sections)
 
     def list_announcements(self, http: Client) -> list[Announcement]:
-        """Los documentos de las convocatorias con la inscripción cerrada, con la fecha de su nombre."""
+        """Los documentos de las convocatorias con la inscripción cerrada, con la fecha de su nombre.
+
+        Finalizada si publica un documento de cierre (FINAL) desde que empezó su periodo de inscripción:
+        EMT reutiliza páginas para convocatorias nuevas, y el cierre de la anterior no vale para la vigente."""
         return [
-            Announcement(date=d["date"], process=row["title"], title=d["label"], url=d["url"], process_url=row["url"])
+            Announcement(date=d["date"], process=row["title"], title=d["label"], url=d["url"], process_url=row["url"],
+                         state="finalizado" if self._finished(detail) else "curso")
             for row, detail in self._read(http) if not self._is_offer(detail)
             for d in detail["documents"]
         ]
+
+    @staticmethod
+    def _finished(detail: dict) -> bool:
+        return any(FINAL.match(d["label"]) and d["date"] >= detail["opens_on"] for d in detail["documents"])
