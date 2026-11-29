@@ -1,27 +1,7 @@
 {
- "cofivacasa": {
-  "desde": "2026-11-29T07:07:23+00:00",
-  "lecturas": 1,
-  "resultado": "error"
- },
  "emasesa": {
   "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 203,
-  "resultado": "error"
- },
- "iisgm": {
-  "desde": "2026-11-29T07:07:23+00:00",
-  "lecturas": 1,
-  "resultado": "error"
- },
- "sepi": {
-  "desde": "2026-11-29T07:07:23+00:00",
-  "lecturas": 1,
-  "resultado": "error"
- },
- "sepides": {
-  "desde": "2026-11-29T07:07:23+00:00",
-  "lecturas": 1,
+  "lecturas": 204,
   "resultado": "error"
  }
 }
