@@ -251,7 +251,10 @@ def head_url(html: str, base_url: str, path: str | None) -> str:
     if path is None:
         return html.replace(HEAD_URL + "\n", "")
     url = e(base_url + path)
-    return html.replace(HEAD_URL, f'''<link rel="canonical" href="{url}">
+    # En la portada, el nombre del sitio para los resultados de Google (en vez del dominio).
+    site_name = json_ld({"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME,
+                         "url": base_url}) if path == "" else ""
+    return html.replace(HEAD_URL, site_name + f'''<link rel="canonical" href="{url}">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{e(base_url)}assets/tarjeta.png">
 <meta property="og:image:width" content="1200">
@@ -293,6 +296,7 @@ def page(title: str, body: str, root: str, current: str = "", description: str =
 <link rel="stylesheet" href="{root}assets/estilos.css">
 <script src="{root}assets/tema.js"></script>
 <link rel="icon" href="{root}assets/icono.svg" type="image/svg+xml">
+<link rel="icon" href="{root}assets/icono-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="{root}assets/icono-180.png">
 <link rel="alternate" type="application/rss+xml" title="Todas las novedades" href="{root}feed.xml">
 {head}</head>
@@ -1923,6 +1927,7 @@ def build(data: Path, out: Path, base_url: str, now: datetime, checked_at: datet
     if out.exists():
         shutil.rmtree(out)
     shutil.copytree(ASSETS, out / "assets")
+    shutil.copy(ASSETS / "favicon.ico", out / "favicon.ico")  # Google y los navegadores lo buscan en la raíz
     write(out / ".nojekyll", "")
 
     def put(path: str, html: str) -> None:
