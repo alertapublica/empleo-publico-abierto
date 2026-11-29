@@ -247,7 +247,16 @@ def municipality_of(text: str | None) -> tuple[str, str] | None:
     «Moncada, Valencia», «FE - Ferrol». Un nombre que es también provincia o comunidad («Sevilla») no cuenta."""
     if not text:
         return None
-    parts = re.split(r"\s*[(,]\s*", _SITE_CODE.sub("", text.strip()), maxsplit=1)
+    text = text.strip()
+    # Primero el texto entero: «FOZ-CALANDA» es un municipio, no Calanda con un código delante.
+    found = _municipality(text)
+    if found is None and (bare := _SITE_CODE.sub("", text)) != text:
+        found = _municipality(bare)
+    return found
+
+
+def _municipality(text: str) -> tuple[str, str] | None:
+    parts = re.split(r"\s*[(,]\s*", text, maxsplit=1)
     name, rest = _normalize(parts[0]), _normalize(parts[1]) if len(parts) > 1 else ""
     if not name or _area_name(name):
         return None

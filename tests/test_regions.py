@@ -90,6 +90,8 @@ class CodigosINE(unittest.TestCase):
         self.assertEqual(municipality_of("PR - Puerto Real"), ("11028", "01"))
         self.assertEqual(municipality_of("SF - San Fernando"), ("11031", "01"))
         self.assertIsNone(municipality_of("CA - Cádiz"))  # provincia: la resuelve la tabla de comunidades
+        self.assertEqual(municipality_of("FOZ-CALANDA"), ("44107", "02"))  # el nombre entero va antes
+        self.assertEqual(municipality_of("OZA-CESURAS"), ("15902", "12"))
         self.assertEqual(region_of("FE - Ferrol"), "Galicia")
         self.assertEqual(region_of("CA - Cádiz"), "Andalucía")
         self.assertEqual(codes_of("Andalucía", "SF - San Fernando"),
