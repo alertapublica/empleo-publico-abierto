@@ -112,8 +112,12 @@ class Site(unittest.TestCase):
             self.assertIn('<meta property="og:title"', html)
             self.assertNotIn('name="robots"', html)
             self.assertNotIn(site.HEAD_URL, html)
-        for name in ("tarjeta.png", "icono-180.png", "icono.svg"):
+        for name in ("tarjeta.png", "icono-180.png", "icono-192.png", "icono.svg"):
             self.assertTrue((self.out / "assets" / name).exists(), name)
+        self.assertTrue((self.out / "favicon.ico").exists())
+        # Solo la portada declara el nombre del sitio.
+        self.assertIn('"@type": "WebSite"', self.read("index.html").split("</head>")[0])
+        self.assertNotIn('"WebSite"', self.read("organismos/index.html"))
         # La 404 no tiene dirección propia y no se ofrece a los buscadores.
         missing = self.read("404.html")
         self.assertIn('<meta name="robots" content="noindex">', missing)
@@ -211,7 +215,8 @@ class Site(unittest.TestCase):
     def test_los_ajustes_funcionan_con_la_politica_de_contenido(self):
         html = self.read("index.html")
         self.assertIn("script-src 'self'", html)
-        self.assertNotRegex(html, r"<script(?![^>]*src=)")
+        # Los bloques de datos (JSON-LD) no se ejecutan: la CSP no los toca.
+        self.assertNotRegex(html, r'<script(?![^>]*(src=|type="application/ld\+json"))')
         self.assertNotIn(" style=", html)
         for name in ("tema.js", "ajustes.js", "filtros.js", "guardadas.js", "estilos.css"):
             self.assertTrue((self.out / "assets" / name).exists(), name)
