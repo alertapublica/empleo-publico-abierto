@@ -325,7 +325,7 @@
  "1377856257": {
   "apply_url": "https://treballar.fgc.cat/talentcommunity/apply/1377856257/?locale=ca_ES",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-11-29T07:07:23+00:00",
   "code": null,
   "company": "Ferrocarrils de la Generalitat de Catalunya",
   "contract": "Durada determinada / Indefinit",
@@ -342,7 +342,7 @@
   "kind": null,
   "listed_deadline": "2026-11-28",
   "location": "Sant Boi",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -360,7 +360,7 @@
   ],
   "source": "fgc",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Operari/ària Especialitzat/ada d'Enclavaments",
   "url": "https://treballar.fgc.cat/job/Sant-Boi%C2%A0-Operari%C3%A0ria-Especialitzatada-d&apos;Enclavaments/1377856257/"
  },
