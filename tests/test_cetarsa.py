@@ -50,6 +50,30 @@ class Page(unittest.TestCase):
         # La hora de las bases (14:00) era del plazo anterior: la ampliación no la da.
         self.assertEqual(cetarsa._deadline(rows), (date(2026, 10, 28), None))
 
+    def test_ampliacion_con_el_nuevo_plazo_en_otra_frase(self):
+        # Texto real de Cetarsa (16/11/2026): sin leerlo, la oferta se cerró el 16/11 con el plazo abierto.
+        rows = [
+            {"date": "2026-10-30", "text": "Se establece plazo de solicitudes hasta el 16 de Noviembre las 14:00 horas "
+                                           "del 2026 en el Centro de Trabajo de CETARSA en Navalmoral"},
+            {"date": "2026-11-16", "text": "AMPLIACIÓN DEL PLAZO DE PRESENTACIÓN DE SOLICITUDES En relación con el proceso "
+             "selectivo para la cobertura de un puesto de trabajo de Operador/a Informática, en convocatoria libre, "
+             "convocado por CETARSA con fecha 30 de octubre de 2026, se informa que el Órgano de Selección ha acordado "
+             "ampliar el plazo de presentación de solicitudes en cinco (5) días hábiles adicionales. En consecuencia, "
+             "el nuevo plazo de presentación de solicitudes finalizará el día 23 de Noviembre de 2026 a las 14:00 "
+             "horas. Las candidaturas ya presentadas dentro del plazo inicialmente previsto conservarán plena validez."},
+        ]
+        self.assertEqual(cetarsa._deadline(rows), (date(2026, 11, 23), "14:00"))
+
+    def test_ampliacion_con_la_hora_con_punto(self):
+        rows = [{"date": "2026-11-16", "text": "el nuevo plazo de presentación de solicitudes finalizará el día 23 de "
+                                               "Noviembre de 2026 a las 14.00 horas. Las candidaturas ya presentadas"}]
+        self.assertEqual(cetarsa._deadline(rows), (date(2026, 11, 23), "14:00"))
+
+    def test_la_fecha_de_la_convocatoria_no_es_plazo(self):
+        rows = [{"date": "2026-11-16", "text": "convocado por CETARSA con fecha 30 de octubre de 2026, se informa que el "
+                                               "Órgano de Selección ha acordado ampliar el plazo"}]
+        self.assertEqual(cetarsa._deadline(rows), (None, None))
+
     def test_la_hora_va_con_el_dia(self):
         rows = [{"date": "2026-10-01", "text": "Se establece plazo de solicitudes hasta el 16 de Noviembre las 14:00 horas del 2026"}]
         self.assertEqual(cetarsa._deadline(rows), (date(2026, 11, 16), "14:00"))
