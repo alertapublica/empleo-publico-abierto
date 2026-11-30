@@ -33,5 +33,12 @@
   "at": "2026-11-29T07:07:23+00:00",
   "kind": "closed",
   "offer": "iisaragon:RRHH-26/051"
+ },
+ {
+  "after": "2026-12-07",
+  "at": "2026-11-30T08:07:26+00:00",
+  "before": "2026-12-12",
+  "kind": "deadline_changed",
+  "offer": "iisaragon:RRHH-26/052"
  }
 ]
