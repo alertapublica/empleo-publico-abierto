@@ -197,5 +197,72 @@
   "status": "open",
   "title": "Titulado/a Grado II. Personal de Apoyo a la Investigación. · “ESPACIO DE DATOS”",
   "url": "https://empleo.fundacionbiomedica.es/ofertastrabajo/inscripciones/317"
+ },
+ "318": {
+  "apply_url": "https://empleo.fundacionbiomedica.es/ofertastrabajo/inscripciones/318",
+  "category": null,
+  "closed_at": null,
+  "code": "27/26",
+  "company": "Fundación Pública Galega de Investigación Biomédica Galicia Sur",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-11",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-11-30T12:37:23+00:00",
+  "id": "galiciasur:318",
+  "kind": null,
+  "listed_deadline": "2026-12-11",
+  "location": "Galicia",
+  "missed_runs": 0,
+  "opens_on": "2026-11-30",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 1,
+  "positions": null,
+  "published_on": null,
+  "ref": "318",
+  "region": "Galicia",
+  "sections": [
+   {
+    "html": "<p>- 1.1.3.- Investigador/a R2- B</p><p>- Titulación requerida: Doctorado en Medicina Nuclear</p><p>- LÍNEA DE INVESTIGACIÓN: \"INVESTIGACIÓN TRASLACIONAL EN BIOMARCADORES EN ONCOLOGÍA DIGESTIVA\"</p>",
+    "level": 2,
+    "title": "Oferta de empleo (REF: 27/26)"
+   },
+   {
+    "html": "<p>- Hasta fin de proyecto/financiamiento.</p>",
+    "level": 2,
+    "title": "Condiciones/Duración"
+   },
+   {
+    "html": "<p>Titulación requerida: Doctorado en Medicina Nuclear</p>\n<p>* Las ofertas que no cumplan con todos los requisitos imprescindibles quedarán automáticamente descartadas.</p>",
+    "level": 2,
+    "title": "Requisitos imprescindibles"
+   },
+   {
+    "html": "<p>- Formación complementaria relacionada con las funciones del puesto: (5 puntos ).</p><p>- Formación en investigación clínica: Buenas prácticas clínicas y diseño de estudios observacionales: (5 puntos ).</p><p>- Manejo de los software estadísticos y de análisis genéticos: ( 5 puntos ).</p><p>- Conocimiento del idioma inglés: Nivel ( B1: 5 puntos ); ( &gt; B2: 10 puntos ).</p><p>- Experiencia en tecnología de desarrollo de biomarcadores séricos para el diagnóstico precoz en neoplasias malignas:     ( 0-2 años: 10 puntos , &gt; 2 años: 20 puntos ).</p><p>- Participación en proyectos con financiación competitiva. ( 1 - 5 proyectos: 10 puntos ; &gt; 5 proyectos: 20 puntos )</p><p>- Publicación en revistas indexadas como primer autor/a o autor/a de correspondencia ( 2 puntos por artículo publicado hasta un máximo de 20 puntos ).</p><p>* Ver bases de la oferta para más información</p>",
+    "level": 2,
+    "title": "Requisitos valorables"
+   },
+   {
+    "html": "<p>- Contrato indefinido para actividades científico-técnicas a jornada completa.</p><p>- Duración: Hasta fin del proyecto/financiamiento.</p><p>−Jornada: 37,5 h. semanales de lunes a viernes.</p><p>−Salario bruto anual: 34.040,47 € Bruto anual, incluidas pagas extras.</p><p>−Centro de trabajo: Complejo Hospitalario Universitario de Ourense.</p><p>La persona contratada se encargará de realizar las siguientes tareas/funciones:</p><p>− Participación en el desarrollo de la línea de investigación..</p><p>-- Gestión de proyectos de investigación.</p><p>-  Búsqueda de financiación para proyectos de investigación.</p>",
+    "level": 2,
+    "title": "Más información"
+   },
+   {
+    "html": "<p><a href=\"https://empleo.fundacionbiomedica.es/file/ofertatrabajo/318/bases-oferta.pdf\">Bases de la oferta</a></p>",
+    "level": 2,
+    "title": "Documentación"
+   }
+  ],
+  "source": "galiciasur",
+  "source_title": "1.1.3.- Investigador/a R2- B (REF: 27/26)",
+  "status": "open",
+  "title": "1.1.3.- Investigador/a R2- B · \"INVESTIGACIÓN TRASLACIONAL EN BIOMARCADORES EN ONCOLOGÍA DIGESTIVA\"",
+  "url": "https://empleo.fundacionbiomedica.es/ofertastrabajo/inscripciones/318"
  }
 }
