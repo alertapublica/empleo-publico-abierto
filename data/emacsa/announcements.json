@@ -260,6 +260,24 @@
   "url": "https://cuestionarios.emacsa.es/convocatoria/18",
   "via": "otro"
  },
+ "emacsa:7f3317fba3c4": {
+  "access": null,
+  "apply_url": null,
+  "contract": null,
+  "date": "2026-11-30",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-11-30T13:37:27+00:00",
+  "location": null,
+  "process": "Titulado/a de Grado Medio del área de operaciones",
+  "process_url": "https://cuestionarios.emacsa.es/convocatoria/18",
+  "source": "emacsa",
+  "state": "curso",
+  "system": null,
+  "title": "Publicación de plantillas de respuestas provisionales primer ejercicio (teórico) de la fase de oposición",
+  "url": "https://cuestionarios.emacsa.es/convocatoria/18",
+  "via": "otro"
+ },
  "emacsa:93ada0d3bd21": {
   "access": null,
   "apply_url": null,

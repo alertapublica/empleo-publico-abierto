@@ -11286,7 +11286,7 @@
  "3370101": {
   "apply_url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3370101",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-11-30T13:37:27+00:00",
   "code": "28977",
   "company": "Ineco",
   "contract": null,
@@ -11303,7 +11303,7 @@
   "kind": null,
   "listed_deadline": null,
   "location": "Madrid",
-  "missed_runs": 2,
+  "missed_runs": 3,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -11341,7 +11341,7 @@
   ],
   "source": "ineco",
   "source_title": "28977 - Técnico/a de contratación",
-  "status": "open",
+  "status": "closed",
   "title": "Técnico/a de contratación",
   "url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3370101"
  },

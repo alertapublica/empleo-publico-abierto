@@ -15306,11 +15306,11 @@
  "58407": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58407",
   "category": "Específica",
-  "closed_at": "2026-11-24T05:07:24+00:00",
+  "closed_at": null,
   "code": "58407",
   "company": "Tragsatec",
   "contract": null,
-  "deadline": "2026-11-23",
+  "deadline": "2026-12-09",
   "deadline_time": null,
   "department": "Valladolid",
   "detail_ok": true,
@@ -15319,9 +15319,9 @@
   "first_seen": "2026-11-06T23:24:02+00:00",
   "id": "tragsa:58407",
   "kind": "temporal",
-  "listed_deadline": "2026-11-23",
+  "listed_deadline": "2026-12-09",
   "location": "Salamanca",
-  "missed_runs": 1,
+  "missed_runs": 0,
   "opens_on": "2026-10-30",
   "parent_ref": null,
   "place": "Salamanca",
@@ -15332,7 +15332,7 @@
   "region": "Castilla y León",
   "sections": [
    {
-    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 2 Veterinarios/as para dar apoyo en la Vigilancia, Prevención, Control y Erradicación de enfermedades en Salamanca.<br/><br/>En relación al proceso publicado el pasado 30/10/2026 se amplía el plazo de recepción de candidaturas desde el 19/11/2026 hasta el 23/11/2026 a las 23:59 (hora peninsular).</p>",
+    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 2 Veterinarios/as_Vigilancia, Prevención, Control y Erradicación de enfermedades (Salamanca) en Salamanca. Habiendo quedado pendientes de cubrir 1 posición, se amplía el plazo del 30/11/2026 hasta el 09/12/2026 a las 23:59 (hora peninsular).</p>",
     "level": 2,
     "title": "Proyecto/ Motivo contratación"
    },
@@ -15399,7 +15399,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "closed",
+  "status": "open",
   "title": "Veterinarios/as_Vigilancia, Prevención, Control y Erradicación de enfermedades (Salamanca)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58407"
  },
@@ -42405,6 +42405,103 @@
   "status": "open",
   "title": "Técnico/a de Apoyo - Mantenimiento Animalario (Murcia)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58884"
+ },
+ "58886": {
+  "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58886",
+  "category": "Específica",
+  "closed_at": null,
+  "code": "58886",
+  "company": "Tragsatec",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-16",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": "Sist.Inf. Gest.Doc.y Consult.",
+  "detail_ok": true,
+  "detail_version": 3,
+  "family": "Técnicos Titulados",
+  "first_seen": "2026-11-30T13:37:27+00:00",
+  "id": "tragsa:58886",
+  "kind": "temporal",
+  "listed_deadline": "2026-12-16",
+  "location": "Comunidad de Madrid",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": "Madrid",
+  "portal_tries": 1,
+  "positions": 1,
+  "published_on": "2026-11-30",
+  "ref": "58886",
+  "region": "Comunidad de Madrid",
+  "sections": [
+   {
+    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 1 Analista Programador/a .NET -  Digitalización para un importante proyecto de la Administración Pública en la Comunidad de Madrid.</p>",
+    "level": 2,
+    "title": "Proyecto/ Motivo contratación"
+   },
+   {
+    "html": "<ul><li>Comunidad de Madrid</li></ul>",
+    "level": 2,
+    "title": "Lugar de Trabajo"
+   },
+   {
+    "html": "<ul><li>Análisis y desarrollo de aplicativos web, escritorio y servicios de Windows en .NET</li><li>Diseño, desarrollo y documentación de nuevas funcionalidades y módulos de la solución</li><li>Desarrollo de los test unitarios</li><li>Gestión de bases de datos SQL y NoSQL</li><li>Mantenimiento del sistema</li></ul>",
+    "level": 2,
+    "title": "Funciones y Tareas"
+   },
+   {
+    "html": "<p>El cumplimiento de los requisitos y/o méritos deberá justificarse mediante la realización de pruebas de valoración y/o adjuntando la documentación necesaria en el apartado “Anexos” del cuestionario de inscripción. El Grupo Tragsa se reserva la facultad de solicitar en cualquier momento del proceso los documentos acreditativos de los datos consignados en la solicitud, así como de requerir la ampliación de la información contenida en el curriculum vitae, siempre que esta sea necesaria para la acreditación de los requisitos y/o méritos detallados en la vacante ofertada.</p>FormaciónTitulación<ul><li>Poseer la titulación oficial de Licenciatura, Ingeniería, Arquitectura, Grado + Máster Oficial,  Diplomatura, Ingeniería Técnica, Arquitectura Técnica o Grado (nivel 2 o 3 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades) o conocimientos y/o experiencia (con contrato laboral, académica o ambas) consolidada y acreditada en el ejercicio de la actividad profesional que ejerza en la empresa y reconocida por ésta.</li></ul>Experiencia Previa<ul><li>Al menos 2 años de experiencia con contrato laboral en desarrollo en tecnología .NET 6.0 o superior</li><li>Al menos 1 año de experiencia con contrato laboral en uso y gestión de Internet Information Services (IIS)</li><li>Al menos 1 año de experiencia con contrato laboral en uso de BBDD SQLServer y lenguaje SQL</li><li>Al menos 1 año de experiencia con contrato laboral en las siguientes tecnologías: WebAPIs de ASP.NET, servicios de Windows y aplicativos de escritorio con WPF</li><li>Al menos 1 año de experiencia con contrato laboral en API’s de LLM</li></ul>",
+    "level": 2,
+    "title": "Requisitos Específicos"
+   },
+   {
+    "html": "Titulación<ul><li>Poseer la titulación oficial de Licenciatura, Ingeniería, Arquitectura, Grado + Máster Oficial,  Diplomatura, Ingeniería Técnica, Arquitectura Técnica o Grado (nivel 2 o 3 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades) o conocimientos y/o experiencia (con contrato laboral, académica o ambas) consolidada y acreditada en el ejercicio de la actividad profesional que ejerza en la empresa y reconocida por ésta.</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Poseer la titulación oficial de Licenciatura, Ingeniería, Arquitectura, Grado + Máster Oficial,  Diplomatura, Ingeniería Técnica, Arquitectura Técnica o Grado (nivel 2 o 3 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades) o conocimientos y/o experiencia (con contrato laboral, académica o ambas) consolidada y acreditada en el ejercicio de la actividad profesional que ejerza en la empresa y reconocida por ésta.</li></ul>",
+    "level": 3,
+    "title": "Titulación"
+   },
+   {
+    "html": "<ul><li>Al menos 2 años de experiencia con contrato laboral en desarrollo en tecnología .NET 6.0 o superior</li><li>Al menos 1 año de experiencia con contrato laboral en uso y gestión de Internet Information Services (IIS)</li><li>Al menos 1 año de experiencia con contrato laboral en uso de BBDD SQLServer y lenguaje SQL</li><li>Al menos 1 año de experiencia con contrato laboral en las siguientes tecnologías: WebAPIs de ASP.NET, servicios de Windows y aplicativos de escritorio con WPF</li><li>Al menos 1 año de experiencia con contrato laboral en API’s de LLM</li></ul>",
+    "level": 3,
+    "title": "Experiencia Previa"
+   },
+   {
+    "html": "FormaciónFormación Complementaria<ul><li>Certificación en ANGULAR</li></ul>Experiencia Previa<ul><li>Desde 1 año Hasta 3 años de experiencia en Arquitectura Hexagonal (de puertos y adaptadores) (experiencia con contrato laboral, se comprobará en la prueba oral técnica)</li><li>Desde 1 año Hasta 3 años de experiencia en Desarrollo con bases de datos NoSQL, (experiencia con contrato laboral)</li><li>Desde 1 año Hasta 3 años de experiencia en Sistemas distribuidos y sistemas de mensajería asíncrona, (experiencia con contrato laboral, se comprobará en la prueba oral técnica)</li><li>Desde 1 año Hasta 3 años de experiencia en Uso de gRPC, (experiencia con contrato laboral, se comprobará en la prueba oral técnica)</li><li>Desde 1 año Hasta 3 años de experiencia en Testing de aplicaciones, (experiencia con contrato laboral)</li></ul>",
+    "level": 2,
+    "title": "Méritos (Valorables)"
+   },
+   {
+    "html": "Formación Complementaria<ul><li>Certificación en ANGULAR</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Certificación en ANGULAR</li></ul>",
+    "level": 3,
+    "title": "Formación Complementaria"
+   },
+   {
+    "html": "<ul><li>Desde 1 año Hasta 3 años de experiencia en Arquitectura Hexagonal (de puertos y adaptadores) (experiencia con contrato laboral, se comprobará en la prueba oral técnica)</li><li>Desde 1 año Hasta 3 años de experiencia en Desarrollo con bases de datos NoSQL, (experiencia con contrato laboral)</li><li>Desde 1 año Hasta 3 años de experiencia en Sistemas distribuidos y sistemas de mensajería asíncrona, (experiencia con contrato laboral, se comprobará en la prueba oral técnica)</li><li>Desde 1 año Hasta 3 años de experiencia en Uso de gRPC, (experiencia con contrato laboral, se comprobará en la prueba oral técnica)</li><li>Desde 1 año Hasta 3 años de experiencia en Testing de aplicaciones, (experiencia con contrato laboral)</li></ul>",
+    "level": 3,
+    "title": "Experiencia Previa"
+   },
+   {
+    "html": "<ul><li>Se ofrece:<br/><br/>- Contrato de duración determinada cuya tipología y duración será en función del proyecto destino según las modalidades recogidas en la legislación laboral vigente.<br/><br/>- Jornada completa de 37,5 horas.<br/><br/>- Flexibilidad horaria. <br/><br/>- Posibilidad de hasta un 50% de la jornada de trabajo a distancia por ahorro energético a determinar por la empresa<br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 30/11/2026 hasta el 16/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "level": 2,
+    "title": "Observaciones"
+   }
+  ],
+  "source": "tragsa",
+  "source_title": null,
+  "status": "open",
+  "title": "Analista Programador/a .NET - Digitalización (Madrid)",
+  "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTI&jobid=58886"
  },
  "58889": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58889",
