@@ -503,6 +503,24 @@
   "url": "https://convocatorias.rtve.es/Documentos/convocatoria-9/listados/TESE_BD_Listado-Candidaturas-Admitidas-Definitivo_PUBLICO.pdf",
   "via": "bolsa"
  },
+ "rtve:85cd8426e8e8": {
+  "access": "libre",
+  "apply_url": null,
+  "contract": "indefinido",
+  "date": "2026-11-30",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-11-30T13:07:25+00:00",
+  "location": null,
+  "process": "Convocatoria 1/2022 · Mecánica de equipo e instalaciones · Proceso Libre",
+  "process_url": "https://convocatorias.rtve.es/",
+  "source": "rtve",
+  "state": "curso",
+  "system": "concurso-oposicion",
+  "title": "Adjudicación bolsa de reserva",
+  "url": "https://convocatorias.rtve.es/Documentos/convocatoria-1/listados/MEINS_P3_Adjudicaci%C3%B3n-bolsa-de-reserva_PUBLICO.pdf",
+  "via": "otro"
+ },
  "rtve:99cecb2bc443": {
   "access": "libre",
   "apply_url": null,
@@ -880,6 +898,24 @@
   "title": "Listado Rectificativo Candidaturas Admitidas Definitivo",
   "url": "https://convocatorias.rtve.es/Documentos/convocatoria-9/listados/TESE_BD_Listado-Rectificativo-Candidaturas-Admitidas-Definitivo_PUBLICO.pdf",
   "via": "bolsa"
+ },
+ "rtve:f248c707fd6f": {
+  "access": "libre",
+  "apply_url": null,
+  "contract": "indefinido",
+  "date": "2026-11-30",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-11-30T13:07:25+00:00",
+  "location": null,
+  "process": "Convocatoria 1/2022 · Diseño gráfico · Proceso Libre",
+  "process_url": "https://convocatorias.rtve.es/",
+  "source": "rtve",
+  "state": "curso",
+  "system": "concurso-oposicion",
+  "title": "Adjudicación bolsa de reserva 03",
+  "url": "https://convocatorias.rtve.es/Documentos/convocatoria-1/listados/DGRAF_P3_Adjudicaci%C3%B3n-bolsa-de-reserva-03_PUBLICO.pdf",
+  "via": "otro"
  },
  "rtve:f5abc9d326b3": {
   "access": null,
