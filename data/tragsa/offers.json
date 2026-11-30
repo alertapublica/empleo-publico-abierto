@@ -22940,11 +22940,11 @@
  "58544": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58544",
   "category": "Específica",
-  "closed_at": "2026-11-28T07:07:23+00:00",
+  "closed_at": null,
   "code": "58544",
   "company": "Tragsatec",
   "contract": null,
-  "deadline": "2026-11-27",
+  "deadline": "2026-12-04",
   "deadline_time": null,
   "department": "Pesca y Asuntos Marítimos",
   "detail_ok": true,
@@ -22953,9 +22953,9 @@
   "first_seen": "2026-11-06T23:24:02+00:00",
   "id": "tragsa:58544",
   "kind": "temporal",
-  "listed_deadline": "2026-11-27",
+  "listed_deadline": "2026-12-04",
   "location": "Embarcado/a en Buque Oceanográfico",
-  "missed_runs": 1,
+  "missed_runs": 0,
   "opens_on": "2026-10-30",
   "parent_ref": null,
   "place": null,
@@ -22966,7 +22966,7 @@
   "region": "Sin ubicación",
   "sections": [
    {
-    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 1 Primer/a Oficial/a de Máquinas en Buque Oceanográfico<br/><br/>En relación al proceso publicado el pasado 16/11/2026 se amplía el plazo de recepción de candidaturas desde el 24/11/2026 hasta el 27/11/2026 a las 23:59 (hora peninsular).</p>",
+    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 1 Primer/a Oficial/a de Máquinas en Buque Oceanográfico<br/><br/>En relación al proceso publicado el pasado 24/11/2026 se amplía el plazo de recepción de candidaturas desde el 30/11/2026 hasta el 04/12/2026 a las 23:59 (hora peninsular).</p>",
     "level": 2,
     "title": "Proyecto/ Motivo contratación"
    },
@@ -23031,14 +23031,14 @@
     "title": "Experiencia Previa"
    },
    {
-    "html": "<ul><li>Se ofrece: <br/><br/>- Contrato de duración determinada por sustitución con una duración estimada de 2 meses, en función del hecho causante.<br/><br/>- Jornada completa. <br/><br/>En relación al proceso publicado el pasado 16/11/2026 se amplía el plazo de recepción de candidaturas desde el 24/11/2026 hasta el 27/11/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "html": "<ul><li>Se ofrece: <br/><br/>- Contrato de duración determinada por sustitución con una duración estimada de 2 meses, en función del hecho causante.<br/><br/>- Jornada completa. <br/><br/>En relación al proceso publicado el pasado 24/11/2026 se amplía el plazo de recepción de candidaturas desde el 30/11/2026 hasta el 04/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
     "level": 2,
     "title": "Observaciones"
    }
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "closed",
+  "status": "open",
   "title": "Primer/a Oficial/a de Máquinas (Buque Oceanográfico)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58544"
  },
@@ -43197,6 +43197,108 @@
   "title": "Arquitecto/a Técnico/a o Graduado/a en Ingeniería de la Edificación - Redacción de proyectos y estudios de seguridad y salud (Sevilla)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58932"
  },
+ "58935": {
+  "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58935",
+  "category": "Específica",
+  "closed_at": null,
+  "code": "58935",
+  "company": "Tragsa",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-17",
+  "deadline_rule": null,
+  "deadline_time": "23:59",
+  "department": "Segovia",
+  "detail_ok": true,
+  "detail_version": 3,
+  "family": "Apoyo Administrativo",
+  "first_seen": "2026-11-30T10:37:24+00:00",
+  "id": "tragsa:58935",
+  "kind": "temporal",
+  "listed_deadline": "2026-12-16",
+  "location": "Segovia",
+  "missed_runs": 0,
+  "opens_on": "2026-11-30",
+  "parent_ref": null,
+  "place": "Segovia",
+  "portal_tries": 1,
+  "positions": 2,
+  "published_on": "2026-11-30",
+  "ref": "58935",
+  "region": "Castilla y León",
+  "sections": [
+   {
+    "html": "<p>Empresa de Transformación Agraria, S.A., S.M.E., M.P., empresa matriz del GRUPO TRAGSA, especializada en trabajos relacionados con el desarrollo del medio rural y conservación de la naturaleza, busca incorporar 2 Administrativos/as para dar Apoyo a Gerencia en Segovia.</p>",
+    "level": 2,
+    "title": "Proyecto/ Motivo contratación"
+   },
+   {
+    "html": "<ul><li>Segovia<br/>Dirección: CL BOMBEROS, 10 - LOCAL - 40003 SEGOVIA.</li></ul>",
+    "level": 2,
+    "title": "Lugar de Trabajo"
+   },
+   {
+    "html": "<ul><li>Dar apoyo en tareas elementales de trabajo de oficina. Archivo de documentación física y digital, Gestión documental, fotocopias, atención telefónica y presencial.</li><li>Dar apoyo en captura de datos de actividad en aplicaciones informáticas de la Empresa (SIDO-2; Peoplesoft)</li><li>Manejo entorno People Soft Administración.</li></ul>",
+    "level": 2,
+    "title": "Funciones y Tareas"
+   },
+   {
+    "html": "<p>El cumplimiento de los requisitos y/o méritos deberá justificarse mediante la realización de pruebas de valoración y/o adjuntando la documentación necesaria en el apartado “Anexos” del cuestionario de inscripción. El Grupo Tragsa se reserva la facultad de solicitar en cualquier momento del proceso los documentos acreditativos de los datos consignados en la solicitud, así como de requerir la ampliación de la información contenida en el curriculum vitae, siempre que esta sea necesaria para la acreditación de los requisitos y/o méritos detallados en la vacante ofertada.</p>FormaciónTitulación<ul><li>Poseer la titulación de  ESO, EGB, Graduado Escolar o Bachiller (BUP/COU) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades)</li></ul>Formación Complementaria<ul><li>en la especialidad administrativa (incluida ofimática) de al menos 120hs</li></ul>",
+    "level": 2,
+    "title": "Requisitos Específicos"
+   },
+   {
+    "html": "Titulación<ul><li>Poseer la titulación de  ESO, EGB, Graduado Escolar o Bachiller (BUP/COU) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades)</li></ul>Formación Complementaria<ul><li>en la especialidad administrativa (incluida ofimática) de al menos 120hs</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Poseer la titulación de  ESO, EGB, Graduado Escolar o Bachiller (BUP/COU) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades)</li></ul>",
+    "level": 3,
+    "title": "Titulación"
+   },
+   {
+    "html": "<ul><li>en la especialidad administrativa (incluida ofimática) de al menos 120hs</li></ul>",
+    "level": 3,
+    "title": "Formación Complementaria"
+   },
+   {
+    "html": "FormaciónFormación Complementaria<ul><li>al menos 2000 horas en la rama administrativa</li></ul>Experiencia Previa<ul><li>Desde 1 día Hasta 1 año de experiencia en manejo de aplicaciones de base de datos (acreditable a través de experiencia con contrato laboral o académica a través de contrato laboral/vida laboral/anexo de prácticas + CV)</li></ul>Otros Factores Meritorios<ul><li>Carnet de conducir tipo B válido en España y en vigor</li></ul>",
+    "level": 2,
+    "title": "Méritos (Valorables)"
+   },
+   {
+    "html": "Formación Complementaria<ul><li>al menos 2000 horas en la rama administrativa</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>al menos 2000 horas en la rama administrativa</li></ul>",
+    "level": 3,
+    "title": "Formación Complementaria"
+   },
+   {
+    "html": "<ul><li>Desde 1 día Hasta 1 año de experiencia en manejo de aplicaciones de base de datos (acreditable a través de experiencia con contrato laboral o académica a través de contrato laboral/vida laboral/anexo de prácticas + CV)</li></ul>",
+    "level": 3,
+    "title": "Experiencia Previa"
+   },
+   {
+    "html": "<ul><li>Carnet de conducir tipo B válido en España y en vigor</li></ul>",
+    "level": 3,
+    "title": "Otros Factores Meritorios"
+   },
+   {
+    "html": "<ul><li>El plazo de recepción de candidaturas estará abierto desde hoy día 30/11/2026 hasta el próximo 17/12/2026 a las 23:59 (hora peninsular).<br/><br/>Se ofrece contrato de duración determinada estimada de 6 meses con posibilidad de prórroga por otros 6 meses, si procede.<br/><br/>Jornada completa<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "level": 2,
+    "title": "Observaciones"
+   }
+  ],
+  "source": "tragsa",
+  "source_title": null,
+  "status": "open",
+  "title": "Administrativo/a_ Apoyo Gerencia (Segovia)",
+  "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58935"
+ },
  "58941": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58941",
   "category": "Específica",
@@ -43400,6 +43502,108 @@
   "status": "open",
   "title": "Ingeniero/a Técnico/a o Graduado/a - Registro de Seguridad de Presas (Madrid)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58959"
+ },
+ "58961": {
+  "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58961",
+  "category": "Específica",
+  "closed_at": null,
+  "code": "58961",
+  "company": "Tragsatec",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-14",
+  "deadline_rule": null,
+  "deadline_time": "23:59",
+  "department": "Valencia",
+  "detail_ok": true,
+  "detail_version": 3,
+  "family": "Técnicos Titulados",
+  "first_seen": "2026-11-30T10:37:24+00:00",
+  "id": "tragsa:58961",
+  "kind": "temporal",
+  "listed_deadline": "2026-12-14",
+  "location": "València/Valencia",
+  "missed_runs": 0,
+  "opens_on": "2026-11-30",
+  "parent_ref": null,
+  "place": "Valencia",
+  "portal_tries": 1,
+  "positions": 1,
+  "published_on": "2026-11-30",
+  "ref": "58961",
+  "region": "Comunitat Valenciana",
+  "sections": [
+   {
+    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 1 Veterinario/a - Apoyo Sanidad Animal (Valencia)</p>",
+    "level": 2,
+    "title": "Proyecto/ Motivo contratación"
+   },
+   {
+    "html": "<ul><li>València/Valencia</li></ul>",
+    "level": 2,
+    "title": "Lugar de Trabajo"
+   },
+   {
+    "html": "<ul><li>Extracción sangre en porcino, tanto de yugular como en rabo para detección de EVP, PPC, PPA y enfermedad de Aujeszky.</li><li>Visitas inspección y encuestas en las explotaciones.</li><li>Sacrificio mediante T-61 de ovino / caprino / porcino / aves / conejo</li><li>Extracción de sangre en ovino/caprino/bovino/Équidos</li><li>Toma de muestras de ganglios mamarios</li><li>Manejo del contenedor AED WM 1 de gas CO2  necesario para el sacrificio de aves</li><li>Limpieza y desinfección de equipos</li><li>Visitas de inspección de bienestar animal en explotaciones, revisión técnica de centros de experimentación animal y parques zoológicos conforme a los protocolos y programas oficiales establecidos;</li><li>actuaciones relacionadas con explotaciones o instalaciones clandestinas o no registradas</li><li>Colocación de transpondedor (microchip) en animales (aves, ru, eq, perros, gatos,….)</li></ul>",
+    "level": 2,
+    "title": "Funciones y Tareas"
+   },
+   {
+    "html": "<p>El cumplimiento de los requisitos y/o méritos deberá justificarse mediante la realización de pruebas de valoración y/o adjuntando la documentación necesaria en el apartado “Anexos” del cuestionario de inscripción. El Grupo Tragsa se reserva la facultad de solicitar en cualquier momento del proceso los documentos acreditativos de los datos consignados en la solicitud, así como de requerir la ampliación de la información contenida en el curriculum vitae, siempre que esta sea necesaria para la acreditación de los requisitos y/o méritos detallados en la vacante ofertada.</p>FormaciónTitulación<ul><li>Posees la titulación de Licenciatura o Grado universitario en Veterinaria (nivel 3 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades).</li></ul>Otros Requisitos Imprescindibles<ul><li>Carnet de conducir B válido en España y en vigor</li></ul>",
+    "level": 2,
+    "title": "Requisitos Específicos"
+   },
+   {
+    "html": "Titulación<ul><li>Posees la titulación de Licenciatura o Grado universitario en Veterinaria (nivel 3 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades).</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Posees la titulación de Licenciatura o Grado universitario en Veterinaria (nivel 3 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades).</li></ul>",
+    "level": 3,
+    "title": "Titulación"
+   },
+   {
+    "html": "<ul><li>Carnet de conducir B válido en España y en vigor</li></ul>",
+    "level": 3,
+    "title": "Otros Requisitos Imprescindibles"
+   },
+   {
+    "html": "FormaciónFormación Complementaria<ul><li>Formación y/o diploma relacionado con la Biología de al menos 20h</li></ul>Experiencia Previa<ul><li>Desde 1 año Hasta 3 años de experiencia en saneamiento ganadero (experiencia con contrato laboral y/o académico) (se comprobará en valoración técnica)</li><li>Desde 1 año Hasta 3 años de experiencia en el Sector Público (experiencia con contrato laboral  y/o académico)</li></ul>Otros Factores Meritorios<ul><li>Experiencia con contrato laboral y/o académico en la aplicación de la legislación de sanidad animal (se comprobará en valoración técnica)</li></ul>",
+    "level": 2,
+    "title": "Méritos (Valorables)"
+   },
+   {
+    "html": "Formación Complementaria<ul><li>Formación y/o diploma relacionado con la Biología de al menos 20h</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Formación y/o diploma relacionado con la Biología de al menos 20h</li></ul>",
+    "level": 3,
+    "title": "Formación Complementaria"
+   },
+   {
+    "html": "<ul><li>Desde 1 año Hasta 3 años de experiencia en saneamiento ganadero (experiencia con contrato laboral y/o académico) (se comprobará en valoración técnica)</li><li>Desde 1 año Hasta 3 años de experiencia en el Sector Público (experiencia con contrato laboral  y/o académico)</li></ul>",
+    "level": 3,
+    "title": "Experiencia Previa"
+   },
+   {
+    "html": "<ul><li>Experiencia con contrato laboral y/o académico en la aplicación de la legislación de sanidad animal (se comprobará en valoración técnica)</li></ul>",
+    "level": 3,
+    "title": "Otros Factores Meritorios"
+   },
+   {
+    "html": "<ul><li>El plazo de recepción de candidaturas estará abierto desde hoy día 30/11/2026 hasta el próximo 14/12/2026 a las 23:59 (hora peninsular).<br/><br/>SE OFRECE:<br/>- Contrato con una duración determinada estimada de 24 meses aproximadamente, asociado a la ejecución del encargo detallado en la publicación para el plan de Recuperación, Transformación y Resiliencia o con financiación que provenga de Fondos de la Unión Europea.<br/>- Jornada completa de 37,5h<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "level": 2,
+    "title": "Observaciones"
+   }
+  ],
+  "source": "tragsa",
+  "source_title": null,
+  "status": "open",
+  "title": "Veterinario/a - Apoyo Sanidad Animal (Valencia)",
+  "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58961"
  },
  "58963": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58963",
