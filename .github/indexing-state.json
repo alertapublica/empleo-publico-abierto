@@ -1,6 +1,6 @@
 {
  "dia": "2026-11-30",
- "enviados": 14,
+ "enviados": 22,
  "urls": {
   "https://alertapublica.es/ofertas/bsm-1356558055/": {
    "acuse": "2026-11-29T09:30:39+00:00",
@@ -555,6 +555,46 @@
   "https://alertapublica.es/ofertas/navantia-1379077055/": {
    "acuse": "2026-11-30T12:19:06+00:00",
    "huella": "8c14e7c5b1506a5edaf11de6b585946e694c9b4e611e7285611d20a40658dd69",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/navantia-1379077355/": {
+   "acuse": "2026-11-30T12:45:30+00:00",
+   "huella": "84582d7568649b2a702248ed4e797adaeb6ac4af23940aa6c2bbdc6a3b202e81",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/navantia-1379078055/": {
+   "acuse": "2026-11-30T12:45:30+00:00",
+   "huella": "fc87fa3adaee263201c89161df978d26131c8f90064c53d577654a3fb42e866a",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/navantia-1379078455/": {
+   "acuse": "2026-11-30T12:45:30+00:00",
+   "huella": "823ee40bfe3374863bc5c8adca2329729322a06ae29b7419c14932d86c4effb4",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/navantia-1379079155/": {
+   "acuse": "2026-11-30T12:45:30+00:00",
+   "huella": "474652d516f915291b32f2ca467e0643ec7bb84c03326cb966d4276cb204b029",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/navantia-1379080655/": {
+   "acuse": "2026-11-30T12:45:30+00:00",
+   "huella": "9e5c82c85d04134e04ddc578aa1045ff88364d0d1609261de2471574c3af4a4d",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/navantia-1379080955/": {
+   "acuse": "2026-11-30T12:45:31+00:00",
+   "huella": "39cbc1901a9395670f0d928bcfba8f5ebb08df5f8f38ebae4b2fcde9f02560ba",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/navantia-1379081555/": {
+   "acuse": "2026-11-30T12:45:31+00:00",
+   "huella": "12cb339b92e7f2e97a038dc75ace3485e45ef69007bcb76ef0aeefb19d50008d",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/navantia-1379082255/": {
+   "acuse": "2026-11-30T12:45:31+00:00",
+   "huella": "682ddb6d5b90cb85b90d66f9c1e78a1adea2fb1821e4c6977542ce5aa7f21381",
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/tragsa-55071/": {
