@@ -48,7 +48,7 @@
  "1507": {
   "apply_url": "https://www.fibao.es/ofertas/ficha/1507/",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-11-30T05:07:35+00:00",
   "code": "92/2026",
   "company": "FIBAO",
   "contract": null,
@@ -65,7 +65,7 @@
   "kind": null,
   "listed_deadline": "2026-11-29",
   "location": "Andalucía",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -88,7 +88,7 @@
   ],
   "source": "fibao",
   "source_title": "92/2026.- Técnico/a Especialista línea investigación Dermatología, HUVN",
-  "status": "open",
+  "status": "closed",
   "title": "Técnico/a Especialista línea investigación Dermatología, HUVN",
   "url": "https://www.fibao.es/ofertas/ficha/1507/"
  },

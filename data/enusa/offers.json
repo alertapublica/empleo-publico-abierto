@@ -232,7 +232,7 @@
  "879-TTCYCE": {
   "apply_url": "https://www.enusa.es/trabaja-con-nosotros/",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-11-30T05:07:35+00:00",
   "code": "879-TTCYCE",
   "company": "Enusa",
   "contract": null,
@@ -247,7 +247,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-11-29",
   "location": "Madrid",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -265,7 +265,7 @@
   ],
   "source": "enusa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "TECNICO/A TITULADO/A CONTROL Y COORDINACIÓN ECONÓMICA",
   "url": "https://www.enusa.es/trabaja-con-nosotros/"
  },

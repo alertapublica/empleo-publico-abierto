@@ -1,7 +1,27 @@
 {
+ "adif": {
+  "desde": "2026-11-30T05:07:35+00:00",
+  "lecturas": 1,
+  "resultado": "error"
+ },
+ "andalucia": {
+  "desde": "2026-11-30T05:07:35+00:00",
+  "lecturas": 1,
+  "resultado": "error"
+ },
  "emasesa": {
   "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 207,
+  "lecturas": 208,
+  "resultado": "error"
+ },
+ "sepi": {
+  "desde": "2026-11-30T05:07:35+00:00",
+  "lecturas": 1,
+  "resultado": "error"
+ },
+ "veiasa": {
+  "desde": "2026-11-30T05:07:35+00:00",
+  "lecturas": 1,
   "resultado": "error"
  }
 }

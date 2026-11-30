@@ -1328,5 +1328,57 @@
   "status": "open",
   "title": "Técnico/a de Apoio á Investigación a tempo completo · CICA",
   "url": "https://sede.udc.gal/services/electronic_board/EXP2026/012935"
+ },
+ "2026-cp-287": {
+  "apply_url": "https://sede.udc.gal/services/electronic_board/EXP2026/012995",
+  "category": null,
+  "closed_at": null,
+  "code": "2026/CP/287",
+  "company": "Universidade da Coruña",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-07",
+  "deadline_rule": "5 días hábiles a partir del día siguiente al de la publicación en el tablón de anuncios de la Sede electrónica de la UDC",
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-11-30T05:07:35+00:00",
+  "id": "udc:2026-cp-287",
+  "kind": null,
+  "listed_deadline": null,
+  "location": "Galicia",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": null,
+  "published_on": "2026-11-30",
+  "ref": "2026-cp-287",
+  "region": "Galicia",
+  "sections": [
+   {
+    "html": "<p>E-DISC project</p>",
+    "level": 2,
+    "title": "Proyecto"
+   },
+   {
+    "html": "<p>5 días hábiles a partir del día siguiente al de la publicación en el tablón de anuncios de la Sede electrónica de la UDC.</p>",
+    "level": 2,
+    "title": "Plazo de presentación"
+   },
+   {
+    "html": "<ul><li><a href=\"https://sede.udc.gal/services/electronic_board/EXP2026/012995/document?logicalId=88102f26-da91-4fe1-948e-4f06fdfaf7ad&amp;documentCsv=ATE1AOFGH8BPOCRR45GD2QJ1\">Anuncio GL [pdf]</a></li><li><a href=\"https://sede.udc.gal/services/electronic_board/EXP2026/012995/document?logicalId=63fd097b-c7a1-4ea4-ad7a-c84ec90e7c0c&amp;documentCsv=BI24A14P7HT7TQND4GF967BG\">Anuncio ES [pdf]</a></li></ul>",
+    "level": 2,
+    "title": "Documentos"
+   }
+  ],
+  "source": "udc",
+  "source_title": "Convoc. contratación 2026/CP/287 Facultade de Dereito",
+  "status": "open",
+  "title": "Investigador/a contratado/a doutor/a a tempo completo · Facultade de Dereito",
+  "url": "https://sede.udc.gal/services/electronic_board/EXP2026/012995"
  }
 }

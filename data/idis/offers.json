@@ -538,7 +538,7 @@
  "967": {
   "apply_url": "https://empleo.idisantiago.es/ofertastrabajo/inscripciones/967",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-11-30T05:07:35+00:00",
   "code": "104/2026",
   "company": "Fundación Instituto de Investigación Sanitaria de Santiago de Compostela",
   "contract": null,
@@ -555,7 +555,7 @@
   "kind": null,
   "listed_deadline": "2026-11-29",
   "location": "Galicia",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-20",
   "parent_ref": null,
   "place": null,
@@ -598,7 +598,7 @@
   ],
   "source": "idis",
   "source_title": "1.2 4 Titulado/a Graduado/a II",
-  "status": "open",
+  "status": "closed",
   "title": "Titulado/a Graduado/a II",
   "url": "https://empleo.idisantiago.es/ofertastrabajo/inscripciones/967"
  }

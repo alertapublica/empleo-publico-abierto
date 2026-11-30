@@ -1,4 +1,86 @@
 {
+ "__trashed": {
+  "apply_url": "https://www.gesplan.es/ofertas_de_empleo/__trashed/",
+  "category": null,
+  "closed_at": null,
+  "code": null,
+  "company": "GESPLAN",
+  "contract": "I am text block. Click edit button to change this text. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo",
+  "country": null,
+  "deadline": "2026-11-30",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-11-30T05:07:35+00:00",
+  "id": "gesplan:__trashed",
+  "kind": null,
+  "listed_deadline": "2026-11-30",
+  "location": "Fuerteventura",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": null,
+  "published_on": "2026-11-23",
+  "ref": "__trashed",
+  "region": "Canarias",
+  "sections": [
+   {
+    "html": "<p>I am text block. Click edit button to change this text. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>",
+    "level": 2,
+    "title": "Descripción"
+   },
+   {
+    "html": "<p>I am text block. Click edit button to change this text. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>",
+    "level": 2,
+    "title": "Requisitos"
+   },
+   {
+    "html": "<p>I am text block. Click edit button to change this text. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>",
+    "level": 2,
+    "title": "Lugar de trabajo"
+   },
+   {
+    "html": "<p>I am text block. Click edit button to change this text. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>",
+    "level": 2,
+    "title": "Tipo de contrato"
+   },
+   {
+    "html": "<p>I am text block. Click edit button to change this text. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>",
+    "level": 2,
+    "title": "Retribución"
+   },
+   {
+    "html": "<p>I am text block. Click edit button to change this text. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>",
+    "level": 2,
+    "title": "Documentación para inscripción"
+   },
+   {
+    "html": "<p>I am text block. Click edit button to change this text. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>",
+    "level": 2,
+    "title": "Forma de presentación"
+   },
+   {
+    "html": "<p>I am text block. Click edit button to change this text. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>",
+    "level": 2,
+    "title": "Observaciones"
+   },
+   {
+    "html": "<p>I am text block. Click edit button to change this text. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>",
+    "level": 2,
+    "title": "Documentación adicional"
+   }
+  ],
+  "source": "gesplan",
+  "source_title": null,
+  "status": "open",
+  "title": "FTV Gestor/a de Recursos Emergencias",
+  "url": "https://www.gesplan.es/ofertas_de_empleo/__trashed/"
+ },
  "ftv-gestor-a-de-recursos-emergencias": {
   "apply_url": "https://www.gesplan.es/ofertas_de_empleo/ftv-gestor-a-de-recursos-emergencias/",
   "category": null,
