@@ -135,5 +135,52 @@
   "status": "open",
   "title": "Personal coordinador de estudios",
   "url": "https://navarrabiomed.es/es/empleo/26-44-personal-coordinador-de-estudios"
+ },
+ "26-45": {
+  "apply_url": "https://navarrabiomed.es/es/empleo/26-45-personal-tecnico-de-diseno-y-comunicacion",
+  "category": null,
+  "closed_at": null,
+  "code": "26-45",
+  "company": "Fundación Miguel Servet",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-15",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 2,
+  "family": null,
+  "first_seen": "2026-11-30T15:07:27+00:00",
+  "id": "navarrabiomed:26-45",
+  "kind": null,
+  "listed_deadline": "2026-12-15",
+  "location": "Pamplona (Navarra)",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": null,
+  "published_on": "2026-11-30",
+  "ref": "26-45",
+  "region": "Comunidad Foral de Navarra",
+  "sections": [
+   {
+    "html": "<p>Navarrabiomed precisa contratar personal técnico de diseño y comunicación.</p>\n<p>La persona seleccionada se incorporará en la Unidad de Comunicación y Diseño de Navarrabiomed. Dará soporte al equipo de Navarrabiomed y también facilitará el desarrollo de acciones de comunicación del Departamento de Salud del Gobierno de Navarra, dentro de la línea de investigación: “Implementación y desarrollo de terapias que mejoren la calidad del sistema sanitario” / Proyecto: Interreg-POCTEFA códigos identificativos EFA238/06, EFA197/06, S2/4.5/P0159 y S2/4.5/F0254.<br/>\n </p>",
+    "level": 2,
+    "title": "Convocatoria"
+   },
+   {
+    "html": "<ul><li><a href=\"https://navarrabiomed.es/sites/default/files/archivos/empleo/26-45-personal-tecnico-de-diseno-y-comunicacion.pdf\">Bases del proceso</a></li></ul>",
+    "level": 2,
+    "title": "Documentos de la convocatoria"
+   }
+  ],
+  "source": "navarrabiomed",
+  "source_title": "26-45 Personal técnico de diseño y comunicación",
+  "status": "open",
+  "title": "Personal técnico de diseño y comunicación",
+  "url": "https://navarrabiomed.es/es/empleo/26-45-personal-tecnico-de-diseno-y-comunicacion"
  }
 }
