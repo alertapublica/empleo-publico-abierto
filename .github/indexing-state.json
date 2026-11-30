@@ -1,6 +1,6 @@
 {
  "dia": "2026-11-29",
- "enviados": 80,
+ "enviados": 83,
  "urls": {
   "https://alertapublica.es/ofertas/bsm-1356558055/": {
    "acuse": "2026-11-29T09:30:39+00:00",
@@ -98,8 +98,8 @@
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/enusa-879-ttcyce/": {
-   "acuse": "2026-11-29T09:30:38+00:00",
-   "huella": "64a361734faa4b47616fedd80e6330312e37284eadff3ece1fbef6002f8603ac",
+   "acuse": "2026-11-30T05:14:34+00:00",
+   "huella": null,
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/enusa-885-admcte/": {
@@ -115,6 +115,11 @@
   "https://alertapublica.es/ofertas/gesplan-ftv-gestor-a-de-recursos-emergencias/": {
    "acuse": "2026-11-29T09:30:39+00:00",
    "huella": "de7fd22c55e377a4f67ee6a247c26ff3bcf2731490ad3dbdcee252292237269e",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/gesplan-trashed/": {
+   "acuse": "2026-11-30T05:14:34+00:00",
+   "huella": "92247dd85324b800021756f74d3cfed1a5bdb4ba9627b27e961b04889e5624c8",
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/isdefe-2657/": {
@@ -990,6 +995,11 @@
   "https://alertapublica.es/ofertas/tragsa-58728/": {
    "acuse": "2026-11-28T08:26:23+00:00",
    "huella": "96adfca3968a1ecec047ebfe06554b5008853e4a7e4365620126568c51b7f1e3",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/tragsa-58730/": {
+   "acuse": "2026-11-30T05:14:34+00:00",
+   "huella": "446a68257fa66b92b1df1100c2dfee6efcd31fb09760b816e56cb3a91455fc1d",
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/tragsa-58731/": {
