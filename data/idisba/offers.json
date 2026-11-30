@@ -49,6 +49,58 @@
   "title": "Convocatoria del proceso selectivo para cubrir una plaza de técnico o técnica titulado medio de apoyo a la investigación, del grupo profesional B, para el proyecto «Investigación clínica y traslacional en cáncer colorrectal y cirugía oncológica avanzada» (GISE/CIRCOLO)",
   "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/5109/convocatoria-del-proceso-selectivo-para-cubrir-una-plaza-de-tecnico-o-tecnica-titulado-medio-de-apoyo-a-la-investigacion-del-grupo-profesional-b-para-"
  },
+ "2026-55-NAHUSE": {
+  "apply_url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/5115/convocatoria-del-proceso-selectivo-para-cubrir-una-plaza-de-investigador-o-investigadora-postdoctoral-del-grupo-profesional-a-para-el-proyecto-entende",
+  "category": null,
+  "closed_at": null,
+  "code": "2026-55-NAHUSE",
+  "company": "IdISBa",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-14",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-11-30T06:07:22+00:00",
+  "id": "idisba:2026-55-NAHUSE",
+  "kind": null,
+  "listed_deadline": "2026-12-14",
+  "location": "Palma",
+  "missed_runs": 0,
+  "opens_on": "2026-11-30",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 1,
+  "positions": null,
+  "published_on": null,
+  "ref": "2026-55-NAHUSE",
+  "region": "Illes Balears",
+  "sections": [
+   {
+    "html": "<p>Inicio: 30/11/2026 - Fin: 14/12/2026</p>",
+    "level": 2,
+    "title": "Plazo de presentación"
+   },
+   {
+    "html": "<p>28/11/2026.</p>",
+    "level": 2,
+    "title": "Publicación en el BOIB"
+   },
+   {
+    "html": "<ul><li><a href=\"https://www.idisba.es/media/upload/pdf/boib-2026-55-nahuse-es-bases_1795764930.pdf\">2026-55-NAHUSE Bases</a></li><li><a href=\"https://www.idisba.es/media/upload/pdf/boib-2026-55-nahuse-es-anexo-ii_1795764930.pdf\">2026-55-NAHUSE Anexo II</a></li><li><a href=\"https://www.idisba.es/media/upload/pdf/boib-2026-55-nahuse-es-anexo-iii_1795764930.pdf\">2026-55-NAHUSE Anexo III</a></li></ul>",
+    "level": 2,
+    "title": "Documentación"
+   }
+  ],
+  "source": "idisba",
+  "source_title": null,
+  "status": "open",
+  "title": "Convocatoria del proceso selectivo para cubrir una plaza de investigador o investigadora postdoctoral, del grupo profesional A, para el proyecto «Entender las interacciones entre vesículas extracelulares y matriz extracelular mediante hidrogeles biomiméticos para mejorar la regeneración de tejidos» (EVLOP",
+  "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/5115/convocatoria-del-proceso-selectivo-para-cubrir-una-plaza-de-investigador-o-investigadora-postdoctoral-del-grupo-profesional-a-para-el-proyecto-entende"
+ },
  "2026-56-NAHUSE": {
   "apply_url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/5112/convocatoria-del-proceso-selectivo-para-cubrir-una-plaza-de-investigador-o-investigadora-postdoctoral-del-grupo-profesional-a-para-el-proyecto-prd25-1",
   "category": null,
