@@ -5687,11 +5687,11 @@
  "57867": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=57867",
   "category": "Específica",
-  "closed_at": "2026-11-25T05:07:23+00:00",
+  "closed_at": null,
   "code": "57867",
   "company": "Tragsa",
   "contract": null,
-  "deadline": "2026-11-24",
+  "deadline": "2026-12-09",
   "deadline_time": null,
   "department": "La Rioja",
   "detail_ok": true,
@@ -5700,9 +5700,9 @@
   "first_seen": "2026-11-12T14:37:29+00:00",
   "id": "tragsa:57867",
   "kind": "temporal",
-  "listed_deadline": "2026-11-24",
+  "listed_deadline": "2026-12-09",
   "location": "Comunidad de La Rioja",
-  "missed_runs": 1,
+  "missed_runs": 0,
   "opens_on": "2026-09-15",
   "parent_ref": null,
   "place": null,
@@ -5713,7 +5713,7 @@
   "region": "La Rioja",
   "sections": [
    {
-    "html": "<p>Empresa de Transformación Agraria, S.A., S.M.E., M.P., empresa matriz del GRUPO TRAGSA, especializada en trabajos relacionados con el desarrollo del medio rural y conservación de la naturaleza, busca incorporar 1 Encargado/a Técnico/a para dar apoyo en Obras de Edificación en la Comunidad de La Rioja.<br/><br/>En relación al proceso publicado el pasado 12/11/2026 se amplía el plazo de recepción de candidaturas desde el 19/11/2026 hasta el 24/11/2026 a las 23:59 (hora peninsular).</p>",
+    "html": "<p>Empresa de Transformación Agraria, S.A., S.M.E., M.P., empresa matriz del GRUPO TRAGSA, especializada en trabajos relacionados con el desarrollo del medio rural y conservación de la naturaleza, busca incorporar 1 Encargado/a Técnico/a para dar apoyo en Obras de Edificación en la Comunidad de La Rioja.<br/><br/><br/>En relación al proceso publicado el pasado 19/11/2026 se amplía el plazo de recepción de candidaturas desde el 30/11/2026 hasta el 09/12/2026 a las 23:59 (hora peninsular).</p>",
     "level": 2,
     "title": "Proyecto/ Motivo contratación"
    },
@@ -5780,7 +5780,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "closed",
+  "status": "open",
   "title": "Encargado/a Técnico/a _ Obras Edificación (La Rioja)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=57867"
  },
@@ -6079,11 +6079,11 @@
  "57934": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=57934",
   "category": "Específica",
-  "closed_at": "2026-11-25T05:07:23+00:00",
+  "closed_at": null,
   "code": "57934",
   "company": "Tragsa",
   "contract": null,
-  "deadline": "2026-11-24",
+  "deadline": "2026-12-09",
   "deadline_time": null,
   "department": "La Rioja",
   "detail_ok": true,
@@ -6092,9 +6092,9 @@
   "first_seen": "2026-11-12T14:37:29+00:00",
   "id": "tragsa:57934",
   "kind": "temporal",
-  "listed_deadline": "2026-11-24",
+  "listed_deadline": "2026-12-09",
   "location": "Comunidad de La Rioja",
-  "missed_runs": 1,
+  "missed_runs": 0,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -6105,7 +6105,7 @@
   "region": "La Rioja",
   "sections": [
    {
-    "html": "<p>Empresa de Transformación Agraria, S.A., S.M.E., M.P., empresa matriz del GRUPO TRAGSA, especializada en trabajos relacionados con el desarrollo del medio rural y conservación de la naturaleza, busca incorporar 2 Encargados/as Técnicos/as para dar apoyo en Obras en Comunidad de La Rioja.<br/><br/>En relación al proceso publicado el pasado 12/11/2026 se amplía el plazo de recepción de candidaturas desde el 19/11/2026 hasta el 24/11/2026 a las 23:59 (hora peninsular).</p>",
+    "html": "<p>Empresa de Transformación Agraria, S.A., S.M.E., M.P., empresa matriz del GRUPO TRAGSA, especializada en trabajos relacionados con el desarrollo del medio rural y conservación de la naturaleza, busca incorporar 2 Encargados/as Técnicos/as para dar apoyo en Obras en Comunidad de La Rioja.<br/><br/><br/>En relación al proceso publicado el pasado 19/11/2026 se amplía el plazo de recepción de candidaturas desde el 30/11/2026 hasta el 09/12/2026 a las 23:59 (hora peninsular).</p>",
     "level": 2,
     "title": "Proyecto/ Motivo contratación"
    },
@@ -6172,7 +6172,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "closed",
+  "status": "open",
   "title": "Encargado/a Técnico/a _ Obras (Navarra - La Rioja)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=57934"
  },
