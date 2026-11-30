@@ -2,7 +2,7 @@
  "41063": {
   "apply_url": "https://www.fgv.es/la-empresa/trabaja-con-nosotros/convocatorias/convocatorias-en-proceso-fgv/convocatoria-publica-de-concurso-selectivo-de-ferrocarrils-de-la-generalitat-valenciana-por-el-sistema-de-concurso-oposicion-para-cobertura-de-los-puestos-de-trabajo-de-personal-sanitario-de-las-ofert/apertura-plazo-y-formulario-de-inscripcion-oep-personal-sanitario-2023-y-2025/",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-11-30T11:07:35+00:00",
   "code": null,
   "company": "FGV",
   "contract": null,
@@ -19,7 +19,7 @@
   "kind": null,
   "listed_deadline": "2026-11-30",
   "location": "Comunitat Valenciana",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-20",
   "parent_ref": null,
   "place": null,
@@ -47,7 +47,7 @@
   ],
   "source": "fgv",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Personal sanitario",
   "url": "https://www.fgv.es/la-empresa/trabaja-con-nosotros/convocatorias/convocatorias-en-proceso-fgv/convocatoria-publica-de-concurso-selectivo-de-ferrocarrils-de-la-generalitat-valenciana-por-el-sistema-de-concurso-oposicion-para-cobertura-de-los-puestos-de-trabajo-de-personal-sanitario-de-las-ofert/"
  }

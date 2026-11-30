@@ -2857,11 +2857,11 @@
  "57372": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=57372",
   "category": "Específica",
-  "closed_at": "2026-11-28T07:07:23+00:00",
+  "closed_at": null,
   "code": "57372",
   "company": "Tragsatec",
   "contract": null,
-  "deadline": "2026-11-27",
+  "deadline": "2026-12-17",
   "deadline_time": null,
   "department": "Sist.Inf. Gest.Doc.y Consult.",
   "detail_ok": true,
@@ -2870,9 +2870,9 @@
   "first_seen": "2026-11-06T23:24:02+00:00",
   "id": "tragsa:57372",
   "kind": "temporal",
-  "listed_deadline": "2026-11-27",
+  "listed_deadline": "2026-12-17",
   "location": "Comunidad de Madrid",
-  "missed_runs": 1,
+  "missed_runs": 0,
   "opens_on": null,
   "parent_ref": null,
   "place": "Madrid",
@@ -2883,7 +2883,7 @@
   "region": "Comunidad de Madrid",
   "sections": [
    {
-    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 1 Administrador/a de cabinas de almacenamiento (MAPA) para prestar apoyo técnico a un importante proyecto en Comunidad de Madrid.<br/><br/>En relación al proceso publicado el pasado 06/10/2026 se amplía el plazo de recepción de candidaturas desde el 04/11/2026 hasta el 27/11/2026 a las 23:59h (hora peninsular).</p>",
+    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 1 Administrador/a de cabinas de almacenamiento (MAPA) para prestar apoyo técnico a un importante proyecto en Comunidad de Madrid.<br/><br/>En relación al proceso publicado el pasado 04/11/2026 se amplía el plazo de recepción de candidaturas desde el 30/11/2026 hasta el 17/12/2026 a las 23:59h (hora peninsular).</p>",
     "level": 2,
     "title": "Proyecto/ Motivo contratación"
    },
@@ -2943,14 +2943,14 @@
     "title": "Experiencia Previa"
    },
    {
-    "html": "<ul><li>Se ofrece:<br/><br/>- Contrato de duración determinada cuya tipología y duración será en función del proyecto destino según las modalidades recogidas en la legislación laboral vigente.<br/><br/>- Flexibilidad horaria.<br/><br/>- Jornada completa de 37.5 horas semanales.<br/><br/>- Posibilidad de trabajo a distancia por ahorro energético a determinar por la empresa.<br/><br/><br/>En relación al proceso publicado el pasado 06/10/2026 se amplía el plazo de recepción de candidaturas desde el 04/11/2026 hasta el 27/11/2026 a las 23:59h (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "html": "<ul><li>Se ofrece:<br/><br/>- Contrato de duración determinada cuya tipología y duración será en función del proyecto destino según las modalidades recogidas en la legislación laboral vigente.<br/><br/>- Flexibilidad horaria.<br/><br/>- Jornada completa de 37.5 horas semanales.<br/><br/>- Posibilidad de trabajo a distancia por ahorro energético a determinar por la empresa.<br/><br/><br/>En relación al proceso publicado el pasado 04/11/2026 se amplía el plazo de recepción de candidaturas desde el 30/11/2026 hasta el 17/12/2026 a las 23:59h (hora peninsular)..<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
     "level": 2,
     "title": "Observaciones"
    }
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "closed",
+  "status": "open",
   "title": "Administrador/a de Cabinas de Almacenamiento (Madrid)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTI&jobid=57372"
  },
