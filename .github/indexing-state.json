@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-01",
- "enviados": 3,
+ "enviados": 4,
  "urls": {
   "https://alertapublica.es/ofertas/bsm-1356558055/": {
    "acuse": "2026-11-29T09:30:39+00:00",
@@ -125,6 +125,11 @@
   "https://alertapublica.es/ofertas/gesplan-trashed/": {
    "acuse": "2026-12-01T05:13:21+00:00",
    "huella": null,
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/irb-8818123/": {
+   "acuse": "2026-12-01T09:43:51+00:00",
+   "huella": "62b03b41248c0032c6cc0b3302372bde404e137c394922faab7572403c5095d3",
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/isdefe-2657/": {
