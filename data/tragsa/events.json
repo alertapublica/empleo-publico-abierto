@@ -4724,5 +4724,46 @@
   "at": "2026-12-01T11:37:35+00:00",
   "kind": "new",
   "offer": "tragsa:58979"
+ },
+ {
+  "at": "2026-12-01T12:37:25+00:00",
+  "kind": "reopened",
+  "offer": "tragsa:58640"
+ },
+ {
+  "after": "2026-12-09",
+  "at": "2026-12-01T12:37:25+00:00",
+  "before": "2026-11-30",
+  "kind": "deadline_changed",
+  "offer": "tragsa:58640"
+ },
+ {
+  "at": "2026-12-01T12:37:25+00:00",
+  "kind": "reopened",
+  "offer": "tragsa:58157"
+ },
+ {
+  "after": "2026-12-03",
+  "at": "2026-12-01T12:37:25+00:00",
+  "before": "2026-11-25",
+  "kind": "deadline_changed",
+  "offer": "tragsa:58157"
+ },
+ {
+  "at": "2026-12-01T12:37:25+00:00",
+  "kind": "new",
+  "offer": "tragsa:59008"
+ },
+ {
+  "at": "2026-12-01T12:37:25+00:00",
+  "kind": "reopened",
+  "offer": "tragsa:58098"
+ },
+ {
+  "after": "2026-12-08",
+  "at": "2026-12-01T12:37:25+00:00",
+  "before": "2026-11-23",
+  "kind": "deadline_changed",
+  "offer": "tragsa:58098"
  }
 ]
