@@ -1194,6 +1194,25 @@
   "url": "https://www.fgv.es/la-empresa/trabaja-con-nosotros/convocatorias/convocatorias-en-proceso-fgv/convocatoria-publica-concurso-selectivo-de-ferrocarrils-de-la-generalitat-valenciana-por-el-sistema-de-concurso-oposicion-para-cobertura-de-puestos-de-trabajo-de-atencion-al-cliente-correspondiente/listado-definitivo-personas-admitidas-en-funcion-tasa-de-pago-oep-2020-2021-2022-2023-y-2024-atencion-al-cliente/",
   "via": "oep"
  },
+ "fgv:d1e404f68335": {
+  "access": null,
+  "apply_url": null,
+  "contract": null,
+  "date": "",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-12-01T12:07:26+00:00",
+  "location": null,
+  "position": 36,
+  "process": "CONVOCATORIA PÚBLICA DE CONCURSO SELECTIVO DE FERROCARRILS DE LA GENERALITAT VALENCIANA POR EL SISTEMA DE CONCURSO-OPOSICIÓN PARA COBERTURA DE PUESTOS DE TRABAJO DE ATENCIÓN AL CLIENTE CORRESPONDIENTES A LAS OFERTAS DE EMPLEO PÚBLICO DE LOS AÑOS 2020, 2021, 2022, 2023 Y 2024 Y PARA LA CONFECCIÓN DE BOLSAS DE EMPLEO TEMPORAL",
+  "process_url": "https://www.fgv.es/la-empresa/trabaja-con-nosotros/convocatorias/convocatorias-en-proceso-fgv/convocatoria-publica-concurso-selectivo-de-ferrocarrils-de-la-generalitat-valenciana-por-el-sistema-de-concurso-oposicion-para-cobertura-de-puestos-de-trabajo-de-atencion-al-cliente-correspondiente/",
+  "source": "fgv",
+  "state": "curso",
+  "system": "concurso-oposicion",
+  "title": "¡NUEVO! Listado final definitivo",
+  "url": "https://www.fgv.es/la-empresa/trabaja-con-nosotros/convocatorias/convocatorias-en-proceso-fgv/convocatoria-publica-concurso-selectivo-de-ferrocarrils-de-la-generalitat-valenciana-por-el-sistema-de-concurso-oposicion-para-cobertura-de-puestos-de-trabajo-de-atencion-al-cliente-correspondiente/nuevo-listado-final-definitivo/",
+  "via": "oep"
+ },
  "fgv:d1ecdda142ee": {
   "access": null,
   "apply_url": null,
