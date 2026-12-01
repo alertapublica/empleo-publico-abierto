@@ -504,5 +504,17 @@
   "at": "2026-11-30T08:37:22+00:00",
   "kind": "new",
   "offer": "idibaps:FU-ES-19/2026"
+ },
+ {
+  "at": "2026-12-01T15:07:41+00:00",
+  "kind": "reopened",
+  "offer": "idibaps:FU-320/2026"
+ },
+ {
+  "after": "2026-12-07",
+  "at": "2026-12-01T15:07:41+00:00",
+  "before": "2026-11-15",
+  "kind": "deadline_changed",
+  "offer": "idibaps:FU-320/2026"
  }
 ]

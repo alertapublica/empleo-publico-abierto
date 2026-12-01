@@ -121,13 +121,13 @@
   "url": "https://www.clinicbarcelona.org/uploads/media/default/0023/75/5d40b41a06db44999ee7cb862f49930a60e5845e.pdf"
  },
  "FU-320/2026": {
-  "apply_url": "https://www.clinicbarcelona.org/uploads/media/default/0023/74/987c9f0e507ce1cf13598d707e3c0a58357059e2.pdf",
+  "apply_url": "https://www.clinicbarcelona.org/uploads/media/default/0023/75/132d8132ca16f0e1453108493e8ef08a547f425e.pdf",
   "category": null,
-  "closed_at": "2026-11-16T05:07:26+00:00",
+  "closed_at": null,
   "code": "FU-320/2026",
   "company": "FRCB-IDIBAPS",
   "contract": null,
-  "deadline": "2026-11-15",
+  "deadline": "2026-12-07",
   "deadline_time": null,
   "department": null,
   "detail_ok": true,
@@ -136,9 +136,9 @@
   "first_seen": "2026-11-11T10:37:23+00:00",
   "id": "idibaps:FU-320/2026",
   "kind": null,
-  "listed_deadline": "2026-11-15",
+  "listed_deadline": "2026-12-07",
   "location": "Barcelona",
-  "missed_runs": 1,
+  "missed_runs": 0,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -149,16 +149,16 @@
   "region": "Cataluña",
   "sections": [
    {
-    "html": "<p><a href=\"https://www.clinicbarcelona.org/uploads/media/default/0023/74/987c9f0e507ce1cf13598d707e3c0a58357059e2.pdf\">Convocatoria en PDF</a>, con las funciones, los requisitos, el contrato y cómo presentar la candidatura.</p>",
+    "html": "<p><a href=\"https://www.clinicbarcelona.org/uploads/media/default/0023/75/132d8132ca16f0e1453108493e8ef08a547f425e.pdf\">Convocatoria en PDF</a>, con las funciones, los requisitos, el contrato y cómo presentar la candidatura.</p>",
     "level": 2,
     "title": "La convocatoria"
    }
   ],
   "source": "idibaps",
   "source_title": "[FRCB-IDIBAPS] MD Clinical Researcher pel grup Oncologia mèdica (Convocatòria FU-320/2026)",
-  "status": "closed",
+  "status": "open",
   "title": "MD Clinical Researcher pel grup Oncologia mèdica",
-  "url": "https://www.clinicbarcelona.org/uploads/media/default/0023/74/987c9f0e507ce1cf13598d707e3c0a58357059e2.pdf"
+  "url": "https://www.clinicbarcelona.org/uploads/media/default/0023/75/132d8132ca16f0e1453108493e8ef08a547f425e.pdf"
  },
  "FU-334/2026": {
   "apply_url": "https://www.clinicbarcelona.org/uploads/media/default/0023/75/3f1abd628a75164a289d9440ca093a6157820884.pdf",
