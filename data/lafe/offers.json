@@ -1180,12 +1180,12 @@
  "193/2026": {
   "apply_url": "https://www.iislafe.es/es/talento/empleo/4235/contratacion-de-tecnologo-a-de-gestion-m4-nivel-1-rpt-25-area-contratacion-publica#inscripcion",
   "category": null,
-  "closed_at": "2026-11-18T10:07:23+00:00",
+  "closed_at": null,
   "code": "193/2026",
   "company": "Fundación para la Investigación del Hospital La Fe",
   "contract": null,
   "country": null,
-  "deadline": "2026-12-02",
+  "deadline": "2026-12-16",
   "deadline_rule": null,
   "deadline_time": null,
   "department": null,
@@ -1195,9 +1195,9 @@
   "first_seen": "2026-11-17T11:07:36+00:00",
   "id": "lafe:193/2026",
   "kind": null,
-  "listed_deadline": "2026-12-02",
+  "listed_deadline": "2026-12-16",
   "location": "Valencia",
-  "missed_runs": 3,
+  "missed_runs": 0,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -1208,14 +1208,14 @@
   "region": "Comunitat Valenciana",
   "sections": [
    {
-    "html": "<ul><li><a href=\"https://remote.iislafe.san.gva.es/ServicioIIS/api/convocatorias/es/4235/ficheros/17708\">Bases</a></li></ul>",
+    "html": "<ul><li><a href=\"https://remote.iislafe.san.gva.es/ServicioIIS/api/convocatorias/es/4235/ficheros/17777\">Bases</a></li></ul>",
     "level": 2,
     "title": "Documentos de la convocatoria"
    }
   ],
   "source": "lafe",
   "source_title": null,
-  "status": "closed",
+  "status": "open",
   "title": "Contratación de Tecnólogo/a de gestión (M4) - nivel 1 (RPT 25) - Área contratación pública",
   "url": "https://www.iislafe.es/es/talento/empleo/4235/contratacion-de-tecnologo-a-de-gestion-m4-nivel-1-rpt-25-area-contratacion-publica"
  },
@@ -1259,5 +1259,47 @@
   "status": "open",
   "title": "Contratación de Personal Investigador Líder o Senior (Leading Researcher, R4) - Grupo de Investigación Biomédica en Imagen (GIBI-230)",
   "url": "https://www.iislafe.es/es/talento/empleo/4229/contratacion-de-personal-investigador-lider-o-senior-leading-researcher-r4-grupo-de-investigacion-biomedica-en-imagen-gibi-230"
+ },
+ "195/2026": {
+  "apply_url": "https://www.iislafe.es/es/talento/empleo/4236/contratacion-de-personal-investigador-a-predoctoral-first-stage-researcher-r1-grupo-de-investigacion-en-regeneracion-y-trasplante-cardiaco#inscripcion",
+  "category": null,
+  "closed_at": null,
+  "code": "195/2026",
+  "company": "Fundación para la Investigación del Hospital La Fe",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-16",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-01T14:07:27+00:00",
+  "id": "lafe:195/2026",
+  "kind": null,
+  "listed_deadline": "2026-12-16",
+  "location": "Valencia",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": null,
+  "published_on": "2026-12-01",
+  "ref": "195/2026",
+  "region": "Comunitat Valenciana",
+  "sections": [
+   {
+    "html": "<ul><li><a href=\"https://remote.iislafe.san.gva.es/ServicioIIS/api/convocatorias/es/4236/ficheros/17779\">Bases</a></li></ul>",
+    "level": 2,
+    "title": "Documentos de la convocatoria"
+   }
+  ],
+  "source": "lafe",
+  "source_title": null,
+  "status": "open",
+  "title": "Contratación de Personal Investigador/a predoctoral (First Stage Researcher, R1) - Grupo de investigación en Regeneración y Trasplante Cardíaco",
+  "url": "https://www.iislafe.es/es/talento/empleo/4236/contratacion-de-personal-investigador-a-predoctoral-first-stage-researcher-r1-grupo-de-investigacion-en-regeneracion-y-trasplante-cardiaco"
  }
 }

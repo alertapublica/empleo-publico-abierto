@@ -1,1 +1,49 @@
-{}
+{
+ "convocatoria-de-proceso-de-seleccion-para-la-cobertura-de-15-puestos-de-personal": {
+  "apply_url": "https://www.sepi.es/es/empleo-publico/convocatoria-de-proceso-de-seleccion-para-la-cobertura-de-15-puestos-de-personal",
+  "category": null,
+  "closed_at": null,
+  "code": null,
+  "company": "SEPI",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-02",
+  "deadline_rule": null,
+  "deadline_time": "23:59",
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-01T14:07:27+00:00",
+  "id": "sepi:convocatoria-de-proceso-de-seleccion-para-la-cobertura-de-15-puestos-de-personal",
+  "kind": null,
+  "listed_deadline": "2026-12-02",
+  "location": null,
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 1,
+  "positions": null,
+  "published_on": null,
+  "ref": "convocatoria-de-proceso-de-seleccion-para-la-cobertura-de-15-puestos-de-personal",
+  "region": "Sin ubicación",
+  "sections": [
+   {
+    "html": "<p>Concluido el plazo de presentación de candidaturas.El plazo para subsanar finaliza el próximo 2 de diciembre de 2026 a las 23.59 horas, para los perfiles D - Cumplimiento, E - Asesoría Fiscal, F - Administración, G - Gestión Financiera, H - Transformación Digital, I - Proyectos TIC, J - Servicios Generales, K - Relaciones Laborales, L - Organización y Política de Directivos.El plazo para subsanar finaliza el próximo 3 de diciembre a las 23.59 horas para los perfiles A - Auditoría Interna, B - Estrategia Corporativa y Riesgos y C - Sostenibilidad y Protección de Datos.</p>",
+    "level": 2,
+    "title": "Plazo"
+   },
+   {
+    "html": "<ul><li><a href=\"https://www.sepi.es/sites/default/files/2026-09/bases_modificadas_tasa_de_reposicion_especifica_2026_web_sepi_vfinal_0.pdf\">Bases modificadas de la Tasa de Reposición Específica</a></li><li><a href=\"https://www.sepi.es/sites/default/files/2026-09/resolucion_modificacion_bases_de_la_convocatoria_tasa_de_reposicion_especifica_2026.pdf\">Resolución Modificación Bases de la Convocatoria Tasa de Reposición Específica</a></li><li><a href=\"https://www.sepi.es/sites/default/files/2026-07/anexo_iv_todos_los_perfiles_tasa_reposcion_2026.pdf\">Anexo IV: documento modelo de presentación de candidaturas</a></li><li><a href=\"https://www.sepi.es/sites/default/files/2026-11/resenas_curriculares_organos_seleccion.pdf\">Reseña curricular órgano de selección</a></li><li><a href=\"https://www.sepi.es/sites/default/files/2026-11/resolucion_candidaturas_admitidas_y_excluidas_provisional_perfil_d_cumplimiento.pdf\">Resolución de candidaturas admitidas y excluidas provisional. Cumplimiento - Perfil D</a></li><li><a href=\"https://www.sepi.es/sites/default/files/2026-11/resolucion_candidaturas_admitidas_y_excluidas_provisional-perfil_e-asesoria_fiscal.pdf\">Resolución de candidaturas admitidas y excluidas provisional. Asesoría Fiscal - Perfil E</a></li><li><a href=\"https://www.sepi.es/sites/default/files/2026-11/resolucion_candidaturas_admitidas_y_excluidas_provisional-perfil_f_direccion_de_administracion.pdf\">Resolución de candidaturas admitidas y excluidas provisional. Administración - Perfil F</a></li><li><a href=\"https://www.sepi.es/sites/default/files/2026-11/resolucion_candidaturas_admitidas_y_excluidas_provisional-perfil_g_gestion_financiera.pdf\">Resolución de candidaturas admitidas y excluidas provisional. Gestión Financiera - Perfil G</a></li><li><a href=\"https://www.sepi.es/sites/default/files/2026-11/resolucion_candidaturas_admitidas_y_excluidas_provisional-perfil_h_td_ext._y_sg-transf._digital.pdf\">Resolución de candidaturas admitidas y excluidas provisional. Transformación Digital - Perfil H</a></li><li><a href=\"https://www.sepi.es/sites/default/files/2026-11/resolucion_candidaturas_admitidas_y_excluidas_provisional-perfil_i_td_ext._y_sg-proyectos_tic.pdf\">Resolución de candidaturas admitidas y excluidas provisional. Proyectos TIC - Perfil I</a></li><li><a href=\"https://www.sepi.es/sites/default/files/2026-11/resolucion_candidaturas_admitidas_y_excluidas_provisional_perfil_j-servicios_generales_0.pdf\">Resolución de candidaturas admitidas y excluidas provisional. Servicios Generales - Perfil -J</a></li><li><a href=\"https://www.sepi.es/sites/default/files/2026-11/resolucion_candidaturas_admitidas_y_excluidas_provisional-perfil_k_td_ext._y_sg-relaciones_laborales.pdf\">Resolución de candidaturas admitidas y excluidas provisional. Relaciones Laborales - Perfil. K</a></li><li><a href=\"https://www.sepi.es/sites/default/files/2026-11/resolucion_candidaturas_admitidas_y_excluidas_provisional-perfil_l_organizacion_y_politica_de_directivos.pdf\">Resolución de candidaturas admitidas y excluidas provisional. Organización y Pol. Directivos - Perfil. L</a></li><li><a href=\"https://www.sepi.es/sites/default/files/2026-11/cronograma_estimado_proceso_selectivo_tasa_de_reposicion_2026.pdf\">Cronograma estimado</a></li><li><a href=\"https://www.sepi.es/sites/default/files/2026-11/resolucion_candidaturas_admitidas_y_excluidas_provisional-perfil_a_auditoria_interna.pdf\">Resolución de candidaturas admitidas y excluidas provisional. Auditoría Interna - Perfil A</a></li><li><a href=\"https://www.sepi.es/sites/default/files/2026-11/resolucion_candidaturas_admitidas_y_excluidas_provisional_perfil_b-estrategia_corporativa_y_riesgos.pdf\">Resolución de candidaturas admitidas y excluidas provisional. Estrategia Corporativa y Riesgos - Perfil B</a></li><li><a href=\"https://www.sepi.es/sites/default/files/2026-11/resolucion_candidaturas_admitidas_y_excluidas_provisional_perfil_c-sostenibilidad_y_proteccion_de_datos.pdf\">Resolución de candidaturas admitidas y excluidas provisional. Sostenibilidad y Protección de Datos</a></li><li><a href=\"https://www.sepi.es/sites/default/files/2026-12/resolucion_convocatoria_examenes_tasa_reposicion_2026.pdf\">Resolución convocatoria de exámenes de la Tasa de Reposición Específica</a></li></ul>",
+    "level": 2,
+    "title": "Documentos de la convocatoria"
+   }
+  ],
+  "source": "sepi",
+  "source_title": null,
+  "status": "open",
+  "title": "CONVOCATORIA DE PROCESO DE SELECCIÓN PARA LA COBERTURA DE 15 PUESTOS DE PERSONAL TITULADO/A SUPERIOR (TASA DE REPOSICIÓN ESPECÍFICA 2026)",
+  "url": "https://www.sepi.es/es/empleo-publico/convocatoria-de-proceso-de-seleccion-para-la-cobertura-de-15-puestos-de-personal"
+ }
+}
