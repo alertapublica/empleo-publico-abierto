@@ -231,5 +231,66 @@
   "at": "2026-11-28T07:07:23+00:00",
   "kind": "closed",
   "offer": "senasa:107-26"
+ },
+ {
+  "at": "2026-12-01T08:37:24+00:00",
+  "kind": "reopened",
+  "offer": "senasa:106-26"
+ },
+ {
+  "after": "2026-12-21",
+  "at": "2026-12-01T08:37:24+00:00",
+  "before": "2026-11-27",
+  "kind": "deadline_changed",
+  "offer": "senasa:106-26"
+ },
+ {
+  "after": "2026-12-21",
+  "at": "2026-12-01T08:37:24+00:00",
+  "before": "2026-12-01",
+  "kind": "deadline_changed",
+  "offer": "senasa:98-26"
+ },
+ {
+  "after": "2026-12-21",
+  "at": "2026-12-01T08:37:24+00:00",
+  "before": "2026-12-01",
+  "kind": "deadline_changed",
+  "offer": "senasa:97-26"
+ },
+ {
+  "after": "2026-12-21",
+  "at": "2026-12-01T08:37:24+00:00",
+  "before": "2026-12-01",
+  "kind": "deadline_changed",
+  "offer": "senasa:93-26"
+ },
+ {
+  "after": "2026-12-21",
+  "at": "2026-12-01T08:37:24+00:00",
+  "before": "2026-12-01",
+  "kind": "deadline_changed",
+  "offer": "senasa:73-26"
+ },
+ {
+  "after": "2026-12-21",
+  "at": "2026-12-01T08:37:24+00:00",
+  "before": "2026-12-01",
+  "kind": "deadline_changed",
+  "offer": "senasa:87-26"
+ },
+ {
+  "after": "2026-12-21",
+  "at": "2026-12-01T08:37:24+00:00",
+  "before": "2026-12-01",
+  "kind": "deadline_changed",
+  "offer": "senasa:41-26"
+ },
+ {
+  "after": "2026-12-21",
+  "at": "2026-12-01T08:37:24+00:00",
+  "before": "2026-12-01",
+  "kind": "deadline_changed",
+  "offer": "senasa:21-26"
  }
 ]

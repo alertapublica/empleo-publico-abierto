@@ -60,5 +60,17 @@
   "at": "2026-11-30T10:37:24+00:00",
   "kind": "closed",
   "offer": "idival:1506"
+ },
+ {
+  "at": "2026-12-01T08:37:24+00:00",
+  "kind": "reopened",
+  "offer": "idival:1506"
+ },
+ {
+  "after": "2026-12-10",
+  "at": "2026-12-01T08:37:24+00:00",
+  "before": "2026-12-06",
+  "kind": "deadline_changed",
+  "offer": "idival:1506"
  }
 ]
