@@ -35,11 +35,11 @@ jobs:
       name: github-pages
       url: ${{ steps.despliegue.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           # La última versión de main, no la del lanzamiento: si esperó en la cola a otra ejecución, trae sus datos y no choca al guardar.
           ref: main
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
           cache: pip
@@ -88,11 +88,11 @@ jobs:
           TELEGRAM_BOT: ${{ vars.TELEGRAM_BOT }}
           # Clave pública de Turnstile: mientras la variable no exista, la web no ofrece el correo.
           CORREO_SITEKEY: ${{ vars.CORREO_SITEKEY }}
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
       - id: despliegue
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
       # Avisos a Google con la Indexing API de las fichas con marcado JobPosting que cambian (empleo/indexing.py),
       # justo después de publicar. Si algo falla, la web ya está publicada: queda un aviso en el resumen.
