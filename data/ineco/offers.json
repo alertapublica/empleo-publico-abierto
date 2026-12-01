@@ -4156,7 +4156,7 @@
  "3281597": {
   "apply_url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3281597",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-01T13:07:37+00:00",
   "code": "28049",
   "company": "Ineco",
   "contract": null,
@@ -4173,7 +4173,7 @@
   "kind": null,
   "listed_deadline": null,
   "location": "Valencia",
-  "missed_runs": 2,
+  "missed_runs": 3,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -4211,7 +4211,7 @@
   ],
   "source": "ineco",
   "source_title": "28049 - Generalista de Proyectos de Carreteras y Viales",
-  "status": "open",
+  "status": "closed",
   "title": "Generalista de Proyectos de Carreteras y Viales",
   "url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3281597"
  },
@@ -11038,7 +11038,7 @@
  "3369199": {
   "apply_url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3369199",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-01T13:07:37+00:00",
   "code": "28984",
   "company": "Ineco",
   "contract": null,
@@ -11055,7 +11055,7 @@
   "kind": "beca",
   "listed_deadline": null,
   "location": "Madrid",
-  "missed_runs": 2,
+  "missed_runs": 3,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -11093,7 +11093,7 @@
   ],
   "source": "ineco",
   "source_title": "28984 - Beca Responsabilidad Social Corporativa",
-  "status": "open",
+  "status": "closed",
   "title": "Beca Responsabilidad Social Corporativa",
   "url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3369199"
  },

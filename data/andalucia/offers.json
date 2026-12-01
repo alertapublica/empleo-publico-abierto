@@ -1584,5 +1584,62 @@
   "status": "closed",
   "title": "OPERADOR/A MONTADOR/A DE VIDEO - MÁLAGA",
   "url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/698140.html"
+ },
+ "698644": {
+  "apply_url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/698644.html",
+  "category": null,
+  "closed_at": null,
+  "code": "01-2026-54193",
+  "company": "Agencia de Medio Ambiente y Agua de Andalucía, M.P.",
+  "contract": "Duración determinada- interinidad",
+  "country": null,
+  "deadline": "2026-12-06",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-01T13:07:37+00:00",
+  "id": "andalucia:698644",
+  "kind": "temporal",
+  "listed_deadline": "2026-12-06",
+  "location": "Algeciras (Cádiz)",
+  "missed_runs": 0,
+  "opens_on": "2026-12-02",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": 1,
+  "published_on": "2026-12-01",
+  "ref": "698644",
+  "region": "Andalucía",
+  "sections": [
+   {
+    "html": "<p><strong>Tipo de convocatoria:</strong> Oferta genérica SAE</p><p><strong>Perfil del puesto de trabajo:</strong> Perfil subalterno y de oficios</p><p><strong>Titulación oficial requerida:</strong> Graduado en enseñanza secundaria obligatoria (ESO)/ Graduado escolar (EGB)</p><p><strong>Titulación específica requerida:</strong> E.S.O. Formación profesional grado medio o certificado profesionalidad nivel 2</p>",
+    "level": 2,
+    "title": "Datos de la convocatoria"
+   },
+   {
+    "html": "<p>Actuaciones de apoyo relacionadas con las características, hábitos y comportamiento de la fauna dentro de las instalaciones del CEGMA del Estrecho, cuidado y avituallamiento de especies a través de técnicas, herramientas y material especifico de observación, medición y valoración. Incluye la posibilidad de apoyo al Programa de Varamientos, así como el apoyo a otros planes y programas de conservación y/o recuperación que la Consejería tenga activos en la provincia de Cádiz; atención al público, mantenimiento de las instalaciones y educación ambiental.</p>",
+    "level": 2,
+    "title": "Funciones"
+   },
+   {
+    "html": "<p>Carne conducir B\n6 mese experiencia.\nLunes a viernes turnos de mañana o tarde</p>",
+    "level": 2,
+    "title": "Otros requisitos"
+   },
+   {
+    "html": "<ul><li><a href=\"https://www.juntadeandalucia.es/sites/default/files/2026-12/01-2026-54193%20Convocatoria%20de%20la%20oferta.pdf\">Convocatoria de la oferta</a></li></ul>",
+    "level": 2,
+    "title": "Convocatoria y bases de la oferta"
+   }
+  ],
+  "source": "andalucia",
+  "source_title": null,
+  "status": "open",
+  "title": "Auxiliar del Medio Natural Biodiversidad",
+  "url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/698644.html"
  }
 }
