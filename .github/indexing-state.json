@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-01",
- "enviados": 16,
+ "enviados": 17,
  "urls": {
   "https://alertapublica.es/ofertas/bsm-1356558055/": {
    "acuse": "2026-11-29T09:30:39+00:00",
@@ -980,6 +980,11 @@
   "https://alertapublica.es/ofertas/tragsa-58305/": {
    "acuse": "2026-11-28T08:26:14+00:00",
    "huella": "ee4ce993cfc470a928c45ab7a6836ec4800556a65d8b5f861d422748c840dc3d",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/tragsa-58310/": {
+   "acuse": "2026-12-01T16:14:07+00:00",
+   "huella": "ca8171223458046e08998fac97632ef7c26aa1c6d8426ce84bc1da515e2316c9",
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/tragsa-58311/": {
