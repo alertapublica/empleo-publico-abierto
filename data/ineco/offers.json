@@ -5765,6 +5765,68 @@
   "title": "Técnico/a en Servidumbres Aeronáuticas",
   "url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3302183"
  },
+ "3303234": {
+  "apply_url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3303234",
+  "category": null,
+  "closed_at": null,
+  "code": "28385",
+  "company": "Ineco",
+  "contract": null,
+  "country": "España",
+  "deadline": null,
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-01T16:37:26+00:00",
+  "id": "ineco:3303234",
+  "kind": "beca",
+  "listed_deadline": null,
+  "location": "Madrid",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": 1,
+  "published_on": "2026-12-01",
+  "ref": "3303234",
+  "region": "Comunidad de Madrid",
+  "sections": [
+   {
+    "html": "<p>CONSULTORÍA</p>",
+    "level": 2,
+    "title": "Oficina"
+   },
+   {
+    "html": "<p>Ingeniería y consultoría de referencia en el ámbito de la movilidad sostenible y la transformación digital<br/><br/>Ineco lleva 55 años diseñando soluciones integrales, innovadoras y tecnológicas que han permitido avanzar hacia un nuevo modelo de movilidad más sostenible y más segura. Soluciones que contribuyen de manera directa en la mejora de la calidad de vida de millones de personas.<br/><br/>Con un equipo multidisciplinar de más de 6.000 profesionales, la empresa está presente en todos los continentes donde despliega su experiencia y capacidad para afrontar trabajos técnicamente complejos gracias a su conocimiento especializado y a la aplicación de la tecnología más avanzada y vanguardista.</p>",
+    "level": 2,
+    "title": "Descripción"
+   },
+   {
+    "html": "<p>Apoyo al equipo de diseño y comunicación del área de consultoría, desarrollando identidades corporativas (concepto, sistema visual y aplicaciones).<br/>Elaboración de presentaciones, resúmenes ejecutivos y planes estratégicos, así como dar soporte a las necesidades de cliente.<br/>Manejo en el uso de tipografías, composición, uso del color y lenguaje de marca.<br/>Manejo con el uso de la Suite de Adobe.<br/>Proactividad, organización, comunicación y cumplimiento de plazos.</p>",
+    "level": 2,
+    "title": "Funciones"
+   },
+   {
+    "html": "<p>Años de experiencia en el puesto: &lt;= 2 años<br/>Titulación: Licenciatura Periodismo, Grado en Marketing, Licenciatura en Comunicación Audiovisual, Multimedia y Educación en la Red, Otros estudios universitarios.<br/>Idiomas: Inglés - B2</p>",
+    "level": 2,
+    "title": "Requisitos"
+   },
+   {
+    "html": "<p>¡En INECO apostamos por el Talento Joven!<br/>Ofrecemos la oportunidad de realizar las prácticas formativas dentro de un equipo real de trabajo, donde serás mentorizado y acompañado durante todo el proceso para tu crecimiento profesional en la empresa.<br/>Ineco tiene como base entornos de trabajo retadores y estimulantes que promueven el desarrollo personal y profesional.<br/>Formarás parte de proyectos punteros tanto nacionales como internacionales, con un plan de desarrollo y formación personalizada. Con la oportunidad de participar en programas de formación de alto valor añadido como foros de gran relevancia, además de tener polivalencia para rotar en diferentes disciplinas, garantizando el cumplimiento de los principios de igualdad, mérito y capacidad, así como la trasparencia, objetividad e igualdad de oportunidades.<br/>Somos un equipo multidisciplinar de trabajo que prioriza la innovación, orientación al logro, adaptación al cambio, flexibilidad y el trabajo en equipo.<br/>¡Únete al equipo Ineco!<br/>¡Dale un impulso a tu carrera profesional!</p>",
+    "level": 2,
+    "title": "Se ofrece"
+   }
+  ],
+  "source": "ineco",
+  "source_title": "28385 - Beca en Diseño y Comunicación Corporativa.",
+  "status": "open",
+  "title": "Beca en Diseño y Comunicación Corporativa.",
+  "url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3303234"
+ },
  "3303867": {
   "apply_url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3303867",
   "category": null,
@@ -11224,7 +11286,7 @@
  "3369395": {
   "apply_url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3369395",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-01T16:37:26+00:00",
   "code": "28777",
   "company": "Ineco",
   "contract": null,
@@ -11241,7 +11303,7 @@
   "kind": null,
   "listed_deadline": null,
   "location": "Madrid",
-  "missed_runs": 2,
+  "missed_runs": 3,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -11279,7 +11341,7 @@
   ],
   "source": "ineco",
   "source_title": "28777-Técnico/a de bases de datos",
-  "status": "open",
+  "status": "closed",
   "title": "Técnico/a de bases de datos",
   "url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3369395"
  },
