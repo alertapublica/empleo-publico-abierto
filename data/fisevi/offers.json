@@ -245,7 +245,7 @@
  "18616": {
   "apply_url": "https://fisevi.com/grado-universitario-en-biologia-nivel-2-meces-grado-minimo-ref-303-26-huvm/",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-01T05:07:30+00:00",
   "code": "303/26 HUVM",
   "company": "FISEVI",
   "contract": "Contrato temporal de sustitución de persona trabajadora (art. 15.3 del Estatuto de los Trabajadores)",
@@ -262,7 +262,7 @@
   "kind": null,
   "listed_deadline": "2026-11-30",
   "location": "Sevilla",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -274,7 +274,7 @@
   "sections": [],
   "source": "fisevi",
   "source_title": "Grado Universitario en Biología (NIVEL 2 MECES: GRADO, mínimo) REF: 303/26 HUVM",
-  "status": "open",
+  "status": "closed",
   "title": "Grado Universitario en Biología (NIVEL 2 MECES: GRADO, mínimo)",
   "url": "https://fisevi.com/grado-universitario-en-biologia-nivel-2-meces-grado-minimo-ref-303-26-huvm/"
  },

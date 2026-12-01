@@ -462,7 +462,7 @@
  "2026-pi90": {
   "apply_url": "https://ssp.ua.es/es/selecinvest/03-personal-investigador/2026/pi90/convocatoria-i-pi-90-26.html",
   "category": "Investigador/a Júnior",
-  "closed_at": null,
+  "closed_at": "2026-12-01T05:07:30+00:00",
   "code": "I-PI 90-26",
   "company": "Universidad de Alicante",
   "contract": "contratación indefinida",
@@ -478,7 +478,7 @@
   "kind": "indefinido",
   "listed_deadline": "2026-11-30",
   "location": "Comunitat Valenciana",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-17",
   "parent_ref": null,
   "place": null,
@@ -506,7 +506,7 @@
   ],
   "source": "ua",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Personal investigador junior para colaborar con con la línea de investigación financiada «Productividad, Riesgo y Políticas Macroeconómicas»",
   "url": "https://ssp.ua.es/es/selecinvest/03-personal-investigador/2026/pi90/convocatoria-i-pi-90-26.html"
  },

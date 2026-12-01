@@ -92,6 +92,24 @@
   "url": "https://cuestionarios.emacsa.es/convocatoria/17",
   "via": "otro"
  },
+ "emacsa:326b5f7fae0e": {
+  "access": null,
+  "apply_url": null,
+  "contract": null,
+  "date": "2026-11-24",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-12-01T05:07:30+00:00",
+  "location": null,
+  "process": "Auxiliar Técnico Operaciones",
+  "process_url": "https://cuestionarios.emacsa.es/convocatoria/28",
+  "source": "emacsa",
+  "state": "curso",
+  "system": null,
+  "title": "Rectificación de error material en las bases",
+  "url": "https://cuestionarios.emacsa.es/convocatoria/28",
+  "via": "otro"
+ },
  "emacsa:41d638761480": {
   "access": null,
   "apply_url": null,
@@ -423,6 +441,24 @@
   "system": null,
   "title": "Anuncio de la modificación del tribunal de la convocatoria",
   "url": "https://cuestionarios.emacsa.es/convocatoria/27",
+  "via": "otro"
+ },
+ "emacsa:ed7794f518e2": {
+  "access": null,
+  "apply_url": null,
+  "contract": null,
+  "date": "2026-11-03",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-12-01T05:07:30+00:00",
+  "location": null,
+  "process": "Auxiliar Técnico Operaciones",
+  "process_url": "https://cuestionarios.emacsa.es/convocatoria/28",
+  "source": "emacsa",
+  "state": "curso",
+  "system": null,
+  "title": "Convocatoria y bases",
+  "url": "https://cuestionarios.emacsa.es/convocatoria/28",
   "via": "otro"
  }
 }

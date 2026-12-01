@@ -48,5 +48,15 @@
   "at": "2026-11-30T05:07:35+00:00",
   "kind": "new",
   "offer": "gesplan:__trashed"
+ },
+ {
+  "at": "2026-12-01T05:07:30+00:00",
+  "kind": "closed",
+  "offer": "gesplan:__trashed"
+ },
+ {
+  "at": "2026-12-01T05:07:30+00:00",
+  "kind": "closed",
+  "offer": "gesplan:ftv-gestor-a-de-recursos-emergencias"
  }
 ]

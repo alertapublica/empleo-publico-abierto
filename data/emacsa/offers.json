@@ -112,7 +112,7 @@
  "28": {
   "apply_url": "https://cuestionarios.emacsa.es/inscripciones/28",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-01T05:07:30+00:00",
   "code": null,
   "company": "EMACSA",
   "contract": null,
@@ -127,7 +127,7 @@
   "kind": null,
   "listed_deadline": "2026-11-30",
   "location": "Córdoba",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-04",
   "parent_ref": null,
   "place": null,
@@ -155,7 +155,7 @@
   ],
   "source": "emacsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Auxiliar Técnico Operaciones",
   "url": "https://cuestionarios.emacsa.es/convocatoria/28"
  }

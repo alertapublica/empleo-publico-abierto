@@ -510,7 +510,7 @@
  "2297": {
   "apply_url": "https://idibell.fundanetsuite.com/convocatoriaspropias/es/Convocatorias/VerConvocatoria/2297",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-01T05:07:30+00:00",
   "code": "26-151_MS_CS",
   "company": "IDIBELL",
   "contract": "Temporary contract to cover a sick leave",
@@ -525,7 +525,7 @@
   "kind": null,
   "listed_deadline": "2026-11-30",
   "location": "Cataluña",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-10-30",
   "parent_ref": null,
   "place": null,
@@ -549,7 +549,7 @@
   ],
   "source": "idibell",
   "source_title": "26-151_MS_CS Administrative Technician for the Fundraising Area (Sick Leave Cover)",
-  "status": "open",
+  "status": "closed",
   "title": "Administrative Technician for the Fundraising Area (Sick Leave Cover)",
   "url": "https://idibell.fundanetsuite.com/convocatoriaspropias/es/Convocatorias/VerConvocatoria/2297"
  },
@@ -1906,7 +1906,7 @@
  "2375": {
   "apply_url": "https://idibell.fundanetsuite.com/convocatoriaspropias/es/Convocatorias/VerConvocatoria/2375",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-01T05:07:30+00:00",
   "code": "26-178_SS_JC",
   "company": "IDIBELL",
   "contract": "Permanent linked to a project",
@@ -1923,7 +1923,7 @@
   "kind": null,
   "listed_deadline": "2026-11-30",
   "location": "Cataluña",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-16",
   "parent_ref": null,
   "place": null,
@@ -1947,7 +1947,7 @@
   ],
   "source": "idibell",
   "source_title": "26-178_SS_JC - Postdoctoral Researcher - Biostatistics and Data Science – BIO-HEART",
-  "status": "open",
+  "status": "closed",
   "title": "Postdoctoral Researcher - Biostatistics and Data Science – BIO-HEART",
   "url": "https://idibell.fundanetsuite.com/convocatoriaspropias/es/Convocatorias/VerConvocatoria/2375"
  },

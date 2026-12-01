@@ -85,7 +85,7 @@
  "112641": {
   "apply_url": "https://www.unileon.es/convocatorias-ptgas-pdi/convocatoria-de-plaza-de-personal-con-cargo-al-proyecto-ae609-personal",
   "category": "Personal técnico",
-  "closed_at": null,
+  "closed_at": "2026-12-01T05:07:30+00:00",
   "code": "AE609",
   "company": "Universidad de León",
   "contract": null,
@@ -102,7 +102,7 @@
   "kind": null,
   "listed_deadline": "2026-11-30",
   "location": "Castilla y León",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-23",
   "parent_ref": null,
   "place": null,
@@ -120,7 +120,7 @@
   ],
   "source": "unileon",
   "source_title": "Convocatoria de Plaza de Personal con cargo al Proyecto AE609. Personal Técnico",
-  "status": "open",
+  "status": "closed",
   "title": "Personal técnico · Proyecto AE609",
   "url": "https://www.unileon.es/convocatorias-ptgas-pdi/convocatoria-de-plaza-de-personal-con-cargo-al-proyecto-ae609-personal"
  },

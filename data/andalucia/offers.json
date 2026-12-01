@@ -1120,7 +1120,7 @@
  "697621": {
   "apply_url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/697621.html",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-01T05:07:30+00:00",
   "code": null,
   "company": "Agencia Pública Empresarial de la Radio y Televisión de Andalucía",
   "contract": "Duración determinada- interinidad",
@@ -1137,7 +1137,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-11-30",
   "location": "SAN JUAN DE AZNALFARACHE (Sevilla)",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-26",
   "parent_ref": null,
   "place": null,
@@ -1165,7 +1165,7 @@
   ],
   "source": "andalucia",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "JEFE/A DE RADIOENLACES Y UNIDADES MÓVILES",
   "url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/697621.html"
  },
@@ -1276,7 +1276,7 @@
  "698092": {
   "apply_url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/698092.html",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-01T05:07:30+00:00",
   "code": null,
   "company": "Canal Sur Radio y Televisión, S.A.",
   "contract": "Duración determinada- eventual por circunstancias de la producción",
@@ -1293,7 +1293,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-11-30",
   "location": "SAN JUAN DE AZNALFARACHE (Sevilla)",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-26",
   "parent_ref": null,
   "place": null,
@@ -1321,7 +1321,7 @@
   ],
   "source": "andalucia",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "CÁMARA OPERADOR/A - SAN JUAN DE AZNALFARACHE",
   "url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/698092.html"
  },
@@ -1380,7 +1380,7 @@
  "698107": {
   "apply_url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/698107.html",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-01T05:07:30+00:00",
   "code": null,
   "company": "Canal Sur Radio y Televisión, S.A.",
   "contract": "Duración determinada- eventual por circunstancias de la producción",
@@ -1397,7 +1397,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-11-30",
   "location": "CÁDIZ (Cádiz)",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-26",
   "parent_ref": null,
   "place": null,
@@ -1425,7 +1425,7 @@
   ],
   "source": "andalucia",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "CÁMARA OPERADOR/A - CÁDIZ",
   "url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/698107.html"
  },
@@ -1536,7 +1536,7 @@
  "698140": {
   "apply_url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/698140.html",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-01T05:07:30+00:00",
   "code": null,
   "company": "Canal Sur Radio y Televisión, S.A.",
   "contract": "Duración determinada- eventual por circunstancias de la producción",
@@ -1553,7 +1553,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-11-30",
   "location": "MÁLAGA (Málaga)",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-26",
   "parent_ref": null,
   "place": null,
@@ -1581,7 +1581,7 @@
   ],
   "source": "andalucia",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "OPERADOR/A MONTADOR/A DE VIDEO - MÁLAGA",
   "url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/698140.html"
  }
