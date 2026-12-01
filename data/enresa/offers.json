@@ -172,5 +172,52 @@
   "status": "closed",
   "title": "PERSONAL DE OFICIOS EN EL SERVICIO DE MANTENIMIENTO DEL C.A. EL CABRIL",
   "url": "https://www.enresa.es/esp/empleo"
+ },
+ "DO-DE-26-055": {
+  "apply_url": "https://www.enresa.es/documentos/Convocatoria_externa_P._Tit._Oficina_Tecnica_SMG__DO-DE-26-055_.pdf",
+  "category": "Acceso libre",
+  "closed_at": null,
+  "code": "DO-DE-26-055",
+  "company": "Enresa",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-17",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-01T10:37:27+00:00",
+  "id": "enresa:DO-DE-26-055",
+  "kind": "indefinido",
+  "listed_deadline": "2026-12-17",
+  "location": "Santa María de Garoña",
+  "missed_runs": 0,
+  "opens_on": "2026-12-02",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 1,
+  "positions": 1,
+  "published_on": null,
+  "ref": "DO-DE-26-055",
+  "region": "Castilla y León",
+  "sections": [
+   {
+    "html": "<p>CONVOCATORIA DE PROCESO SELECTIVO PARA LA COBERTURA DE VACANTE DE UN PUESTO DE TRABAJO DE PERSONAL TITULADO EN LA OFICINA TÉCNICA EN LA C.N. SANTA MARÍA DE GAROÑA MEDIANTE ACCESO LIBRE EN LA EMPRESA NACIONAL DE RESIDUOS RADIACTIVOS, S.A., S.M.E. (ENRESA)</p><p>Plazo de presentación de candidaturas: del 02/12/2026 al 17/12/2026.</p>",
+    "level": 2,
+    "title": "Convocatoria"
+   },
+   {
+    "html": "<ul><li><a href=\"https://www.enresa.es/documentos/6._Declaracion__DO-DE-26-055_.docx\">Anexo Declaración de no estar inhabilitado y de veracidad</a></li><li><a href=\"https://www.enresa.es/documentos/Anexo_Formulario_26-055.docx\">Anexo Formulario de presentación de candidatura</a></li><li><a href=\"https://www.enresa.es/documentos/Convocatoria_externa_P._Tit._Oficina_Tecnica_SMG__DO-DE-26-055_.pdf\">Convocatoria de proceso selectivo</a></li></ul>",
+    "level": 2,
+    "title": "Documentos de la convocatoria"
+   }
+  ],
+  "source": "enresa",
+  "source_title": null,
+  "status": "open",
+  "title": "PERSONAL TITULADO EN LA OFICINA TÉCNICA EN LA C.N. SANTA MARÍA DE GAROÑA",
+  "url": "https://www.enresa.es/esp/empleo"
  }
 }

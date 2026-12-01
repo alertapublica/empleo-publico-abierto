@@ -11658,7 +11658,7 @@
  "3372199": {
   "apply_url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3372199",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-01T10:37:27+00:00",
   "code": "29018",
   "company": "Ineco",
   "contract": null,
@@ -11675,7 +11675,7 @@
   "kind": "beca",
   "listed_deadline": null,
   "location": "Madrid",
-  "missed_runs": 2,
+  "missed_runs": 3,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -11713,7 +11713,7 @@
   ],
   "source": "ineco",
   "source_title": "29018 - Beca de Planificación Aeroportuaria",
-  "status": "open",
+  "status": "closed",
   "title": "Beca de Planificación Aeroportuaria",
   "url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3372199"
  },
