@@ -1,7 +1,37 @@
 {
+ "adif": {
+  "desde": "2026-12-01T09:07:35+00:00",
+  "lecturas": 1,
+  "resultado": "error"
+ },
+ "apb": {
+  "desde": "2026-12-01T09:07:35+00:00",
+  "lecturas": 1,
+  "resultado": "error"
+ },
+ "emacsa": {
+  "desde": "2026-12-01T09:07:35+00:00",
+  "lecturas": 1,
+  "resultado": "error"
+ },
  "emasesa": {
   "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 243,
+  "lecturas": 244,
+  "resultado": "error"
+ },
+ "fisevi": {
+  "desde": "2026-12-01T09:07:35+00:00",
+  "lecturas": 1,
+  "resultado": "error"
+ },
+ "idibaps": {
+  "desde": "2026-12-01T09:07:35+00:00",
+  "lecturas": 1,
+  "resultado": "error"
+ },
+ "irycis": {
+  "desde": "2026-12-01T09:07:35+00:00",
+  "lecturas": 1,
   "resultado": "error"
  }
 }
