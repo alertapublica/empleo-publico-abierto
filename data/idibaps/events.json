@@ -541,5 +541,27 @@
   "at": "2026-12-02T05:07:24+00:00",
   "kind": "closed",
   "offer": "idibaps:FU-369/2026"
+ },
+ {
+  "at": "2026-12-02T10:37:32+00:00",
+  "kind": "reopened",
+  "offer": "idibaps:FU-369/2026"
+ },
+ {
+  "after": "2026-12-08",
+  "at": "2026-12-02T10:37:32+00:00",
+  "before": "2026-12-01",
+  "kind": "deadline_changed",
+  "offer": "idibaps:FU-369/2026"
+ },
+ {
+  "at": "2026-12-02T10:37:32+00:00",
+  "kind": "new",
+  "offer": "idibaps:FU-383/2026"
+ },
+ {
+  "at": "2026-12-02T10:37:32+00:00",
+  "kind": "new",
+  "offer": "idibaps:FU-384/2026"
  }
 ]
