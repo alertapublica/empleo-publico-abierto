@@ -2,7 +2,7 @@
  "convocatoria-publica-ordinaria-142026-contratracion-persoal-colaborar-actividades-proxectos-investigacion": {
   "apply_url": "https://sede.usc.es/formularios/solicitudes/contratacion.htm",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-02T05:07:24+00:00",
   "code": null,
   "company": "Universidade de Santiago de Compostela",
   "contract": null,
@@ -19,7 +19,7 @@
   "kind": null,
   "listed_deadline": "2026-12-01",
   "location": "Galicia",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-25",
   "parent_ref": null,
   "place": null,
@@ -44,7 +44,7 @@
   ],
   "source": "usc",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Convocatoria Pública Ordinaria 14/2026 de contratración de persoal para colaborar nas actividades e proxectos de investigación",
   "url": "https://www.usc.gal/gl/investigar-na-usc/convocatorias/convocatoria-publica-ordinaria-142026-contratracion-persoal-colaborar-actividades-proxectos-investigacion"
  }

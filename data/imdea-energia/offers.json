@@ -2,7 +2,7 @@
  "453": {
   "apply_url": "https://jobs.energy.imdea.org/es/offer/453",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-02T05:07:24+00:00",
   "code": "26.76 TN6 PRE",
   "company": "IMDEA Energía",
   "contract": null,
@@ -17,7 +17,7 @@
   "kind": null,
   "listed_deadline": "2026-12-01",
   "location": "Móstoles",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -60,7 +60,7 @@
   ],
   "source": "imdea-energia",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Investigador Predoctoral para trabajar en reactores nucleares avanzados formadores de red para la resiliencia frente a apagones de infraestructuras críticas, industria y centros de datos",
   "url": "https://jobs.energy.imdea.org/es/offer/453"
  },

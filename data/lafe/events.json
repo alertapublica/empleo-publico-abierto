@@ -255,5 +255,10 @@
   "before": "2026-12-02",
   "kind": "deadline_changed",
   "offer": "lafe:193/2026"
+ },
+ {
+  "at": "2026-12-02T05:07:24+00:00",
+  "kind": "closed",
+  "offer": "lafe:194/2026"
  }
 ]

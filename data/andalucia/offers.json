@@ -1755,5 +1755,62 @@
   "status": "open",
   "title": "Auxiliar del Medio Natural Biodiversidad",
   "url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/698650.html"
+ },
+ "698713": {
+  "apply_url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/698713.html",
+  "category": null,
+  "closed_at": null,
+  "code": null,
+  "company": "Sociedad Andaluza para el Desarrollo de las Telecomunicaciones, S.A.M.P. (SANDETEL)",
+  "contract": "Indefinido",
+  "country": null,
+  "deadline": "2026-12-30",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-02T05:07:24+00:00",
+  "id": "andalucia:698713",
+  "kind": "indefinido",
+  "listed_deadline": "2026-12-30",
+  "location": "Sevilla (Sevilla)",
+  "missed_runs": 0,
+  "opens_on": "2026-12-01",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": 1,
+  "published_on": "2026-11-30",
+  "ref": "698713",
+  "region": "Andalucía",
+  "sections": [
+   {
+    "html": "<p><strong>Tipo de convocatoria:</strong> Oferta de empleo</p><p><strong>Perfil del puesto de trabajo:</strong> Perfil técnico especialista o experto</p><p><strong>Titulación oficial requerida:</strong> Grado Universitario/ Licenciatura e Ingenierías/ Diplomaturas e Ingenierías Técnicas</p><p><strong>Titulación específica requerida:</strong> VER CONVOCATORIA</p>",
+    "level": 2,
+    "title": "Datos de la convocatoria"
+   },
+   {
+    "html": "<p>VER CONVOCATORIA</p>",
+    "level": 2,
+    "title": "Funciones"
+   },
+   {
+    "html": "<p>VER CONVOCATORIA</p>",
+    "level": 2,
+    "title": "Otros requisitos"
+   },
+   {
+    "html": "<ul><li><a href=\"https://www.juntadeandalucia.es/boja/2026/231/35\">Acuerdo de 24 de noviembre de 2026, de la Sociedad Andaluza para el Desarrollo de las Telecomunicaciones, S.A., Medio Propio (Sandetel), por el que se anuncia convocatoria pública del puesto con carácter indefinido, de un/a Técnico/a en el Departamento de Ingeniería y Soluciones.</a></li></ul>",
+    "level": 2,
+    "title": "Convocatoria y bases de la oferta"
+   }
+  ],
+  "source": "andalucia",
+  "source_title": null,
+  "status": "open",
+  "title": "Técnico/a en el Departamento de Ingeniería y Soluciones.",
+  "url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/698713.html"
  }
 }

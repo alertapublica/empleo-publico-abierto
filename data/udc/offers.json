@@ -1380,5 +1380,213 @@
   "status": "open",
   "title": "Investigador/a contratado/a doutor/a a tempo completo · Facultade de Dereito",
   "url": "https://sede.udc.gal/services/electronic_board/EXP2026/012995"
+ },
+ "2026-cp-288": {
+  "apply_url": "https://sede.udc.gal/services/electronic_board/EXP2026/013148",
+  "category": null,
+  "closed_at": null,
+  "code": "2026/CP/288",
+  "company": "Universidade da Coruña",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-10",
+  "deadline_rule": "5 días hábiles a partir del día siguiente al de la publicación en el tablón de anuncios de la Sede electrónica de la UDC",
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-02T05:07:24+00:00",
+  "id": "udc:2026-cp-288",
+  "kind": null,
+  "listed_deadline": null,
+  "location": "Galicia",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": null,
+  "published_on": "2026-12-02",
+  "ref": "2026-cp-288",
+  "region": "Galicia",
+  "sections": [
+   {
+    "html": "<p>FOMENTO DE LA INVESTIGACIÓN Y REALIZACIÓN DE PRUEBAS DE CONTROL DE CALIDAD DE LOS HIDROCARBUROS EN GALICIA</p>",
+    "level": 2,
+    "title": "Proyecto"
+   },
+   {
+    "html": "<p>5 días hábiles a partir del día siguiente al de la publicación en el tablón de anuncios de la Sede electrónica de la UDC.</p>",
+    "level": 2,
+    "title": "Plazo de presentación"
+   },
+   {
+    "html": "<ul><li><a href=\"https://sede.udc.gal/services/electronic_board/EXP2026/013148/document?logicalId=04198230-1151-423c-b473-f324246fbf71&amp;documentCsv=K55KGM25VDEKN3JUT3F78RNK\">Anuncio GL [pdf]</a></li><li><a href=\"https://sede.udc.gal/services/electronic_board/EXP2026/013148/document?logicalId=0e21fa17-19ca-4612-8c19-6cef3d8a1ae8&amp;documentCsv=9OG0J9LB69KLV66VKQIR09NH\">Anuncio ES [pdf]</a></li></ul>",
+    "level": 2,
+    "title": "Documentos"
+   }
+  ],
+  "source": "udc",
+  "source_title": "Convoc. contratación 2026/CP/288 ControlQ_LABCOMB_CITENI",
+  "status": "open",
+  "title": "Axudante de Apoio á Investigación a tempo completo · ControlQ_LABCOMB_CITENI",
+  "url": "https://sede.udc.gal/services/electronic_board/EXP2026/013148"
+ },
+ "2026-cp-289": {
+  "apply_url": "https://sede.udc.gal/services/electronic_board/EXP2026/013150",
+  "category": null,
+  "closed_at": null,
+  "code": "2026/CP/289",
+  "company": "Universidade da Coruña",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-10",
+  "deadline_rule": "5 días hábiles a partir del día siguiente al de la publicación en el tablón de anuncios de la Sede electrónica de la UDC",
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-02T05:07:24+00:00",
+  "id": "udc:2026-cp-289",
+  "kind": null,
+  "listed_deadline": null,
+  "location": "Galicia",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": null,
+  "published_on": "2026-12-02",
+  "ref": "2026-cp-289",
+  "region": "Galicia",
+  "sections": [
+   {
+    "html": "<p>FOMENTO DE LA INVESTIGACIÓN Y REALIZACIÓN DE PRUEBAS DE CONTROL DE CALIDAD DE LOS HIDROCARBUROS EN GALICIA</p>",
+    "level": 2,
+    "title": "Proyecto"
+   },
+   {
+    "html": "<p>5 días hábiles a partir del día siguiente al de la publicación en el tablón de anuncios de la Sede electrónica de la UDC.</p>",
+    "level": 2,
+    "title": "Plazo de presentación"
+   },
+   {
+    "html": "<ul><li><a href=\"https://sede.udc.gal/services/electronic_board/EXP2026/013150/document?logicalId=39f58417-310b-48a8-b015-a79cf4cf8e8f&amp;documentCsv=RIT8N4F64B10FCJMUJ45UHBO\">Anuncio GL [pdf]</a></li><li><a href=\"https://sede.udc.gal/services/electronic_board/EXP2026/013150/document?logicalId=b89d9e9d-5bf1-4d36-9080-1c180d36ff02&amp;documentCsv=I5R1E39GVR65P8ECJBUH2PTM\">Anuncio ES [pdf]</a></li></ul>",
+    "level": 2,
+    "title": "Documentos"
+   }
+  ],
+  "source": "udc",
+  "source_title": "Convoc. contratación 2026/CP/289 ControlQ_LABCOMB_CITENI",
+  "status": "open",
+  "title": "Técnico de Apoio á Investigación a tempo completo · ControlQ_LABCOMB_CITENI",
+  "url": "https://sede.udc.gal/services/electronic_board/EXP2026/013150"
+ },
+ "2026-cp-290": {
+  "apply_url": "https://sede.udc.gal/services/electronic_board/EXP2026/013154",
+  "category": null,
+  "closed_at": null,
+  "code": "2026/CP/290",
+  "company": "Universidade da Coruña",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-10",
+  "deadline_rule": "5 días hábiles a partir del día siguiente al de la publicación en el tablón de anuncios de la Sede electrónica de la UDC",
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-02T05:07:24+00:00",
+  "id": "udc:2026-cp-290",
+  "kind": null,
+  "listed_deadline": null,
+  "location": "Galicia",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": null,
+  "published_on": "2026-12-02",
+  "ref": "2026-cp-290",
+  "region": "Galicia",
+  "sections": [
+   {
+    "html": "<p>FOMENTO DE LA INVESTIGACIÓN Y REALIZACIÓN DE PRUEBAS DE CONTROL DE CALIDAD DE LOS HIDROCARBUROS EN GALICIA</p>",
+    "level": 2,
+    "title": "Proyecto"
+   },
+   {
+    "html": "<p>5 días hábiles a partir del día siguiente al de la publicación en el tablón de anuncios de la Sede electrónica de la UDC.</p>",
+    "level": 2,
+    "title": "Plazo de presentación"
+   },
+   {
+    "html": "<ul><li><a href=\"https://sede.udc.gal/services/electronic_board/EXP2026/013154/document?logicalId=da5628ad-4d5b-4e6b-b8bb-12befe1f0bea&amp;documentCsv=QMKFDQ1DRGEADMDHOJJVH18J\">Anuncio GL [pdf]</a></li><li><a href=\"https://sede.udc.gal/services/electronic_board/EXP2026/013154/document?logicalId=1ae20d91-eb4c-4201-8040-d5c491893e0b&amp;documentCsv=B9VB5K4AR1DPTSLCIF2D501F\">Anuncio ES [pdf]</a></li></ul>",
+    "level": 2,
+    "title": "Documentos"
+   }
+  ],
+  "source": "udc",
+  "source_title": "Convoc. contratación 2026/CP/290 ControlQ_LABCOMB_CITENI",
+  "status": "open",
+  "title": "Técnico Administrativo e de Xestión a tempo completo · ControlQ_LABCOMB_CITENI",
+  "url": "https://sede.udc.gal/services/electronic_board/EXP2026/013154"
+ },
+ "2026-cp-291": {
+  "apply_url": "https://sede.udc.gal/services/electronic_board/EXP2026/013159",
+  "category": null,
+  "closed_at": null,
+  "code": "2026/CP/291",
+  "company": "Universidade da Coruña",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-10",
+  "deadline_rule": "5 días hábiles a partir del día siguiente al de la publicación en el tablón de anuncios de la Sede electrónica de la UDC",
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-02T05:07:24+00:00",
+  "id": "udc:2026-cp-291",
+  "kind": null,
+  "listed_deadline": null,
+  "location": "Galicia",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": null,
+  "published_on": "2026-12-02",
+  "ref": "2026-cp-291",
+  "region": "Galicia",
+  "sections": [
+   {
+    "html": "<p>Proyectos de Generación de Conocimiento 2024</p>",
+    "level": 2,
+    "title": "Proyecto"
+   },
+   {
+    "html": "<p>5 días hábiles a partir del día siguiente al de la publicación en el tablón de anuncios de la Sede electrónica de la UDC.</p>",
+    "level": 2,
+    "title": "Plazo de presentación"
+   },
+   {
+    "html": "<ul><li><a href=\"https://sede.udc.gal/services/electronic_board/EXP2026/013159/document?logicalId=af97ac4f-bbcb-4f01-a79a-e416de5b0ffc&amp;documentCsv=1GIA1MJVJ54PU6TT6PSUP2E4\">Anuncio GL [pdf]</a></li><li><a href=\"https://sede.udc.gal/services/electronic_board/EXP2026/013159/document?logicalId=402dc46f-05e4-404d-85dc-ab51426dedac&amp;documentCsv=SNFLRMFEC2E9DM30TDOE440U\">Anuncio ES [pdf]</a></li></ul>",
+    "level": 2,
+    "title": "Documentos"
+   }
+  ],
+  "source": "udc",
+  "source_title": "Convoc. contratación 2026/CP/291 CICA",
+  "status": "open",
+  "title": "Técnico de Apoio á Investigación a tempo parcial · CICA",
+  "url": "https://sede.udc.gal/services/electronic_board/EXP2026/013159"
  }
 }

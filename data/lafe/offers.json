@@ -1222,7 +1222,7 @@
  "194/2026": {
   "apply_url": "https://www.iislafe.es/es/talento/empleo/4229/contratacion-de-personal-investigador-lider-o-senior-leading-researcher-r4-grupo-de-investigacion-biomedica-en-imagen-gibi-230#inscripcion",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-02T05:07:24+00:00",
   "code": "194/2026",
   "company": "Fundación para la Investigación del Hospital La Fe",
   "contract": null,
@@ -1238,7 +1238,7 @@
   "kind": null,
   "listed_deadline": "2026-12-01",
   "location": "Valencia",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -1256,7 +1256,7 @@
   ],
   "source": "lafe",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Contratación de Personal Investigador Líder o Senior (Leading Researcher, R4) - Grupo de Investigación Biomédica en Imagen (GIBI-230)",
   "url": "https://www.iislafe.es/es/talento/empleo/4229/contratacion-de-personal-investigador-lider-o-senior-leading-researcher-r4-grupo-de-investigacion-biomedica-en-imagen-gibi-230"
  },

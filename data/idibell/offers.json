@@ -1522,7 +1522,7 @@
  "2356": {
   "apply_url": "https://idibell.fundanetsuite.com/convocatoriaspropias/es/Convocatorias/VerConvocatoria/2356",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-02T05:07:24+00:00",
   "code": "26-172_SS_AG",
   "company": "IDIBELL",
   "contract": "Permanent by project",
@@ -1539,7 +1539,7 @@
   "kind": null,
   "listed_deadline": "2026-12-01",
   "location": "Cataluña",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-17",
   "parent_ref": null,
   "place": null,
@@ -1563,7 +1563,7 @@
   ],
   "source": "idibell",
   "source_title": "26-172_SS_AG Specialist Technician - Hematopoietic Stem Cell Biology and Leukemogenesis Group",
-  "status": "open",
+  "status": "closed",
   "title": "Specialist Technician - Hematopoietic Stem Cell Biology and Leukemogenesis Group",
   "url": "https://idibell.fundanetsuite.com/convocatoriaspropias/es/Convocatorias/VerConvocatoria/2356"
  },

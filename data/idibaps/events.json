@@ -516,5 +516,30 @@
   "before": "2026-11-15",
   "kind": "deadline_changed",
   "offer": "idibaps:FU-320/2026"
+ },
+ {
+  "at": "2026-12-02T05:07:24+00:00",
+  "kind": "closed",
+  "offer": "idibaps:FU-364/2026"
+ },
+ {
+  "at": "2026-12-02T05:07:24+00:00",
+  "kind": "closed",
+  "offer": "idibaps:FU-366/2026"
+ },
+ {
+  "at": "2026-12-02T05:07:24+00:00",
+  "kind": "closed",
+  "offer": "idibaps:FU-367/2026"
+ },
+ {
+  "at": "2026-12-02T05:07:24+00:00",
+  "kind": "closed",
+  "offer": "idibaps:FU-368/2026"
+ },
+ {
+  "at": "2026-12-02T05:07:24+00:00",
+  "kind": "closed",
+  "offer": "idibaps:FU-369/2026"
  }
 ]

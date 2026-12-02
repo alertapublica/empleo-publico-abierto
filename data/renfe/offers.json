@@ -2,7 +2,7 @@
  "1377711557": {
   "apply_url": "https://empleo.renfe.com/talentcommunity/apply/1377711557/?locale=es_ES",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-02T05:07:24+00:00",
   "code": null,
   "company": "Renfe Ingeniería y Mantenimiento",
   "contract": null,
@@ -19,7 +19,7 @@
   "kind": null,
   "listed_deadline": null,
   "location": "Madrid",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -37,7 +37,7 @@
   ],
   "source": "renfe",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "EAE26-11/3604 Técnico/a de Entrada Formador de la Escuela Técnica de Mantenimiento",
   "url": "https://empleo.renfe.com/job/Madrid-EAE26-113604-T%C3%A9cnicoa-de-Entrada-Formador-de-la-Escuela-T%C3%A9cnica-de-Mantenimiento-Madr/1377711557/"
  },

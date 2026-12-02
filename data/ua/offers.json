@@ -206,7 +206,7 @@
  "2026-pi84": {
   "apply_url": "https://ssp.ua.es/es/selecinvest/03-personal-investigador/2026/pi84/convocatoria-i-pi-84-26.html",
   "category": "Investigador/a en Formación",
-  "closed_at": null,
+  "closed_at": "2026-12-02T05:07:24+00:00",
   "code": "I-PI 84-26",
   "company": "Universidad de Alicante",
   "contract": "contratación temporal",
@@ -223,7 +223,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-01",
   "location": "Comunitat Valenciana",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-18",
   "parent_ref": null,
   "place": null,
@@ -251,7 +251,7 @@
   ],
   "source": "ua",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Personal investigador en formación para colaborar con los proyectos «Resiliencia, Productividad y Riesgo para un Crecimiento Sostenible e Inclusivo» y «From School to Old Age: Understanding Inequality Before, During, and After Working Life»",
   "url": "https://ssp.ua.es/es/selecinvest/03-personal-investigador/2026/pi84/convocatoria-i-pi-84-26.html"
  },
@@ -410,7 +410,7 @@
  "2026-pi89": {
   "apply_url": "https://ssp.ua.es/es/selecinvest/03-personal-investigador/2026/pi89/convocatoria-i-pi-89-26.html",
   "category": "Investigador/a en Formación",
-  "closed_at": null,
+  "closed_at": "2026-12-02T05:07:24+00:00",
   "code": "I-PI 89-26",
   "company": "Universidad de Alicante",
   "contract": "contratación temporal",
@@ -427,7 +427,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-01",
   "location": "Comunitat Valenciana",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-18",
   "parent_ref": null,
   "place": null,
@@ -455,7 +455,7 @@
   ],
   "source": "ua",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Personal investigador en formación para colaborar con el proyecto «Asentamiento Transatlántico Latino Americano y Español»",
   "url": "https://ssp.ua.es/es/selecinvest/03-personal-investigador/2026/pi89/convocatoria-i-pi-89-26.html"
  },
