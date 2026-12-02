@@ -3149,11 +3149,11 @@
  "57450": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=57450",
   "category": "Específica",
-  "closed_at": "2026-11-17T05:07:26+00:00",
+  "closed_at": null,
   "code": "57450",
   "company": "Tragsatec",
   "contract": null,
-  "deadline": "2026-11-16",
+  "deadline": "2026-12-10",
   "deadline_time": null,
   "department": "Sist.Inf. Gest.Doc.y Consult.",
   "detail_ok": true,
@@ -3162,9 +3162,9 @@
   "first_seen": "2026-11-10T12:37:33+00:00",
   "id": "tragsa:57450",
   "kind": "temporal",
-  "listed_deadline": "2026-11-16",
+  "listed_deadline": "2026-12-10",
   "location": "Comunidad de Madrid",
-  "missed_runs": 1,
+  "missed_runs": 0,
   "opens_on": null,
   "parent_ref": null,
   "place": "Madrid",
@@ -3175,7 +3175,7 @@
   "region": "Comunidad de Madrid",
   "sections": [
    {
-    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 1 Técnico/a de Gestión de Equipo CAU Nivel 2 para prestar apoyo técnico a un importante proyecto de la Administración en Comunidad de Madrid.<br/><br/>En relación al proceso publicado el pasado 22/10/2026 se amplía el plazo de recepción de candidaturas desde el 10/11/2026 hasta el 16/11/2026 a las 23:59 (hora peninsular).</p>",
+    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 1 Técnico/a de Gestión de Equipo CAU Nivel 2 para prestar apoyo técnico a un importante proyecto de la Administración en Comunidad de Madrid.<br/><br/>En relación al proceso publicado el pasado 10/11/2026 se amplía el plazo de recepción de candidaturas desde el 02/12/2026 hasta el 10/12/2026 a las 23:59 (hora peninsular).</p>",
     "level": 2,
     "title": "Proyecto/ Motivo contratación"
    },
@@ -3235,14 +3235,14 @@
     "title": "Experiencia Previa"
    },
    {
-    "html": "<ul><li>Se ofrece:<br/><br/>- Contrato de duración determinada cuya tipología y duración será en función del proyecto destino según las modalidades recogidas en la legislación laboral vigente.<br/><br/>- Jornada completa de 37,5 horas semanales.<br/><br/>En relación al proceso publicado el pasado 22/10/2026 se amplía el plazo de recepción de candidaturas desde el 10/11/2026 hasta el 16/11/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "html": "<ul><li>Se ofrece:<br/><br/>- Contrato de duración determinada cuya tipología y duración será en función del proyecto destino según las modalidades recogidas en la legislación laboral vigente.<br/><br/>- Jornada completa de 37,5 horas semanales.<br/><br/>En relación al proceso publicado el pasado 10/11/2026 se amplía el plazo de recepción de candidaturas desde el 02/12/2026 hasta el 10/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
     "level": 2,
     "title": "Observaciones"
    }
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "closed",
+  "status": "open",
   "title": "Técnico/a de Gestión de Equipo CAU Nivel 2 (Madrid)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTI&jobid=57450"
  },
@@ -45793,6 +45793,108 @@
   "status": "open",
   "title": "Diplomado/a o Graduado/a en Geografía, Geología o Ciencias Ambientales - Gestión Recursos Hídricos (València/Valencia)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58981"
+ },
+ "58982": {
+  "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58982",
+  "category": "Específica",
+  "closed_at": null,
+  "code": "58982",
+  "company": "Tragsatec",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-16",
+  "deadline_rule": null,
+  "deadline_time": "23:59",
+  "department": "Barcelona",
+  "detail_ok": true,
+  "detail_version": 3,
+  "family": "Técnicos Titulados",
+  "first_seen": "2026-12-02T13:07:24+00:00",
+  "id": "tragsa:58982",
+  "kind": "temporal",
+  "listed_deadline": "2026-12-16",
+  "location": "Barcelona",
+  "missed_runs": 0,
+  "opens_on": "2026-12-02",
+  "parent_ref": null,
+  "place": "Barcelona",
+  "portal_tries": 1,
+  "positions": 1,
+  "published_on": "2026-12-02",
+  "ref": "58982",
+  "region": "Cataluña",
+  "sections": [
+   {
+    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 1 Licenciado/a o Graduado/a + Máster Oficial en Derecho, ADE o Economía - Apoyo tramitación de expedientes de energía (Barcelona)</p>",
+    "level": 2,
+    "title": "Proyecto/ Motivo contratación"
+   },
+   {
+    "html": "<ul><li>Barcelona</li></ul>",
+    "level": 2,
+    "title": "Lugar de Trabajo"
+   },
+   {
+    "html": "<ul><li>Comprobar la coherencia de la documentación aportada en las solicitudes de devolución con los datos reflejadas en el Tramitador de Expedientes Interadministrativo (TEI) y de acuerdo con la tipología motivo de devolución de garantía</li><li>Preparar escrito de requerimiento de acuerdo con las plantillas del TEI en caso de que falte documentación o ésta sea incorrecta.</li><li>Preparar informe sobre las discrepancias advertidas en caso de que la documentación sea correcta pero los datos reflejados en el TEI sean incorrectos.</li><li>Verificar que el borrador de resolución de devolución (.doc) es correcto, en caso de que tanto la documentación como los datos reflejados en el TEI sean correctos.</li><li>Preparar informe con las discrepancias advertidas y preparar un nuevo borrador con las plantillas del TEI y de acuerdo con la tipología motivo de devolución de garantía, en caso de que el borrador de resolución de devolución (.doc) no sea correcto.</li><li>Convertir el documento Resolución de devolución de formato .doc a .pdf, en caso de que todo sea correcto.</li><li>Participar en reuniones de tipo técnico y de coordinación y seguimiento de trabajos, así como colaborar con la persona responsable del encargo en la organización y planificación de tareas y registro de datos de seguimiento de ejecución.</li></ul>",
+    "level": 2,
+    "title": "Funciones y Tareas"
+   },
+   {
+    "html": "<p>El cumplimiento de los requisitos y/o méritos deberá justificarse mediante la realización de pruebas de valoración y/o adjuntando la documentación necesaria en el apartado “Anexos” del cuestionario de inscripción. El Grupo Tragsa se reserva la facultad de solicitar en cualquier momento del proceso los documentos acreditativos de los datos consignados en la solicitud, así como de requerir la ampliación de la información contenida en el curriculum vitae, siempre que esta sea necesaria para la acreditación de los requisitos y/o méritos detallados en la vacante ofertada.</p>FormaciónTitulación<ul><li>Posees la titulación Universitaria (Nivel Meces 3) de Licenciatura o Grado + Máster Oficial en Derecho, ADE o Economía (Titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades)</li></ul>Otros Requisitos Imprescindibles<ul><li>Conocimientos de Catalán y/o Valenciano, Nivel Mínimo B1 (el nivel será verificado durante el transcurso del proceso de Selección)</li></ul>",
+    "level": 2,
+    "title": "Requisitos Específicos"
+   },
+   {
+    "html": "Titulación<ul><li>Posees la titulación Universitaria (Nivel Meces 3) de Licenciatura o Grado + Máster Oficial en Derecho, ADE o Economía (Titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades)</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Posees la titulación Universitaria (Nivel Meces 3) de Licenciatura o Grado + Máster Oficial en Derecho, ADE o Economía (Titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades)</li></ul>",
+    "level": 3,
+    "title": "Titulación"
+   },
+   {
+    "html": "<ul><li>Conocimientos de Catalán y/o Valenciano, Nivel Mínimo B1 (el nivel será verificado durante el transcurso del proceso de Selección)</li></ul>",
+    "level": 3,
+    "title": "Otros Requisitos Imprescindibles"
+   },
+   {
+    "html": "FormaciónFormación Complementaria<ul><li>Curso y/o formación en Derecho Administrativo (adjuntar certificado durante la inscripción)</li></ul>Experiencia Previa<ul><li>Desde 1 día Hasta 1 año de experiencia en trabajos relacionados con revisión de solicitudes de devolución de garantías económicas o documentación económica de contratos (experiencia con contrato laboral y/o académico) (se comprobará en valoración técnica)</li><li>Desde 1 día Hasta 2 años de experiencia en tramitación de expedientes y/o requerimientos (experiencia con contrato laboral y/o académico) (se comprobará en valoración técnica)</li></ul>Otros Factores Meritorios<ul><li>Conocimientos de Catalán y/o Valenciano B2 o superior (se comprobará en valoración técnica)</li></ul>",
+    "level": 2,
+    "title": "Méritos (Valorables)"
+   },
+   {
+    "html": "Formación Complementaria<ul><li>Curso y/o formación en Derecho Administrativo (adjuntar certificado durante la inscripción)</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Curso y/o formación en Derecho Administrativo (adjuntar certificado durante la inscripción)</li></ul>",
+    "level": 3,
+    "title": "Formación Complementaria"
+   },
+   {
+    "html": "<ul><li>Desde 1 día Hasta 1 año de experiencia en trabajos relacionados con revisión de solicitudes de devolución de garantías económicas o documentación económica de contratos (experiencia con contrato laboral y/o académico) (se comprobará en valoración técnica)</li><li>Desde 1 día Hasta 2 años de experiencia en tramitación de expedientes y/o requerimientos (experiencia con contrato laboral y/o académico) (se comprobará en valoración técnica)</li></ul>",
+    "level": 3,
+    "title": "Experiencia Previa"
+   },
+   {
+    "html": "<ul><li>Conocimientos de Catalán y/o Valenciano B2 o superior (se comprobará en valoración técnica)</li></ul>",
+    "level": 3,
+    "title": "Otros Factores Meritorios"
+   },
+   {
+    "html": "<ul><li>El plazo de recepción de candidaturas estará abierto desde hoy día 02/12/2026 hasta el próximo 16/12/2026 a las 23:59 (hora peninsular).<br/><br/>SE OFRECE: <br/>- Contrato de duración determinada de 3 meses aproximadamente, con opción de prórroga si procede y respetando los límites de duración máxima establecidos en la legislación laboral vigente para cada modalidad contractual. La tipología y duración del contrato será en función de la causa de la contratación, del proyecto y de las circunstancias de la/s persona/a seleccionada.<br/><br/>- Jornada Laboral completa (37,5h)<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "level": 2,
+    "title": "Observaciones"
+   }
+  ],
+  "source": "tragsa",
+  "source_title": null,
+  "status": "open",
+  "title": "Licenciado/a o Graduado/a + Máster Oficial en Derecho, ADE o Economía - Apoyo tramitación de expedientes de energía (Barcelona)",
+  "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58982"
  },
  "58985": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58985",

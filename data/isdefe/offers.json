@@ -3198,5 +3198,47 @@
   "status": "open",
   "title": "Ingeniero/a de proyectos de seguridad de la información en infraestructuras estratégicas",
   "url": "https://seleccionisdefe.es/convocatoria-2688"
+ },
+ "2689": {
+  "apply_url": "https://seleccionisdefe.es/registro-2689",
+  "category": null,
+  "closed_at": null,
+  "code": "2026-T00417 (2)",
+  "company": "ISDEFE",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-10",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-02T13:07:24+00:00",
+  "id": "isdefe:2689",
+  "kind": null,
+  "listed_deadline": "2026-12-10",
+  "location": null,
+  "missed_runs": 0,
+  "opens_on": "2026-12-02",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": null,
+  "published_on": "2026-12-02",
+  "ref": "2689",
+  "region": "Sin ubicación",
+  "sections": [
+   {
+    "html": "<p>En <strong>ISDEFE</strong> - <em>(Ingeniería de Sistemas para la Defensa de España S.A., S.M.E, M.,), empresa dedicada a la Ingeniería de capital público 100% del Ministerio de Defensa -</em>, estamos buscando incorporar un/a <strong>Analista de datos en Madrid.</strong></p><p><strong>Titulaciones </strong></p><p>Ingeniería informática, telecomunicación, industrial; licenciatura/grado en matemáticas, estadística, física, ciencia del datos, ADE, Economía.</p><p><strong>Funciones habituales:</strong></p><ul>\n<li>Explotación y análisis de bases de datos regulatorias.</li>\n<li>Diseño y mantenimiento de informes y cuadros de mando en Power BI.</li>\n<li>Desarrollo de consultas SQL para extracción y análisis de información.</li>\n<li>Depuración, validación y transformación de datos.</li>\n<li>Elaboración de indicadores y métricas de seguimiento.</li>\n<li>Integración de información procedente de distintas fuentes de datos.</li>\n<li>Elaboración de informes, tablas de cálculo y análisis comparativos.</li>\n<li>Documentación de modelos de datos, consultas e informes.</li>\n<li>Soporte a usuarios en la utilización de herramientas de Business Intelligence.</li>\n</ul><p><strong>Requisitos imprescindibles que debe cumplir el/la candidato/a:</strong></p><ul>\n<li>Entre 1 y 4 años de experiencia.</li>\n<li>Experiencia en participación en proyectos de análisis de datos, reporting o Business Intelligence.</li>\n<li>Elaboración de cuadros de mando e informes.</li>\n<li>Tratamiento, depuración y validación de datos.</li>\n<li>Manejo de bases de datos y consultas.</li>\n<li>Conocimientos en Power BI Desktop, Power Query, DAX nivel básico/intermedio, SQL, Excel avanzado, modelado de datos relacional.</li>\n<li>Conocimientos básicos de Business Intelligence y análisis de datos.</li>\n<li>Habilidades para analizar y sintetizar información, capacidad de aprendizaje y redacción de informes técnicos.</li>\n</ul><p><strong>Requisitos Valorables</strong></p><ul>\n<li>Experfiencia en:\r\n\t<ul>\n<li>Proyectos de Power BI.</li>\n<li>Integración de datos de distintas fuentes.</li>\n<li>Explotación de información corporativa o regulatoria.</li>\n<li>Sectores energético, utilities o administración pública.</li>\n</ul>\n</li>\n<li>Conocimientos en:\r\n\t<ul>\n<li>Python (Pandas, NumPy).</li>\n<li>ETL y calidad del dato.</li>\n<li>Data Warehouse.</li>\n<li>Gobierno del dato.</li>\n<li>Azure Data Platform.</li>\n<li>Business Intelligence corporativa.</li>\n<li>Estadística aplicada y análisis descriptivo.</li>\n<li>Conocimientos básicos del sector eléctrico y gasista.</li>\n</ul>\n</li>\n<li>Inglés Valorable 700 puntos TOEIC.</li>\n<li>Certificación Microsoft Power BI y formación específica en Data Analytics o Business Intelligence.</li>\n<li>Capacidad Capacidad analítica, pensamiento lógico y estructurado, orientación al detalle, rigor en el tratamiento de datos, organización y planificación, trabajo en equipo, iniciativa y proactividad, capacidad de comunicación escrita y verbal, orientación a resultados.</li>\n</ul><p>*A efectos de procesos de selección, la prueba TOEIC tendrá una validez de dos años desde la fecha de su última realización a través de ISDEFE. Excepcionalmente, cuando se exija un nivel mínimo de inglés, la persona podrá repetir la prueba siempre y cuando hayan transcurrido al menos tres meses desde la última convocatoria realizada por ISDEFE. El personal interno se regirá por la política de la empresa.</p><p><strong>Se ofrece:</strong> CONTRATO INDEFINIDO</p><p><a href=\"https://seleccionisdefe.es/registro_datos_personales-2689\">INCRÍBETE</a></p>",
+    "level": 2,
+    "title": "Perfil del puesto"
+   }
+  ],
+  "source": "isdefe",
+  "source_title": "Analista de datos (2026-T00417) (2)",
+  "status": "open",
+  "title": "Analista de datos",
+  "url": "https://seleccionisdefe.es/convocatoria-2689"
  }
 }
