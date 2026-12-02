@@ -2349,6 +2349,24 @@
   "url": "https://inecoreposicionespecifica.people-experts.com/ineco#section-10",
   "via": "tasa"
  },
+ "ineco:9c7d887cf5f8": {
+  "access": "libre",
+  "apply_url": null,
+  "contract": "indefinido",
+  "date": "2026-12-02",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-12-02T10:07:34+00:00",
+  "location": null,
+  "process": "Tasa de reposición ordinaria 2026 (TRO26)",
+  "process_url": "https://inecoreposicionordinaria.people-experts.com/ineco",
+  "source": "ineco",
+  "state": "curso",
+  "system": "concurso-oposicion",
+  "title": "PUBLICACIÓN DEL LISTADO DE LOS PUESTOS INCLUIDOS EN EL BLOQUE 5 DE LA TASA DE REPOSICIÓN ORDINARIA 2026 EN LA EMPRESA INECO.",
+  "url": "https://inecoreposicionordinaria.people-experts.com/ineco#section-7",
+  "via": "tasa"
+ },
  "ineco:9ca5432efa25": {
   "access": "libre",
   "apply_url": null,
