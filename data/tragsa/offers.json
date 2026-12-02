@@ -2757,33 +2757,33 @@
  "57305": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=57305",
   "category": "Específica",
-  "closed_at": "2026-11-14T06:37:58+00:00",
+  "closed_at": null,
   "code": "57305",
   "company": "Tragsatec",
   "contract": null,
-  "deadline": "2026-11-13",
+  "deadline": "2026-12-17",
   "deadline_time": "23:59",
   "department": "Sist.Agrarios/de la Propiedad",
   "detail_ok": true,
-  "detail_version": 2,
+  "detail_version": 3,
   "family": "Técnicos Titulados",
   "first_seen": "2026-11-06T23:24:02+00:00",
   "id": "tragsa:57305",
   "kind": "temporal",
-  "listed_deadline": "2026-11-13",
+  "listed_deadline": "2026-12-17",
   "location": "Sede Madrid Tragsatec",
-  "missed_runs": 1,
-  "opens_on": "2026-10-27",
+  "missed_runs": 0,
+  "opens_on": "2026-12-02",
   "parent_ref": null,
   "place": "Madrid",
   "portal_tries": 1,
   "positions": 3,
-  "published_on": "2026-10-27",
+  "published_on": "2026-08-10",
   "ref": "57305",
   "region": "Comunidad de Madrid",
   "sections": [
    {
-    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 3 Licenciados/as o Graduados/as + Master en Derecho para un importante proyecto de la Administración Pública en Madrid.<br/><br/>En relación al proceso publicado el pasado 10/08/2026 se amplía el plazo de recepción de candidaturas desde el 27/10/2026 hasta el 13/11/2026 (ambos inclusive).</p>",
+    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 3 Licenciados/as o Graduados/as + Master en Derecho para un importante proyecto de la Administración Pública en Madrid.<br/><br/>En relación al proceso publicado el pasado 10/08/2026 se amplía el plazo de recepción de candidaturas desde el 02/12/2026 hasta el 17/12/2026 (ambos inclusive).</p>",
     "level": 2,
     "title": "Proyecto/ Motivo contratación"
    },
@@ -2843,14 +2843,14 @@
     "title": "Experiencia Previa"
    },
    {
-    "html": "<ul><li>Se ofrece:<br/><br/>- Contrato de duración determinada estimada de 6 meses con posibilidad de prórroga hasta un máximo de 9 meses en total, si procede.<br/><br/>- Jornada Completa de 37,5 horas semanales.<br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 27/10/2026 hasta el próximo 13/11/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "html": "<ul><li>Se ofrece:<br/><br/>- Contrato de duración determinada estimada de 6 meses con posibilidad de prórroga hasta un máximo de 9 meses en total, si procede.<br/><br/>- Jornada Completa de 37,5 horas semanales.<br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 02/12/2026 hasta el próximo 17/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
     "level": 2,
     "title": "Observaciones"
    }
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "closed",
+  "status": "open",
   "title": "Licenciado/a o Graduado/a + Master en Derecho - Jefe/a de equipo CAU Vivienda (Madrid)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=57305"
  },
@@ -9179,6 +9179,108 @@
   "status": "open",
   "title": "Diplomados/as o Graduados/as en Magisterio, Educación Infantil o Primaria - Aulas matinales (Ceuta)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58108"
+ },
+ "58109": {
+  "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58109",
+  "category": "Específica",
+  "closed_at": null,
+  "code": "58109",
+  "company": "Tragsatec",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-21",
+  "deadline_rule": null,
+  "deadline_time": "23:59",
+  "department": "Granada",
+  "detail_ok": true,
+  "detail_version": 3,
+  "family": "Apoyo Informática",
+  "first_seen": "2026-12-02T15:37:29+00:00",
+  "id": "tragsa:58109",
+  "kind": "temporal",
+  "listed_deadline": "2026-12-21",
+  "location": "Granada",
+  "missed_runs": 0,
+  "opens_on": "2026-12-02",
+  "parent_ref": null,
+  "place": "Granada",
+  "portal_tries": 1,
+  "positions": 4,
+  "published_on": "2026-12-02",
+  "ref": "58109",
+  "region": "Andalucía",
+  "sections": [
+   {
+    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 4 Grabadores/as - Expedientes Administrativos de Carácter Social en Granada.</p>",
+    "level": 2,
+    "title": "Proyecto/ Motivo contratación"
+   },
+   {
+    "html": "<ul><li>Granada</li></ul>",
+    "level": 2,
+    "title": "Lugar de Trabajo"
+   },
+   {
+    "html": "<ul><li>Mecanización de datos de expedientes y control de documentación de subvenciones de carácter social.</li><li>Comprobación y validación de los datos introducidos previamente en los sistemas de información.</li><li>Control de calidad de los datos introducidos en el sistema de información.</li><li>Control y revisión mediante check list de documentación asociada a subvenciones de carácter social.</li><li>Apoyo para los procesos manuales de ensobrado, clasificación o archivado del papel.</li><li>Apoyo en tareas auxiliares en procesos no administrativos.</li><li>Atención al público.</li></ul>",
+    "level": 2,
+    "title": "Funciones y Tareas"
+   },
+   {
+    "html": "<p>El cumplimiento de los requisitos y/o méritos deberá justificarse mediante la realización de pruebas de valoración y/o adjuntando la documentación necesaria en el apartado “Anexos” del cuestionario de inscripción. El Grupo Tragsa se reserva la facultad de solicitar en cualquier momento del proceso los documentos acreditativos de los datos consignados en la solicitud, así como de requerir la ampliación de la información contenida en el curriculum vitae, siempre que esta sea necesaria para la acreditación de los requisitos y/o méritos detallados en la vacante ofertada.</p>FormaciónTitulación<ul><li>Poseer la titulación de Bachillerato (BUP/COU), FPI o CFGM, FPII o CFGS (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades) o experiencia (laboral o académica) dilatada en el puesto de trabajo (al menos 6 meses de experiencia).</li></ul>Otros Requisitos Imprescindibles<ul><li>Experiencia previa demostrable como Grabador/a de Datos (reflejar en cv) (En el caso de disponer de dicha experiencia, deberá aportar documentación acreditativa que justifique el cumplimiento de la experiencia a través del Informe de Vida Laboral y/o certificado de funciones).</li></ul>",
+    "level": 2,
+    "title": "Requisitos Específicos"
+   },
+   {
+    "html": "Titulación<ul><li>Poseer la titulación de Bachillerato (BUP/COU), FPI o CFGM, FPII o CFGS (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades) o experiencia (laboral o académica) dilatada en el puesto de trabajo (al menos 6 meses de experiencia).</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Poseer la titulación de Bachillerato (BUP/COU), FPI o CFGM, FPII o CFGS (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades) o experiencia (laboral o académica) dilatada en el puesto de trabajo (al menos 6 meses de experiencia).</li></ul>",
+    "level": 3,
+    "title": "Titulación"
+   },
+   {
+    "html": "<ul><li>Experiencia previa demostrable como Grabador/a de Datos (reflejar en cv) (En el caso de disponer de dicha experiencia, deberá aportar documentación acreditativa que justifique el cumplimiento de la experiencia a través del Informe de Vida Laboral y/o certificado de funciones).</li></ul>",
+    "level": 3,
+    "title": "Otros Requisitos Imprescindibles"
+   },
+   {
+    "html": "FormaciónFormación Complementaria<ul><li>Formación acreditada de al menos 2000 horas en Administración y Gestión. (Acreditar mediante certificado)</li><li>Formación acreditada en grabación de datos. (Acreditar mediante certificado)</li><li>Formación acreditada en Excel. (Acreditar mediante certificado)</li></ul>Experiencia Previa<ul><li>Desde 6 meses Hasta 2 años de experiencia en tareas de grabación de expedientes de carácter social (Dicha experiencia deberá acreditarse documentalmente en la presentación de la solicitud a través de cv y vida laboral).</li><li>Desde 6 meses Hasta 2 años de experiencia en tareas de grabación de otro tipo de expedientes (Dicha experiencia deberá acreditarse documentalmente en la presentación de la solicitud a través de cv y vida laboral).</li><li>Desde 6 meses Hasta 2 años de experiencia en tareas de grabación en empresas públicas (Dicha experiencia deberá acreditarse documentalmente en la presentación de la solicitud a través de cv y vida laboral).</li></ul>Otros Factores Meritorios<ul><li>Experiencia acreditada en archivo y clasificación de documentación manual. (Acreditar mediante CV y vida Laboral)</li></ul>",
+    "level": 2,
+    "title": "Méritos (Valorables)"
+   },
+   {
+    "html": "Formación Complementaria<ul><li>Formación acreditada de al menos 2000 horas en Administración y Gestión. (Acreditar mediante certificado)</li><li>Formación acreditada en grabación de datos. (Acreditar mediante certificado)</li><li>Formación acreditada en Excel. (Acreditar mediante certificado)</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Formación acreditada de al menos 2000 horas en Administración y Gestión. (Acreditar mediante certificado)</li><li>Formación acreditada en grabación de datos. (Acreditar mediante certificado)</li><li>Formación acreditada en Excel. (Acreditar mediante certificado)</li></ul>",
+    "level": 3,
+    "title": "Formación Complementaria"
+   },
+   {
+    "html": "<ul><li>Desde 6 meses Hasta 2 años de experiencia en tareas de grabación de expedientes de carácter social (Dicha experiencia deberá acreditarse documentalmente en la presentación de la solicitud a través de cv y vida laboral).</li><li>Desde 6 meses Hasta 2 años de experiencia en tareas de grabación de otro tipo de expedientes (Dicha experiencia deberá acreditarse documentalmente en la presentación de la solicitud a través de cv y vida laboral).</li><li>Desde 6 meses Hasta 2 años de experiencia en tareas de grabación en empresas públicas (Dicha experiencia deberá acreditarse documentalmente en la presentación de la solicitud a través de cv y vida laboral).</li></ul>",
+    "level": 3,
+    "title": "Experiencia Previa"
+   },
+   {
+    "html": "<ul><li>Experiencia acreditada en archivo y clasificación de documentación manual. (Acreditar mediante CV y vida Laboral)</li></ul>",
+    "level": 3,
+    "title": "Otros Factores Meritorios"
+   },
+   {
+    "html": "<ul><li>Se ofrece contrato de duración determinada estimada de 4 meses con posibilidad de prórroga hasta un máximo de 9 meses en total, si procede.<br/>- Jornada Completa.<br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 02/12/2026 hasta el próximo 21/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 12 horas del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "level": 2,
+    "title": "Observaciones"
+   }
+  ],
+  "source": "tragsa",
+  "source_title": null,
+  "status": "open",
+  "title": "Grabadores/as - Expedientes Administrativos de Carácter Social (Granada)",
+  "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58109"
  },
  "58110": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58110",
@@ -46492,6 +46594,103 @@
   "status": "open",
   "title": "Graduado/a en Biología, Ciencias Ambientales o Ciencias del Mar - Educador/a Ambiental (Mallorca) (Contrato Formativo)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=59010"
+ },
+ "59047": {
+  "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=59047",
+  "category": "Específica",
+  "closed_at": null,
+  "code": "59047",
+  "company": "Tragsatec",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-16",
+  "deadline_rule": null,
+  "deadline_time": "23:59",
+  "department": "Sevilla",
+  "detail_ok": true,
+  "detail_version": 3,
+  "family": "Técnicos Titulados",
+  "first_seen": "2026-12-02T15:37:29+00:00",
+  "id": "tragsa:59047",
+  "kind": "temporal",
+  "listed_deadline": "2026-12-16",
+  "location": "Sevilla",
+  "missed_runs": 0,
+  "opens_on": "2026-12-02",
+  "parent_ref": null,
+  "place": "Sevilla",
+  "portal_tries": 1,
+  "positions": 1,
+  "published_on": "2026-12-02",
+  "ref": "59047",
+  "region": "Andalucía",
+  "sections": [
+   {
+    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 1 Arquitecto/a para proyecto de Ejecución en Sevilla</p>",
+    "level": 2,
+    "title": "Proyecto/ Motivo contratación"
+   },
+   {
+    "html": "<ul><li>Sevilla</li></ul>",
+    "level": 2,
+    "title": "Lugar de Trabajo"
+   },
+   {
+    "html": "<ul><li>Redacción de proyectos de ejecución de edificios públicos.</li><li>Redacción de proyectos en entorno BIM.</li><li>Cálculo de estructuras e instalaciones de proyectos de ejecución.</li><li>Redacción de memorias y anejos del proyecto de ejecución</li><li>Coordinación en la tramitación de expedientes de ayudas FF EE</li></ul>",
+    "level": 2,
+    "title": "Funciones y Tareas"
+   },
+   {
+    "html": "<p>El cumplimiento de los requisitos y/o méritos deberá justificarse mediante la realización de pruebas de valoración y/o adjuntando la documentación necesaria en el apartado “Anexos” del cuestionario de inscripción. El Grupo Tragsa se reserva la facultad de solicitar en cualquier momento del proceso los documentos acreditativos de los datos consignados en la solicitud, así como de requerir la ampliación de la información contenida en el curriculum vitae, siempre que esta sea necesaria para la acreditación de los requisitos y/o méritos detallados en la vacante ofertada.</p>FormaciónTitulación<ul><li>Poseer la titulación de Arquitectura (MECES 3) o Grado en Arquitectura (MECES 3) o Grado + Máster Oficial en Arquitectura (MECES 3) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades)</li></ul>Otros Requisitos Imprescindibles<ul><li>Carnet de conducir Tipo B.</li><li>Disponibilidad para viajar.</li></ul>",
+    "level": 2,
+    "title": "Requisitos Específicos"
+   },
+   {
+    "html": "Titulación<ul><li>Poseer la titulación de Arquitectura (MECES 3) o Grado en Arquitectura (MECES 3) o Grado + Máster Oficial en Arquitectura (MECES 3) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades)</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Poseer la titulación de Arquitectura (MECES 3) o Grado en Arquitectura (MECES 3) o Grado + Máster Oficial en Arquitectura (MECES 3) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades)</li></ul>",
+    "level": 3,
+    "title": "Titulación"
+   },
+   {
+    "html": "<ul><li>Carnet de conducir Tipo B.</li><li>Disponibilidad para viajar.</li></ul>",
+    "level": 3,
+    "title": "Otros Requisitos Imprescindibles"
+   },
+   {
+    "html": "FormaciónFormación Complementaria<ul><li>Formación acreditada en BIM (Dicha formación deberá acreditarse documentalmente en la presentación de la solicitud).</li></ul>Experiencia Previa<ul><li>Desde 3 meses Hasta 4 años de experiencia en la redacción de Proyectos Básicos y de Ejecución para la administración.</li><li>Desde 3 meses Hasta 4 años de experiencia en la redacción de Proyectos para Organismos Públicos.</li><li>Desde 3 meses Hasta 4 años de experiencia en la elaboración de Cálculo de instalaciones en proyectos.</li><li>Desde 3 meses Hasta 4 años de experiencia en la elaboración de Cálculo de estructuras en proyectos.</li><li>Desde 3 meses Hasta 4 años de experiencia en la redacción de Proyectos con la herramienta BIM.</li></ul>",
+    "level": 2,
+    "title": "Méritos (Valorables)"
+   },
+   {
+    "html": "Formación Complementaria<ul><li>Formación acreditada en BIM (Dicha formación deberá acreditarse documentalmente en la presentación de la solicitud).</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Formación acreditada en BIM (Dicha formación deberá acreditarse documentalmente en la presentación de la solicitud).</li></ul>",
+    "level": 3,
+    "title": "Formación Complementaria"
+   },
+   {
+    "html": "<ul><li>Desde 3 meses Hasta 4 años de experiencia en la redacción de Proyectos Básicos y de Ejecución para la administración.</li><li>Desde 3 meses Hasta 4 años de experiencia en la redacción de Proyectos para Organismos Públicos.</li><li>Desde 3 meses Hasta 4 años de experiencia en la elaboración de Cálculo de instalaciones en proyectos.</li><li>Desde 3 meses Hasta 4 años de experiencia en la elaboración de Cálculo de estructuras en proyectos.</li><li>Desde 3 meses Hasta 4 años de experiencia en la redacción de Proyectos con la herramienta BIM.</li></ul>",
+    "level": 3,
+    "title": "Experiencia Previa"
+   },
+   {
+    "html": "<ul><li>Se ofrece:<br/><br/>- Contrato de duración determinada no superior a 9 meses o contrato de sustitución para cubrir temporalmente 1 puesto de Titulado superior en la Gerencia de UT5 de TRAGSATEC hasta que finalice el proceso de selección de Tasa para su cobertura definitiva. La tipología y duración del contrato será en función de la causa de la contratación, del proyecto y de las circunstancias de la persona seleccionada.<br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 02/12/2026 hasta el próximo 16/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "level": 2,
+    "title": "Observaciones"
+   }
+  ],
+  "source": "tragsa",
+  "source_title": null,
+  "status": "open",
+  "title": "Arquitecto/a - Proyecto de Ejecución (Sevilla)",
+  "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=59047"
  },
  "tasas-reposicion-especifica-2025-2026": {
   "apply_url": "https://grupotragsatre2026.iformalia.es/",
