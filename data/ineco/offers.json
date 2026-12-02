@@ -4649,6 +4649,68 @@
   "title": "Becario/a de proyectos ferroviarios",
   "url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3287090"
  },
+ "3287254": {
+  "apply_url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3287254",
+  "category": null,
+  "closed_at": null,
+  "code": "28140",
+  "company": "Ineco",
+  "contract": null,
+  "country": "España",
+  "deadline": null,
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-02T11:37:27+00:00",
+  "id": "ineco:3287254",
+  "kind": null,
+  "listed_deadline": null,
+  "location": "Madrid",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": 1,
+  "published_on": "2026-12-02",
+  "ref": "3287254",
+  "region": "Comunidad de Madrid",
+  "sections": [
+   {
+    "html": "<p>CIVIL</p>",
+    "level": 2,
+    "title": "Oficina"
+   },
+   {
+    "html": "<p>Ingeniería y consultoría de referencia en el ámbito de la movilidad sostenible y la transformación digital<br/><br/>Ineco lleva 55 años diseñando soluciones integrales, innovadoras y tecnológicas que han permitido avanzar hacia un nuevo modelo de movilidad más sostenible y más segura. Soluciones que contribuyen de manera directa en la mejora de la calidad de vida de millones de personas.<br/><br/>Con un equipo multidisciplinar de más de 6.000 profesionales, la empresa está presente en todos los continentes donde despliega su experiencia y capacidad para afrontar trabajos técnicamente complejos gracias a su conocimiento especializado y a la aplicación de la tecnología más avanzada y vanguardista.</p>",
+    "level": 2,
+    "title": "Descripción"
+   },
+   {
+    "html": "<p>- Inicio de obra: análisis del proyecto, comprobación de replanteo y firma del correspondiente acta; aprobación de los métodos  y procesos constructivos; verificación de viabilidad de préstamos, canteras y vertederos definidos en proyecto; gestión con los titulares de los bienes y derechos afectados por las obras; análisis, junto con la propiedad, de los distintos condicionantes técnicos y afecciones a la infraestructura ferroviaria.<br/>- Ejecución de la obra: Solicitud y aprobación del programa de trabajos, del plan de aseguramiento de la calidad; dirigir la ejecución de las obras conforme a proyecto y normativa vigente; resolución de contingencias durante la obra a consignar en el libro de órdenes; velar por el cumplimiento de las normas de seguridad y salud y las relacionadas con medioambiente; seguimiento de la subcontratación.<br/>- Ejecución de las obras: puesta en conocimiento a la propiedad de manera inmediata de modificaciones o alteraciones de la obra, su paralización o incumplimientos de la contrata; mensualmente expedir la correspondiente relación valorada y certificación de la obra ejecutada; tramitación y gestión de la redacción de modificados del proyecto.<br/>- Finalización de obra: Recepción de la obra. Elaborar y suscribir el acta de recepción de la obra; medición general; valoración general y certificación final y liquidación del contrato. <br/></p>",
+    "level": 2,
+    "title": "Funciones"
+   },
+   {
+    "html": "<p>- Experiencia en: Requerida experiencia en obra ferroviaria.<br/>Valorable experiencia en superestructura y/o edificación.<br/>- Años de experiencia global: Al menos 10 años.<br/>- Años de experiencia en el puesto: Al menos 5 años en obra ferroviaria.<br/>- Titulación: Arquitectura, Máster en Arquitectura, Ingeniería de Caminos, Canales y Puertos, Máster en Ingeniería de Caminos, Canales y Puertos.<br/>- Permiso de conducir.<br/>- Disponibilidad para viajar con frecuencia.</p>",
+    "level": 2,
+    "title": "Requisitos"
+   },
+   {
+    "html": "<p>¿Qué te podemos ofrecer?<br/>• Incorporarte a una compañía pública referente en la ingeniería y consultoría del transporte con más de 6.000 profesionales<br/>• Contamos con beneficios flexibles adaptables a cada persona.<br/>• Formación continua. En INECO aportamos la formación en idiomas y la formación en las disciplinas técnicas que se requieran para desarrollar tu carrera profesional.<br/>• Conciliación entre la vida personal y profesional. Disponemos de múltiples medidas de conciliación.<br/>• Acceso a numerosos descuentos y promociones exclusivos para nuestros profesionales.<br/>Formar parte de una empresa como INECO se traduce en oportunidad: la diversidad de oferta con la que contamos significa que puedes desarrollar tu trayectoria profesional en el ámbito que mejor responda a tus intereses, así como ir aprendiendo en las distintas áreas de la compañía.<br/>En Ineco apostamos por el talento que tiene como base entornos de trabajo retadores y estimulantes que promuevan el desarrollo personal y profesional de nuestros empleados, garantizando el cumplimiento de los principios de igualdad, mérito y capacidad, así como la trasparencia, objetividad y la igualdad de oportunidades.<br/>En Ineco estamos comprometidos con la protección del medio ambiente y con la mitigación de los efectos del cambio climático y nos sumamos al reto de la Agenda 2030 y los 17 ODS<br/>Mantenemos desde el año 2008 la adhesión a los Diez Principios del Pacto Mundial de Naciones Unidas, basados en el respeto y promoción de los derechos humanos, laborales, medioambientales y de lucha contra la corrupción.<br/><br/></p>",
+    "level": 2,
+    "title": "Se ofrece"
+   }
+  ],
+  "source": "ineco",
+  "source_title": "28140 - Director/a de Obra Ferroviaria",
+  "status": "open",
+  "title": "Director/a de Obra Ferroviaria",
+  "url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3287254"
+ },
  "3287910": {
   "apply_url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3287910",
   "category": null,
@@ -8327,7 +8389,7 @@
   "kind": null,
   "listed_deadline": null,
   "location": "Barcelona",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -15188,5 +15250,129 @@
   "status": "open",
   "title": "Jefe/a de Proyecto desarrollo software",
   "url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3383694"
+ },
+ "3384546": {
+  "apply_url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3384546",
+  "category": null,
+  "closed_at": null,
+  "code": "29087",
+  "company": "Ineco",
+  "contract": null,
+  "country": "España",
+  "deadline": null,
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-02T11:37:27+00:00",
+  "id": "ineco:3384546",
+  "kind": null,
+  "listed_deadline": null,
+  "location": "Madrid",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": 1,
+  "published_on": "2026-12-02",
+  "ref": "3384546",
+  "region": "Comunidad de Madrid",
+  "sections": [
+   {
+    "html": "<p>IT</p>",
+    "level": 2,
+    "title": "Oficina"
+   },
+   {
+    "html": "<p>Ingeniería y consultoría de referencia en el ámbito de la movilidad sostenible y la transformación digital<br/><br/>Ineco lleva 55 años diseñando soluciones integrales, innovadoras y tecnológicas que han permitido avanzar hacia un nuevo modelo de movilidad más sostenible y más segura. Soluciones que contribuyen de manera directa en la mejora de la calidad de vida de millones de personas.<br/><br/>Con un equipo multidisciplinar de más de 6.000 profesionales, la empresa está presente en todos los continentes donde despliega su experiencia y capacidad para afrontar trabajos técnicamente complejos gracias a su conocimiento especializado y a la aplicación de la tecnología más avanzada y vanguardista.</p>",
+    "level": 2,
+    "title": "Descripción"
+   },
+   {
+    "html": "<p>- Revisar, clasificar y catalogar expedientes y documentación digital de ámbito judicial penal, aplicando los criterios establecidos para su correcta identificación y organización.<br/>- Registrar, actualizar y mantener la información de los expedientes en gestores documentales y herramientas de gestión procesal, garantizando la integridad y trazabilidad de la documentación.<br/>- Verificar la documentación y los datos asociados a los expedientes, identificando posibles errores, omisiones o inconsistencias y realizando las actuaciones necesarias para su correcta gestión.<br/>- Gestionar y tratar documentación jurídica y procesal de carácter sensible, asegurando el cumplimiento de los procedimientos establecidos y los requisitos de confidencialidad aplicables.</p>",
+    "level": 2,
+    "title": "Funciones"
+   },
+   {
+    "html": "<p>- Más de 1 año y menos de 3 años de experiencia profesional en el ejercicio de la abogacía en el ámbito penal, tanto ante los tribunales, como en la gestión procesal de los expedientes judiciales (redacción de escritos, querellas, denuncias, etc.).<br/>- Más de 1 año de experiencia profesional en actividades relacionadas con la gestión, tratamiento o tramitación de documentación y expedientes de ámbito jurídico o judicial.<br/>- Experiencia de al menos 6 meses en la utilización de gestores documentales.<br/>- Experiencia en la utilización de herramientas de gestión procesal (p.ej. Lexnet u otros)<br/><br/>Valorable:<br/>- Experiencia en catalogación y registro de expedientes judiciales.<br/>- Conocimientos generales de herramientas ofimáticas.<br/>- Capacidad de autogestión, organización y proactividad.<br/>- Capacidad para planificar el trabajo propio y cumplir los objetivos y tareas asignados.<br/>- Capacidad para gestionar información y documentación con un alto nivel de confidencialidad.<br/><br/>Se valora una experiencia global igual o menor a 2 años y al menos 1 año de experiencia específica en el puesto. <br/><br/>Titulación: Licenciatura en Derecho, Grado en Derecho, Máster de Acceso a la Abogacía</p>",
+    "level": 2,
+    "title": "Requisitos"
+   },
+   {
+    "html": "<p>¿Qué te podemos ofrecer?<br/>Incorporarte a una compañía pública referente en la ingeniería y consultoría del transporte con más de 6.000 profesionales<br/>Contamos con beneficios flexibles adaptables a cada persona.<br/>Formación continua. En INECO aportamos la formación en idiomas y la formación en las disciplinas técnicas que se requieran para desarrollar tu carrera profesional.<br/>Conciliación entre la vida personal y profesional. Disponemos de múltiples medidas de conciliación.<br/>Acceso a numerosos descuentos y promociones exclusivos para nuestros profesionales.<br/>Formar parte de una empresa como INECO se traduce en oportunidad: la diversidad de oferta con la que contamos significa que puedes desarrollar tu trayectoria profesional en el ámbito que mejor responda a tus intereses, así como ir aprendiendo en las distintas áreas de la compañía.<br/>En Ineco apostamos por el talento que tiene como base entornos de trabajo retadores y estimulantes que promuevan el desarrollo personal y profesional de nuestros empleados, garantizando el cumplimiento de los principios de igualdad, mérito y capacidad, así como la trasparencia, objetividad y la igualdad de oportunidades.<br/>En Ineco estamos comprometidos con la protección del medio ambiente y con la mitigación de los efectos del cambio climático y nos sumamos al reto de la Agenda 2030 y los 17 ODS<br/>Mantenemos desde el año 2008 la adhesión a los Diez Principios del Pacto Mundial de Naciones Unidas, basados en el respeto y promoción de los derechos humanos, laborales, medioambientales y de lucha contra la corrupción.</p>",
+    "level": 2,
+    "title": "Se ofrece"
+   }
+  ],
+  "source": "ineco",
+  "source_title": "29087- Catalogador/a Jurídico/a",
+  "status": "open",
+  "title": "Catalogador/a Jurídico/a",
+  "url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3384546"
+ },
+ "3384547": {
+  "apply_url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3384547",
+  "category": null,
+  "closed_at": null,
+  "code": "29088",
+  "company": "Ineco",
+  "contract": null,
+  "country": "España",
+  "deadline": null,
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-02T11:37:27+00:00",
+  "id": "ineco:3384547",
+  "kind": null,
+  "listed_deadline": null,
+  "location": "Madrid",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": 1,
+  "published_on": "2026-12-02",
+  "ref": "3384547",
+  "region": "Comunidad de Madrid",
+  "sections": [
+   {
+    "html": "<p>IT</p>",
+    "level": 2,
+    "title": "Oficina"
+   },
+   {
+    "html": "<p>Ingeniería y consultoría de referencia en el ámbito de la movilidad sostenible y la transformación digital<br/><br/>Ineco lleva 55 años diseñando soluciones integrales, innovadoras y tecnológicas que han permitido avanzar hacia un nuevo modelo de movilidad más sostenible y más segura. Soluciones que contribuyen de manera directa en la mejora de la calidad de vida de millones de personas.<br/><br/>Con un equipo multidisciplinar de más de 6.000 profesionales, la empresa está presente en todos los continentes donde despliega su experiencia y capacidad para afrontar trabajos técnicamente complejos gracias a su conocimiento especializado y a la aplicación de la tecnología más avanzada y vanguardista.</p>",
+    "level": 2,
+    "title": "Descripción"
+   },
+   {
+    "html": "<p>- Revisar, clasificar y catalogar expedientes y documentación digital de ámbito judicial penal, aplicando los criterios establecidos para su correcta identificación y organización.<br/>- Registrar, actualizar y mantener la información de los expedientes en gestores documentales y herramientas de gestión procesal, garantizando la integridad y trazabilidad de la documentación.<br/>- Verificar la documentación y los datos asociados a los expedientes, identificando posibles errores, omisiones o inconsistencias y realizando las actuaciones necesarias para su correcta gestión.<br/>- Gestionar y tratar documentación jurídica y procesal de carácter sensible, asegurando el cumplimiento de los procedimientos establecidos y los requisitos de confidencialidad aplicables.</p>",
+    "level": 2,
+    "title": "Funciones"
+   },
+   {
+    "html": "<p>- Más de 1 año y menos de 3 años de experiencia profesional en el ejercicio de la abogacía en el ámbito penal, tanto ante los tribunales, como en la gestión procesal de los expedientes judiciales (redacción de escritos, querellas, denuncias, etc.).<br/>- Más de 1 año de experiencia profesional en actividades relacionadas con la gestión, tratamiento o tramitación de documentación y expedientes de ámbito jurídico o judicial.<br/>- Experiencia de al menos 6 meses en la utilización de gestores documentales.<br/>- Experiencia en la utilización de herramientas de gestión procesal (p.ej. Lexnet u otros)<br/><br/>Valorable:<br/>- Experiencia en catalogación y registro de expedientes judiciales.<br/>- Conocimientos generales de herramientas ofimáticas.<br/>- Capacidad de autogestión, organización y proactividad.<br/>- Capacidad para planificar el trabajo propio y cumplir los objetivos y tareas asignados.<br/>- Capacidad para gestionar información y documentación con un alto nivel de confidencialidad.<br/><br/>Se valora una experiencia global igual o menor a 2 años y al menos 1 año de experiencia específica en el puesto. <br/><br/>Titulación: Licenciatura en Derecho, Grado en Derecho, Máster de Acceso a la Abogacía</p>",
+    "level": 2,
+    "title": "Requisitos"
+   },
+   {
+    "html": "<p>¿Qué te podemos ofrecer?<br/>Incorporarte a una compañía pública referente en la ingeniería y consultoría del transporte con más de 6.000 profesionales<br/>Contamos con beneficios flexibles adaptables a cada persona.<br/>Formación continua. En INECO aportamos la formación en idiomas y la formación en las disciplinas técnicas que se requieran para desarrollar tu carrera profesional.<br/>Conciliación entre la vida personal y profesional. Disponemos de múltiples medidas de conciliación.<br/>Acceso a numerosos descuentos y promociones exclusivos para nuestros profesionales.<br/>Formar parte de una empresa como INECO se traduce en oportunidad: la diversidad de oferta con la que contamos significa que puedes desarrollar tu trayectoria profesional en el ámbito que mejor responda a tus intereses, así como ir aprendiendo en las distintas áreas de la compañía.<br/>En Ineco apostamos por el talento que tiene como base entornos de trabajo retadores y estimulantes que promuevan el desarrollo personal y profesional de nuestros empleados, garantizando el cumplimiento de los principios de igualdad, mérito y capacidad, así como la trasparencia, objetividad y la igualdad de oportunidades.<br/>En Ineco estamos comprometidos con la protección del medio ambiente y con la mitigación de los efectos del cambio climático y nos sumamos al reto de la Agenda 2030 y los 17 ODS<br/>Mantenemos desde el año 2008 la adhesión a los Diez Principios del Pacto Mundial de Naciones Unidas, basados en el respeto y promoción de los derechos humanos, laborales, medioambientales y de lucha contra la corrupción.</p>",
+    "level": 2,
+    "title": "Se ofrece"
+   }
+  ],
+  "source": "ineco",
+  "source_title": "29088- Catalogador/a Jurídico/a",
+  "status": "open",
+  "title": "Catalogador/a Jurídico/a",
+  "url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3384547"
  }
 }
