@@ -50,5 +50,17 @@
   "at": "2026-12-02T11:07:28+00:00",
   "kind": "closed",
   "offer": "navarrabiomed:26-44"
+ },
+ {
+  "at": "2026-12-02T15:07:29+00:00",
+  "kind": "reopened",
+  "offer": "navarrabiomed:26-44"
+ },
+ {
+  "after": "2026-12-09",
+  "at": "2026-12-02T15:07:29+00:00",
+  "before": "2026-12-02",
+  "kind": "deadline_changed",
+  "offer": "navarrabiomed:26-44"
  }
 ]
