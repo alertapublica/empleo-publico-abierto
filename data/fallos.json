@@ -1,17 +1,22 @@
 {
- "adif": {
-  "desde": "2026-12-02T10:37:32+00:00",
+ "emasesa": {
+  "desde": "2026-11-19T08:07:34+00:00",
+  "lecturas": 275,
+  "resultado": "error"
+ },
+ "fgv": {
+  "desde": "2026-12-02T11:07:28+00:00",
   "lecturas": 1,
   "resultado": "error"
  },
- "emasesa": {
-  "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 274,
+ "idibaps": {
+  "desde": "2026-12-02T11:07:28+00:00",
+  "lecturas": 1,
   "resultado": "error"
  },
  "senasa": {
   "desde": "2026-12-01T12:37:25+00:00",
-  "lecturas": 24,
+  "lecturas": 25,
   "resultado": "error"
  }
 }

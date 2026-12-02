@@ -92,7 +92,7 @@
  "26-44": {
   "apply_url": "https://navarrabiomed.es/es/empleo/26-44-personal-coordinador-de-estudios",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-02T11:07:28+00:00",
   "code": "26-44",
   "company": "Fundación Miguel Servet",
   "contract": null,
@@ -132,7 +132,7 @@
   ],
   "source": "navarrabiomed",
   "source_title": "26-44 Personal coordinador de estudios",
-  "status": "open",
+  "status": "closed",
   "title": "Personal coordinador de estudios",
   "url": "https://navarrabiomed.es/es/empleo/26-44-personal-coordinador-de-estudios"
  },
