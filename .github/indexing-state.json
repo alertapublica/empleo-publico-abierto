@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-02",
- "enviados": 3,
+ "enviados": 5,
  "urls": {
   "https://alertapublica.es/ofertas/andalucia-698644/": {
    "acuse": "2026-12-02T05:13:12+00:00",
@@ -135,6 +135,16 @@
   "https://alertapublica.es/ofertas/enusa-886-opemant/": {
    "acuse": "2026-11-29T09:30:38+00:00",
    "huella": "f0f677513984422042491d9dfc95d56d6c6a21ce112e9db4023975927b25a88d",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/enusa-887-ttprl/": {
+   "acuse": "2026-12-02T09:43:07+00:00",
+   "huella": "65286be0b92762ad622c9f4a9343a7ebd4ffa03c5fd2c24681f6e7f19063930f",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/enusa-888-ttcyc/": {
+   "acuse": "2026-12-02T09:43:07+00:00",
+   "huella": "dc0743edffa0e6265a9abef0e20eea5fc00d46a41a9c5f97b17f697956148e69",
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/gesplan-ftv-gestor-a-de-recursos-emergencias/": {
