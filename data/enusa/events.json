@@ -209,5 +209,29 @@
   "at": "2026-12-02T05:07:24+00:00",
   "kind": "closed",
   "offer": "enusa:878-TTOFYD"
+ },
+ {
+  "at": "2026-12-02T09:37:27+00:00",
+  "kind": "reopened",
+  "offer": "enusa:888-TTCYC"
+ },
+ {
+  "after": "2026-12-16",
+  "at": "2026-12-02T09:37:27+00:00",
+  "before": "2026-09-16",
+  "kind": "deadline_changed",
+  "offer": "enusa:888-TTCYC"
+ },
+ {
+  "at": "2026-12-02T09:37:27+00:00",
+  "kind": "reopened",
+  "offer": "enusa:887-TTPRL"
+ },
+ {
+  "after": "2026-12-16",
+  "at": "2026-12-02T09:37:27+00:00",
+  "before": "2025-12-16",
+  "kind": "deadline_changed",
+  "offer": "enusa:887-TTPRL"
  }
 ]
