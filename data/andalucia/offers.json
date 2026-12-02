@@ -1,4 +1,61 @@
 {
+ "681568": {
+  "apply_url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/681568.html",
+  "category": null,
+  "closed_at": null,
+  "code": null,
+  "company": "Agencia de Medio Ambiente y Agua de Andalucía, M.P.",
+  "contract": "Duración determinada- interinidad",
+  "country": null,
+  "deadline": "2026-12-28",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-02T06:37:32+00:00",
+  "id": "andalucia:681568",
+  "kind": "bolsa",
+  "listed_deadline": "2026-12-28",
+  "location": "(Almería); (Cádiz); (Córdoba); (Granada); (Huelva); (Jaén); (Málaga); (Sevilla)",
+  "missed_runs": 0,
+  "opens_on": "2026-09-08",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": null,
+  "published_on": "2026-09-07",
+  "ref": "681568",
+  "region": "Andalucía",
+  "sections": [
+   {
+    "html": "<p><strong>Tipo de convocatoria:</strong> Bolsa de trabajo</p><p><strong>Titulación oficial requerida:</strong> No se requiere titulación oficial</p><p><strong>Titulación específica requerida:</strong> La titulación oficial requerida y/o específica se preverán en las bases de cada convocatoria</p>",
+    "level": 2,
+    "title": "Datos de la convocatoria"
+   },
+   {
+    "html": "<p>Se preverán en las bases de cada convocatoria.</p>",
+    "level": 2,
+    "title": "Funciones"
+   },
+   {
+    "html": "<p>Se preverán en las bases de cada convocatoria en su caso.</p>",
+    "level": 2,
+    "title": "Otros requisitos"
+   },
+   {
+    "html": "<ul><li><a href=\"https://www.juntadeandalucia.es/boja/2026/173/36\">Convocatoria de la oferta</a></li><li><a href=\"https://www.juntadeandalucia.es/boja/2026/184/33\">Modificación convocatoria de la oferta (sólo afecta al plazo final de los puestos modificados)</a></li><li><a href=\"https://www.juntadeandalucia.es/boja/2026/233/32\">2ª Modificación convocatoria de la oferta (sólo afecta al plazo final de los puestos modificados)</a></li></ul>",
+    "level": 2,
+    "title": "Convocatoria y bases de la oferta"
+   }
+  ],
+  "source": "andalucia",
+  "source_title": null,
+  "status": "open",
+  "title": "Bolsa de trabajo temporal",
+  "url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/681568.html"
+ },
  "689719": {
   "apply_url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/689719.html",
   "category": null,

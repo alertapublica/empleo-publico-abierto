@@ -1,42 +1,12 @@
 {
- "adif": {
-  "desde": "2026-12-02T06:07:38+00:00",
-  "lecturas": 1,
-  "resultado": "error"
- },
- "bsm": {
-  "desde": "2026-12-02T06:07:38+00:00",
-  "lecturas": 1,
-  "resultado": "error"
- },
- "correos": {
-  "desde": "2026-12-02T06:07:38+00:00",
-  "lecturas": 1,
-  "resultado": "error"
- },
  "emasesa": {
   "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 265,
-  "resultado": "error"
- },
- "fgc": {
-  "desde": "2026-12-02T06:07:38+00:00",
-  "lecturas": 1,
-  "resultado": "error"
- },
- "navantia": {
-  "desde": "2026-12-02T06:07:38+00:00",
-  "lecturas": 1,
-  "resultado": "error"
- },
- "renfe": {
-  "desde": "2026-12-02T06:07:38+00:00",
-  "lecturas": 1,
+  "lecturas": 266,
   "resultado": "error"
  },
  "senasa": {
   "desde": "2026-12-01T12:37:25+00:00",
-  "lecturas": 15,
+  "lecturas": 16,
   "resultado": "error"
  }
 }
