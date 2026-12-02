@@ -413,6 +413,24 @@
   "url": "https://www.cetarsa.es/empleo-2026/",
   "via": "otro"
  },
+ "cetarsa:638f29827196": {
+  "access": "interna",
+  "apply_url": null,
+  "contract": "indefinido",
+  "date": "2026-12-02",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-12-02T19:07:31+00:00",
+  "location": null,
+  "process": "Coordinador Técnico/a Superior De Sistemas y Desarrollo · Promoción interna",
+  "process_url": "https://www.cetarsa.es/empleo-2026/",
+  "source": "cetarsa",
+  "state": "curso",
+  "system": null,
+  "title": "Se establece plazo de solicitudes hasta el 18 de Diciembre las 14:00 horas del 2026 en el Centro de Trabajo de CETARSA en Talayuela y/o en el correo recursoshumanos@cetarsa.es",
+  "url": "https://www.cetarsa.es/empleo-2026/",
+  "via": "otro"
+ },
  "cetarsa:6d28b635d5f2": {
   "access": "libre",
   "apply_url": null,
