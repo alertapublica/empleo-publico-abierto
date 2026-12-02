@@ -25485,12 +25485,12 @@
  "58578": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58578",
   "category": "Específica",
-  "closed_at": "2026-11-26T05:07:23+00:00",
+  "closed_at": null,
   "code": "58578",
   "company": "Tragsatec",
   "contract": null,
-  "deadline": "2026-11-25",
-  "deadline_time": "23:59",
+  "deadline": "2026-12-09",
+  "deadline_time": null,
   "department": "Ingeniería y Edificación",
   "detail_ok": true,
   "detail_version": 3,
@@ -25498,9 +25498,9 @@
   "first_seen": "2026-11-11T12:07:26+00:00",
   "id": "tragsa:58578",
   "kind": "temporal",
-  "listed_deadline": "2026-11-25",
+  "listed_deadline": "2026-12-09",
   "location": "Sede Madrid Tragsatec",
-  "missed_runs": 1,
+  "missed_runs": 0,
   "opens_on": "2026-11-11",
   "parent_ref": null,
   "place": "Madrid",
@@ -25511,7 +25511,7 @@
   "region": "Comunidad de Madrid",
   "sections": [
    {
-    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 1 Licenciado/a o Graduado/a con Máster Oficial para dar apoyo técnico en la gestión de fondos audiovisuales en Madrid.</p>",
+    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 1 Licenciado/a o Graduado/a con Máster Oficial para dar apoyo técnico en la gestión de fondos audiovisuales en Madrid.<br/><br/>En relación al proceso publicado el pasado 11/11/2026 se amplía el plazo de recepción de candidaturas desde el 02/12/2026 hasta el 09/12/2026 a las 23:59 (hora peninsular).</p>",
     "level": 2,
     "title": "Proyecto/ Motivo contratación"
    },
@@ -25566,14 +25566,14 @@
     "title": "Otros Factores Meritorios"
    },
    {
-    "html": "<ul><li>Se ofrece:<br/><br/>- Contrato de duración determinada estimada de 6 meses con posibilidad de prorroga por otros 6 meses, si procede. En caso de formalizarse un contrato en prácticas/formativo la titulación aportada por el candidato/a debe estar relacionada con la tareas del puesto ofertado, realizando actividades propias de la titulación a la que se vincula su contrato en prácticas permitiéndole obtener una práctica profesional adecuada al nivel de estudios cursados.<br/><br/>- Jornada completa<br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 11/11/2026 hasta el próximo 25/11/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "html": "<ul><li>Se ofrece:<br/><br/>- Contrato de duración determinada estimada de 6 meses con posibilidad de prorroga por otros 6 meses, si procede. En caso de formalizarse un contrato en prácticas/formativo la titulación aportada por el candidato/a debe estar relacionada con la tareas del puesto ofertado, realizando actividades propias de la titulación a la que se vincula su contrato en prácticas permitiéndole obtener una práctica profesional adecuada al nivel de estudios cursados.<br/><br/>- Jornada completa<br/><br/>En relación al proceso publicado el pasado 11/11/2026 se amplía el plazo de recepción de candidaturas desde el 02/12/2026 hasta el 09/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
     "level": 2,
     "title": "Observaciones"
    }
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "closed",
+  "status": "open",
   "title": "Licenciado/a o Graduado/a + Máster Oficial - Gestión de fondos audiovisuales (Madrid)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58578"
  },
@@ -44778,6 +44778,108 @@
   "status": "open",
   "title": "Arquitecto/a Técnico/a o Graduado/a en Ingeniería de la Edificación - Redacción de proyectos y estudios de seguridad y salud (Sevilla)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58932"
+ },
+ "58934": {
+  "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58934",
+  "category": "Específica",
+  "closed_at": null,
+  "code": "58934",
+  "company": "Tragsatec",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-17",
+  "deadline_rule": null,
+  "deadline_time": "23:59",
+  "department": "Valencia",
+  "detail_ok": true,
+  "detail_version": 3,
+  "family": "Técnicos No Titulados",
+  "first_seen": "2026-12-02T12:37:27+00:00",
+  "id": "tragsa:58934",
+  "kind": "temporal",
+  "listed_deadline": "2026-12-17",
+  "location": "Comunidad de Valencia",
+  "missed_runs": 0,
+  "opens_on": "2026-12-02",
+  "parent_ref": null,
+  "place": "Valencia - Embalse de Forata",
+  "portal_tries": 1,
+  "positions": 1,
+  "published_on": "2026-12-02",
+  "ref": "58934",
+  "region": "Comunitat Valenciana",
+  "sections": [
+   {
+    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 1 Técnico/a de Primera - Mantenimiento de Presas y Canales (Valencia - Embalse de Forata) en Comunidad de Valencia</p>",
+    "level": 2,
+    "title": "Proyecto/ Motivo contratación"
+   },
+   {
+    "html": "<ul><li>Comunidad de Valencia<br/>Dirección: Embalse de Forata</li></ul>",
+    "level": 2,
+    "title": "Lugar de Trabajo"
+   },
+   {
+    "html": "<ul><li>Tareas de mantenimiento de las instalaciones en presas y canales</li><li>Retirada de elementos obstructivos en pequeñas compuertas</li><li>Trabajos en altura.</li><li>Captura de datos sobre el estado de las presas, embalses y canales.</li><li>Control y vigilancia de los canales</li></ul>",
+    "level": 2,
+    "title": "Funciones y Tareas"
+   },
+   {
+    "html": "<p>El cumplimiento de los requisitos y/o méritos deberá justificarse mediante la realización de pruebas de valoración y/o adjuntando la documentación necesaria en el apartado “Anexos” del cuestionario de inscripción. El Grupo Tragsa se reserva la facultad de solicitar en cualquier momento del proceso los documentos acreditativos de los datos consignados en la solicitud, así como de requerir la ampliación de la información contenida en el curriculum vitae, siempre que esta sea necesaria para la acreditación de los requisitos y/o méritos detallados en la vacante ofertada.</p>FormaciónTitulación<ul><li>Bachiller (BUP/COU), FP I o CFGM, FP II o CFGS (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades) o experiencia (laboral, académica o ambas) en el puesto de trabajo acreditable de al menos 6 meses.</li></ul>Experiencia Previa<ul><li>Al menos 6 meses de experiencia en puestos de trabajo relacionados con las instalaciones, mantenimiento y/o obra (acreditable en el ámbito académico y/o profesional) (se comprobará durante el proceso de selección)</li></ul>Otros Requisitos Imprescindibles<ul><li>Carnet de conducir tipo B válido en España y en vigor</li><li>Disponibilidad de vehículo propio</li><li>Disponibilidad para trabajos fuera de la jornada en caso de emergencia.</li></ul>",
+    "level": 2,
+    "title": "Requisitos Específicos"
+   },
+   {
+    "html": "Titulación<ul><li>Bachiller (BUP/COU), FP I o CFGM, FP II o CFGS (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades) o experiencia (laboral, académica o ambas) en el puesto de trabajo acreditable de al menos 6 meses.</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Bachiller (BUP/COU), FP I o CFGM, FP II o CFGS (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades) o experiencia (laboral, académica o ambas) en el puesto de trabajo acreditable de al menos 6 meses.</li></ul>",
+    "level": 3,
+    "title": "Titulación"
+   },
+   {
+    "html": "<ul><li>Al menos 6 meses de experiencia en puestos de trabajo relacionados con las instalaciones, mantenimiento y/o obra (acreditable en el ámbito académico y/o profesional) (se comprobará durante el proceso de selección)</li></ul>",
+    "level": 3,
+    "title": "Experiencia Previa"
+   },
+   {
+    "html": "<ul><li>Carnet de conducir tipo B válido en España y en vigor</li><li>Disponibilidad de vehículo propio</li><li>Disponibilidad para trabajos fuera de la jornada en caso de emergencia.</li></ul>",
+    "level": 3,
+    "title": "Otros Requisitos Imprescindibles"
+   },
+   {
+    "html": "FormaciónFormación Complementaria<ul><li>Formación de al menos 2000 horas en familias ligadas a trabajos forestales, edificación y obra civil o instalación y mantenimiento, (adjuntar titulación que la acredite).</li><li>Formación en Electricidad y electrónica, sistemas hidráulicos y/o neumáticos (adjuntar titulación que la acredite).</li></ul>Experiencia Previa<ul><li>Desde 1 año Hasta 2 años de experiencia en puestos de trabajo relacionados con las instalaciones, mantenimiento y/o obra (acreditable en el ámbito académico y/o profesional) (se comprobará en prueba técnica)</li><li>Desde 6 meses Hasta 3 años de experiencia en puestos de trabajo relacionados con las instalaciones, mantenimiento y/o obra en canales, presas o construcciones hidráulicas (acreditable en el ámbito académico y/o profesional) (se comprobará en prueba técnica)</li></ul>",
+    "level": 2,
+    "title": "Méritos (Valorables)"
+   },
+   {
+    "html": "Formación Complementaria<ul><li>Formación de al menos 2000 horas en familias ligadas a trabajos forestales, edificación y obra civil o instalación y mantenimiento, (adjuntar titulación que la acredite).</li><li>Formación en Electricidad y electrónica, sistemas hidráulicos y/o neumáticos (adjuntar titulación que la acredite).</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Formación de al menos 2000 horas en familias ligadas a trabajos forestales, edificación y obra civil o instalación y mantenimiento, (adjuntar titulación que la acredite).</li><li>Formación en Electricidad y electrónica, sistemas hidráulicos y/o neumáticos (adjuntar titulación que la acredite).</li></ul>",
+    "level": 3,
+    "title": "Formación Complementaria"
+   },
+   {
+    "html": "<ul><li>Desde 1 año Hasta 2 años de experiencia en puestos de trabajo relacionados con las instalaciones, mantenimiento y/o obra (acreditable en el ámbito académico y/o profesional) (se comprobará en prueba técnica)</li><li>Desde 6 meses Hasta 3 años de experiencia en puestos de trabajo relacionados con las instalaciones, mantenimiento y/o obra en canales, presas o construcciones hidráulicas (acreditable en el ámbito académico y/o profesional) (se comprobará en prueba técnica)</li></ul>",
+    "level": 3,
+    "title": "Experiencia Previa"
+   },
+   {
+    "html": "<ul><li>SE OFRECE: <br/><br/> - Contrato de duración determinada de 9 meses aproximadamente, con opción de prórroga si procede y respetando los límites de duración máxima establecidos en la legislación laboral vigente para cada modalidad contractual. La tipología y duración del contrato será en función de la causa de la contratación, del proyecto y de las circunstancias de la/s persona/a seleccionada.<br/><br/>- Jornada Laboral Completa (37,5h)<br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 02/12/2026 hasta el próximo 17/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "level": 2,
+    "title": "Observaciones"
+   }
+  ],
+  "source": "tragsa",
+  "source_title": null,
+  "status": "open",
+  "title": "Técnico/a de Primera - Mantenimiento de Presas y Canales (Valencia - Embalse de Forata)",
+  "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58934"
  },
  "58935": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58935",
