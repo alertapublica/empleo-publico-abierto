@@ -6202,7 +6202,7 @@
  "3305558": {
   "apply_url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3305558",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-02T14:07:26+00:00",
   "code": "28401",
   "company": "Ineco",
   "contract": null,
@@ -6219,7 +6219,7 @@
   "kind": null,
   "listed_deadline": null,
   "location": "Cádiz",
-  "missed_runs": 2,
+  "missed_runs": 3,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -6257,7 +6257,7 @@
   ],
   "source": "ineco",
   "source_title": "28401- Jefe/a de Unidad de Obra Ferroviaria",
-  "status": "open",
+  "status": "closed",
   "title": "Jefe/a de Unidad de Obra Ferroviaria",
   "url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3305558"
  },

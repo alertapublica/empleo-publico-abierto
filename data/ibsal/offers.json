@@ -166,5 +166,47 @@
   "status": "closed",
   "title": "Ref.48_2026. Técnico FPII Superior en Investigación",
   "url": "https://ibsal.es/convocatorias/ref-48_2026-tecnico-fpii-superior-en-investigacion/"
+ },
+ "30108": {
+  "apply_url": "https://ibsal.es/convocatorias/ref-46_2026-fellow-investigador/",
+  "category": null,
+  "closed_at": null,
+  "code": null,
+  "company": "FIBSAL",
+  "contract": "Contrato formativo para la obtención de la práctica profesional.",
+  "country": null,
+  "deadline": "2026-12-16",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-02T14:07:26+00:00",
+  "id": "ibsal:30108",
+  "kind": null,
+  "listed_deadline": "2026-12-16",
+  "location": "Salamanca",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 1,
+  "positions": null,
+  "published_on": null,
+  "ref": "30108",
+  "region": "Castilla y León",
+  "sections": [
+   {
+    "html": "Requisitos imprescindibles\n<ul>\n<li>Tener la nacionalidad española o de cualquiera de los Estados Miembros de la Unión Europea o la que en virtud de los tratados internacionales celebrados por la Unión Europea y ratificados por España sea de aplicación a la libre circulación de trabajadores. Igualmente podrán acceder a la presente convocatoria las personas extranjeras de cualquier nacionalidad con residencia legal en España y que, asimismo, dispongan de permiso de trabajo en vigor.</li>\n<li>Tener cumplidos 18 años y no exceder de la edad mínima de jubilación. En caso de titulaciones obtenidas en el extranjero, deberá solicitarse su homologación al Ministerio de Educación, Cultura y Deporte.</li>\n<li>Las personas con grado de discapacidad igual o superior al 33% podrán participar en este proceso selectivo en igualdad de condiciones con las demás personas aspirantes, debiendo ser indicada esta circunstancia en la solicitud.</li>\n<li>Estar en posesión de la titulación de <strong><strong><strong>Graduado con Máster o Licenciado en Biología, Bioquímica o Biotecnología.</strong></strong></strong></li>\n</ul>\nFunciones a desempeñar\n<ul>\n<li>Procesamiento preanalítico de sangre periférica: separación de plasma.</li>\n<li>Extracción y cuantificación de cfDNA, con control de calidad de rendimiento y fragmentación.</li>\n<li>Preparación de librerías y captura para NGS, también en plataformas automatizadas.</li>\n<li>Técnicas complementarias de verificación, como ddPCR, PCR o Sanger.</li>\n<li>Procesamiento de datos de NGS: control de calidad, alineamiento, deduplicación por UMI y llamada de variantes de baja frecuencia.</li>\n<li>Detección de traslocaciones, reordenamientos clonales de IG/TCR y alteraciones del número de copias.</li>\n<li>Seguimiento de ADNct y enfermedad mínima residual (EMR) a partir de las variantes de cada paciente.</li>\n<li>Mantenimiento de pipelines reproducibles, anotación e interpretación de variantes y preparación de borradores de informe.</li>\n<li>Redacción de procedimientos normalizados de trabajo (PNT) en el ámbito de calidad (ISO 15189)</li>\n<li>Participación en programas EQA.</li>\n<li>Análisis estadístico e interpretación de resultados. Presentación de comunicaciones en congresos y redacción de borradores de manuscritos. Apoyo a comunicaciones, publicaciones y solicitudes de proyectos.</li>\n</ul>\nFicheros disponibles\n<a href=\"https://ibsal.es/wp-content/uploads/2026/12/ConvocatoriaRef.46_2026ONoviembreIIFellowPracticas.pdf\">Criterios y proceso de selección</a>",
+    "level": 2,
+    "title": "Convocatoria"
+   }
+  ],
+  "source": "ibsal",
+  "source_title": null,
+  "status": "open",
+  "title": "Ref.46_2026. Fellow Investigador.",
+  "url": "https://ibsal.es/convocatorias/ref-46_2026-fellow-investigador/"
  }
 }
