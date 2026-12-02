@@ -5979,11 +5979,11 @@
  "57899": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=57899",
   "category": "Específica",
-  "closed_at": "2026-11-24T05:07:24+00:00",
+  "closed_at": null,
   "code": "57899",
   "company": "Tragsatec",
   "contract": null,
-  "deadline": "2026-11-23",
+  "deadline": "2026-12-09",
   "deadline_time": null,
   "department": "Desar.Rural/Política Forestal",
   "detail_ok": true,
@@ -5992,9 +5992,9 @@
   "first_seen": "2026-11-10T14:37:30+00:00",
   "id": "tragsa:57899",
   "kind": "temporal",
-  "listed_deadline": "2026-11-23",
+  "listed_deadline": "2026-12-09",
   "location": "Comunidad de Cataluña",
-  "missed_runs": 1,
+  "missed_runs": 0,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -6005,7 +6005,7 @@
   "region": "Cataluña",
   "sections": [
    {
-    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 1 Licenciado/a o Diplomado/a/ Graduado/a + Máster Oficial para prestar apoyo a proyectos relacionados con la Financiación de PYMES Y MIDCAPS, en la Comunidad de Cataluña.<br/><br/>En relación al proceso publicado el pasado 26/10/2026 se amplía el plazo de recepción de candidaturas desde el 10/11/2026 hasta el 23/11/2026 a las 23:59 (hora peninsular).</p>",
+    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 1 Licenciado/a o Diplomado/a/ Graduado/a + Máster Oficial para prestar apoyo a proyectos relacionados con la Financiación de PYMES Y MIDCAPS, en la Comunidad de Cataluña.<br/><br/>Habiendo quedado desierta la convocatoria, se amplía el plazo del 02/12/2026 hasta el 09/12/2026 a las 23:59 (hora peninsular).</p>",
     "level": 2,
     "title": "Proyecto/ Motivo contratación"
    },
@@ -6065,14 +6065,14 @@
     "title": "Experiencia Previa"
    },
    {
-    "html": "<ul><li>Se ofrece: <br/><br/>-Contrato de duración determinada con una duración estimada de 16 meses, asociado a la ejecución del encargo detallado en la publicación para el plan de Recuperación, Transformación  y Resiliencia o con financiación  que provenga de Fondos de la Unión Europea.<br/><br/>-Jornada completa ordinaria<br/><br/>En relación al proceso publicado el pasado 26/10/2026 se amplía el plazo de recepción de candidaturas desde el 10/11/2026 hasta el 23/11/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "html": "<ul><li>Se ofrece: <br/><br/>-Contrato de duración determinada con una duración estimada de 16 meses, asociado a la ejecución del encargo detallado en la publicación para el plan de Recuperación, Transformación  y Resiliencia o con financiación  que provenga de Fondos de la Unión Europea.<br/><br/>-Jornada completa ordinaria<br/><br/>Habiendo quedado desierta la convocatoria, se amplía el plazo del 02/12/2026 hasta el 09/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
     "level": 2,
     "title": "Observaciones"
    }
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "closed",
+  "status": "open",
   "title": "Licenciatura o Diplomatura/Grado + Máster Oficial - Financiación PYMES Y MIDCAPS (Cataluña)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=57899"
  },
@@ -45584,6 +45584,113 @@
   "status": "open",
   "title": "Ingeniero/a de Caminos, Canales y Puertos_Gestión del Dominio Público Marítimo-Terrestre y protección de costas (Gipuzkoa)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58979"
+ },
+ "58981": {
+  "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58981",
+  "category": "Específica",
+  "closed_at": null,
+  "code": "58981",
+  "company": "Tragsa",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-21",
+  "deadline_rule": null,
+  "deadline_time": "23:59",
+  "department": "Valencia",
+  "detail_ok": true,
+  "detail_version": 3,
+  "family": "Técnicos Titulados",
+  "first_seen": "2026-12-02T09:07:29+00:00",
+  "id": "tragsa:58981",
+  "kind": "temporal",
+  "listed_deadline": "2026-12-21",
+  "location": "València/Valencia",
+  "missed_runs": 0,
+  "opens_on": "2026-12-02",
+  "parent_ref": null,
+  "place": "València/Valencia",
+  "portal_tries": 1,
+  "positions": 1,
+  "published_on": "2026-12-02",
+  "ref": "58981",
+  "region": "Comunitat Valenciana",
+  "sections": [
+   {
+    "html": "<p>Empresa de Transformación Agraria, S.A., S.M.E., M.P., empresa matriz del GRUPO TRAGSA, especializada en trabajos relacionados con el desarrollo del medio rural y conservación de la naturaleza, busca incorporar 1 Diplomado/a o Graduado/a en Geografía, Geología o Ciencias Ambientales para dar apoyo a la gestión de recursos hídricos en València/Valencia.</p>",
+    "level": 2,
+    "title": "Proyecto/ Motivo contratación"
+   },
+   {
+    "html": "<ul><li>València/Valencia</li></ul>",
+    "level": 2,
+    "title": "Lugar de Trabajo"
+   },
+   {
+    "html": "<ul><li>Prestación de servicios de carácter técnico en tareas de apoyo a la digitalización de información hidrológica y ambiental, así como de gestión de los recursos hídricos.</li><li>Soporte técnico para la gestión de información relativa al estado de las aguas, su calidad y los vertidos de aguas residuales.</li><li>Soporte técnico para la gestión de información hidromorfológica de las masas de agua y el seguimiento de actuaciones.</li><li>Tramitación de expedientes de aprovechamiento hidráulicos.</li><li>Utilización de búsqueda cartográfica con los programas QGIS y GESHIDRO.</li><li>Manejo del programa interno para la tramitación de los expedientes.</li><li>Realización de informes de viabilidad ambiental de los expedientes de aprovechamiento.</li><li>Estudio de solicitudes de aprovechamiento de recursos hídricos para la realización de borradores de informes y resoluciones.</li><li>Realización de trabajos de actualización de la cartográfica del inventario de Áridos.</li><li>Estudio de solicitudes de aprovechamiento de recursos hídricos y, si procede, todos los requerimiento necesarios.</li></ul>",
+    "level": 2,
+    "title": "Funciones y Tareas"
+   },
+   {
+    "html": "<p>El cumplimiento de los requisitos y/o méritos deberá justificarse mediante la realización de pruebas de valoración y/o adjuntando la documentación necesaria en el apartado “Anexos” del cuestionario de inscripción. El Grupo Tragsa se reserva la facultad de solicitar en cualquier momento del proceso los documentos acreditativos de los datos consignados en la solicitud, así como de requerir la ampliación de la información contenida en el curriculum vitae, siempre que esta sea necesaria para la acreditación de los requisitos y/o méritos detallados en la vacante ofertada.</p>FormaciónTitulación<ul><li>Disponer de la titulación universitaria oficial de Diplomatura o Grado en Geografía, Geología o Ciencias Ambientales (Nivel 2 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades).</li></ul>Experiencia Previa<ul><li>Al menos 6 meses de experiencia en la titulación requerida (con contrato laboral y/o académico).</li></ul>Otros Requisitos Imprescindibles<ul><li>Carnet de conducir tipo B válido en España y en vigor.</li></ul>",
+    "level": 2,
+    "title": "Requisitos Específicos"
+   },
+   {
+    "html": "Titulación<ul><li>Disponer de la titulación universitaria oficial de Diplomatura o Grado en Geografía, Geología o Ciencias Ambientales (Nivel 2 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades).</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Disponer de la titulación universitaria oficial de Diplomatura o Grado en Geografía, Geología o Ciencias Ambientales (Nivel 2 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades).</li></ul>",
+    "level": 3,
+    "title": "Titulación"
+   },
+   {
+    "html": "<ul><li>Al menos 6 meses de experiencia en la titulación requerida (con contrato laboral y/o académico).</li></ul>",
+    "level": 3,
+    "title": "Experiencia Previa"
+   },
+   {
+    "html": "<ul><li>Carnet de conducir tipo B válido en España y en vigor.</li></ul>",
+    "level": 3,
+    "title": "Otros Requisitos Imprescindibles"
+   },
+   {
+    "html": "FormaciónFormación Complementaria<ul><li>Cursos y/o formación complementaria en gestión de recursos hídricos.</li><li>Cursos y/o formación complementaria en Herramientas GIS y/o Geodatabase.</li></ul>Experiencia Previa<ul><li>Desde 6 meses Hasta 2 años de experiencia en el sector público (con contrato laboral y/o académico).</li></ul>Otros Factores Meritorios<ul><li>Experiencia previa en empresas del sector ambiental y/o hidrográfico (con contrato laboral y/o académico).</li></ul>",
+    "level": 2,
+    "title": "Méritos (Valorables)"
+   },
+   {
+    "html": "Formación Complementaria<ul><li>Cursos y/o formación complementaria en gestión de recursos hídricos.</li><li>Cursos y/o formación complementaria en Herramientas GIS y/o Geodatabase.</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Cursos y/o formación complementaria en gestión de recursos hídricos.</li><li>Cursos y/o formación complementaria en Herramientas GIS y/o Geodatabase.</li></ul>",
+    "level": 3,
+    "title": "Formación Complementaria"
+   },
+   {
+    "html": "<ul><li>Desde 6 meses Hasta 2 años de experiencia en el sector público (con contrato laboral y/o académico).</li></ul>",
+    "level": 3,
+    "title": "Experiencia Previa"
+   },
+   {
+    "html": "<ul><li>Experiencia previa en empresas del sector ambiental y/o hidrográfico (con contrato laboral y/o académico).</li></ul>",
+    "level": 3,
+    "title": "Otros Factores Meritorios"
+   },
+   {
+    "html": "<ul><li>Se ofrece:<br/>- Contrato de duración determinada no superior a 12 meses, de sustitución para cubrir temporalmente 1 puesto de Titulado Medio en la Gerencia de Valencia de Tragsa hasta que finalice el proceso de selección de Tasa para su cobertura definitiva. La tipología y duración del contrato será en función de la causa de la contratación, del proyecto y de las circunstancias de la persona seleccionada.<br/>- Jornada completa de 37,5h/semana.<br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 02/12/2026 hasta el próximo 21/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "level": 2,
+    "title": "Observaciones"
+   }
+  ],
+  "source": "tragsa",
+  "source_title": null,
+  "status": "open",
+  "title": "Diplomado/a o Graduado/a en Geografía, Geología o Ciencias Ambientales - Gestión Recursos Hídricos (València/Valencia)",
+  "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58981"
  },
  "58985": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58985",
