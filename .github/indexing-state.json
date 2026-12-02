@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-01",
- "enviados": 48,
+ "enviados": 49,
  "urls": {
   "https://alertapublica.es/ofertas/andalucia-698644/": {
    "acuse": "2026-12-02T05:13:12+00:00",
@@ -815,6 +815,11 @@
   "https://alertapublica.es/ofertas/navantia-1379137055/": {
    "acuse": "2026-12-01T05:13:21+00:00",
    "huella": "c74ae4bf4aea18ad1149479e428db303f0062151e47878376ab8f332d47cfaae",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/navantia-1379309455/": {
+   "acuse": "2026-12-02T07:43:16+00:00",
+   "huella": "b832ff7ef009a9497b1af99fc6699b84bba7b3492a097b300bc5844809332f3c",
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/tragsa-55071/": {
