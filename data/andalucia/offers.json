@@ -1013,6 +1013,63 @@
   "title": "Técnico Gestión Prevención de Riesgos Laborales",
   "url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/694699.html"
  },
+ "694930": {
+  "apply_url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/694930.html",
+  "category": null,
+  "closed_at": null,
+  "code": "SEI_2026_006",
+  "company": "Agencia de Medio Ambiente y Agua de Andalucía, M.P.",
+  "contract": "Indefinido",
+  "country": null,
+  "deadline": "2026-12-18",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-02T05:37:27+00:00",
+  "id": "andalucia:694930",
+  "kind": "indefinido",
+  "listed_deadline": "2026-12-18",
+  "location": "Sevilla (Sevilla)",
+  "missed_runs": 0,
+  "opens_on": "2026-12-03",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": 1,
+  "published_on": "2026-12-02",
+  "ref": "694930",
+  "region": "Andalucía",
+  "sections": [
+   {
+    "html": "<p><strong>Tipo de convocatoria:</strong> Oferta de empleo</p><p><strong>Titulación oficial requerida:</strong> Grado Universitario/ Licenciatura e Ingenierías/ Diplomaturas e Ingenierías Técnicas</p><p><strong>Titulación específica requerida:</strong> El nivel académico para esta convocatoria será el establecido en el Convenio para el grupo 1.</p>",
+    "level": 2,
+    "title": "Datos de la convocatoria"
+   },
+   {
+    "html": "<p>Además de las funciones establecidas en el anexo 2 del Convenio Colectivo para esta plaza, con carácter indicativo y no limitativo se encuentran, entre otras, las siguientes funciones, en los términos y alcance previstos en la Norma de Asesoría y Defensa Jurídica, de 7 de septiembre de 2023, o aquella que la sustituya, y el Código Deontológico de la Abogacía Española, aprobado por el Pleno del Consejo General de la Abogacía Española el 6 de marzo de 2019, o aquél que lo sustituya, bajo la dirección e instrucciones de la persona responsable de la Subdirección de Servicios Jurídicos:</p>\n<p>En materia contenciosa, la defensa de los intereses de la Agencia ante los Tribunales de Justicia, en cualquier materia y orden jurisdiccional.</p>\n<p>En materia consultiva:</p>\n<ul>\n<li>El asesoramiento e informes a consultas diversas en materia jurídica que se formulen de los diferentes Centros Directivos.</li>\n<li>La emisión de Informe Jurídico ante documentos de contenido obligacional a suscribir por la Dirección Gerencia.</li>\n<li>La formulación de escritos a la Administración, cuando así se requieran por los Centros Directivos.</li>\n<li>La interposición de recursos administrativos.</li>\n</ul>",
+    "level": 2,
+    "title": "Funciones"
+   },
+   {
+    "html": "<ul>\n<li>Personal funcionario de carrera o laboral fijo procedente de las consejerías, sus agencias administrativas y agencias de régimen especial </li>\n<li>Personal laboral fijo e indefinido de agencias de régimen especial o de agencias públicas empresariales, sociedades mercantiles y fundaciones. </li>\n<li>El nivel académico para esta convocatoria será el establecido en el Convenio para el grupo 1.</li>\n<li>Colegiado en situación de alta como Abogado ejerciente, con más de cinco años de experiencia efectiva en la llevanza de la dirección jurídica de procedimientos judiciales, especialmente en las jurisdicciones contencioso administrativa y social.</li>\n</ul>\n<p>Estos requisitos deberán estar acreditados a la fecha de finalización del plazo de presentación de solicitudes.</p>",
+    "level": 2,
+    "title": "Otros requisitos"
+   },
+   {
+    "html": "<ul><li><a href=\"https://www.juntadeandalucia.es/boja/2026/233/33\">Convocatoria de la oferta</a></li><li><a href=\"https://selecciona.agenciamedioambienteyagua.es/?ema=0\">Solicitud</a></li></ul>",
+    "level": 2,
+    "title": "Convocatoria y bases de la oferta"
+   }
+  ],
+  "source": "andalucia",
+  "source_title": null,
+  "status": "open",
+  "title": "Jefatura de Gestión de Asesoría Jurídica",
+  "url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/694930.html"
+ },
  "697588": {
   "apply_url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/697588.html",
   "category": null,
@@ -1755,6 +1812,63 @@
   "status": "open",
   "title": "Auxiliar del Medio Natural Biodiversidad",
   "url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/698650.html"
+ },
+ "698683": {
+  "apply_url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/698683.html",
+  "category": null,
+  "closed_at": null,
+  "code": "01-2026-53815",
+  "company": "Agencia de Medio Ambiente y Agua de Andalucía, M.P.",
+  "contract": "Duración determinada- interinidad",
+  "country": null,
+  "deadline": "2026-12-06",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-02T05:37:27+00:00",
+  "id": "andalucia:698683",
+  "kind": "temporal",
+  "listed_deadline": "2026-12-06",
+  "location": "Huelva (Huelva)",
+  "missed_runs": 0,
+  "opens_on": "2026-12-02",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": 1,
+  "published_on": "2026-12-01",
+  "ref": "698683",
+  "region": "Andalucía",
+  "sections": [
+   {
+    "html": "<p><strong>Tipo de convocatoria:</strong> Oferta genérica SAE</p><p><strong>Perfil del puesto de trabajo:</strong> Perfil subalterno y de oficios</p><p><strong>Titulación oficial requerida:</strong> Graduado en enseñanza secundaria obligatoria (ESO)/ Graduado escolar (EGB)</p><p><strong>Titulación específica requerida:</strong> E.S.O. Formación profesional grado medio o certificado profesionalidad nivel 2 Certificados profesionales REGLADA Nivel formativo mínimo ENSEÑANZAS PROFESIONMEDIO DE FORMACIÓN PROFESIONAL ESPECÍFICA, ARTES PLÁSTICAS Y DISEÑO Y DEPORTIVAS Familia profesional QUIMICA Área conocimiento PROCESOS QUÍMICOS Tipo requisito VALORABLE Tipo formación REGLADA Nivel formativo mínimo ENSEÑANZAS PROFESIONMEDIO DE FORMACIÓN PROFESIONAL ESPECÍFICA, ARTES PLÁSTICAS Y DISEÑO Y DEPORTIVAS Familia profesional MEDIO AMBIENTE Tipo requisito VALORABLE Tipo formación REGLADA Nivel formativo mínimo ENSEÑANZAS PROFESIONMEDIO DE FORMACIÓN PROFESIONAL ESPECÍFICA, ARTES PLÁSTICAS Y DISEÑO Y DEPORTIVAS Familia profesional PRODUCCIÓN, TRANSFORMACIÓN Y DISTRIBUCIÓN DE ENERGÍA Y AGUA Área conocimiento SERVICIOS DE SANEAMIENTO A LA COMUNIDAD Tipo requisito VALORABLE Tipo formación CERTIFICADO DE PROFESIONALIDAD Familia profesional MEDIO AMBIENTE Tipo requisito VALORABLE Tipo formación CERTIFICADO DE PROFESIONALIDAD Fami</p>",
+    "level": 2,
+    "title": "Datos de la convocatoria"
+   },
+   {
+    "html": "<p>Recogida de determinados elementos y sustancias susceptibles de ser analizados por sus implicaciones medioambientales, a través de herramientas/equipos específicos. Comprobación «in situ» de las condiciones adecuadas de la toma de muestra, así como la realización de analíticas sencillas, con conocimientos asociados a la toma de muestras. Cumplimentación de estadillos de campo o fichas para posteriormente registrarla en aplicaciones informáticas o bases de datos relacionadas con la actividad. Podrá realizar toma de muestras en embarcaciones. Aplicación en el ámbito de su competencias, de la Norma de Acreditación de ensayos UNE-EN ISO/IEC17025</p>",
+    "level": 2,
+    "title": "Funciones"
+   },
+   {
+    "html": "<p>Carne conducir B\n6 meses experiencia.\nLunes a viernes\nSOFTWARE OFIMÁTICO Y DE GESTIÓN\nTipo requisito\nIMPRESCINDIBLE\nConocimiento informático\nMICROSOFT OFFICE\nTipo requisito\nIMPRESCINDIBLE</p>",
+    "level": 2,
+    "title": "Otros requisitos"
+   },
+   {
+    "html": "<ul><li><a href=\"https://www.juntadeandalucia.es/sites/default/files/2026-12/01-2026-53815%20Convocatoria%20de%20la%20oferta.pdf\">Convocatoria de la oferta</a></li></ul>",
+    "level": 2,
+    "title": "Convocatoria y bases de la oferta"
+   }
+  ],
+  "source": "andalucia",
+  "source_title": null,
+  "status": "open",
+  "title": "Auxiliar Operativo/Auxiliar Analista",
+  "url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/698683.html"
  },
  "698713": {
   "apply_url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/698713.html",
