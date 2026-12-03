@@ -31500,7 +31500,7 @@
  "58673": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58673",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-03T13:07:27+00:00",
   "code": "58673",
   "company": "Tragsatec",
   "contract": null,
@@ -31515,7 +31515,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-09",
   "location": "Comunidad de Madrid",
-  "missed_runs": 2,
+  "missed_runs": 3,
   "opens_on": "2026-11-13",
   "parent_ref": null,
   "place": "Madrid",
@@ -31588,7 +31588,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Arquitecto/a o Graduado/a en Arquitectura o Graduado/a + Máster en Arquitectura - Apoyo en instalaciones (Madrid)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58673"
  },

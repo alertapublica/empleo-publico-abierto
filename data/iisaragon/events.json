@@ -40,5 +40,15 @@
   "before": "2026-12-12",
   "kind": "deadline_changed",
   "offer": "iisaragon:RRHH-26/052"
+ },
+ {
+  "at": "2026-12-03T13:07:27+00:00",
+  "kind": "new",
+  "offer": "iisaragon:RRHH-26/054"
+ },
+ {
+  "at": "2026-12-03T13:07:27+00:00",
+  "kind": "new",
+  "offer": "iisaragon:RRHH-26/053"
  }
 ]
