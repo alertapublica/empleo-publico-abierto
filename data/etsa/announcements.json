@@ -12,7 +12,7 @@
   "process_url": "https://www.etsa.es/conductor-a-repartidor-a-de-vehiculos-ligeros-con-adr/",
   "source": "etsa",
   "state": "curso",
-  "system": "concurso",
+  "system": "concurso-oposicion",
   "title": "Listado definitivo de admitidos/as",
   "url": "https://www.etsa.es/etsa/wp-content/uploads/3.Oferta_RH2026045_Listado-definitivo-admitidos.pdf",
   "via": "otro"
@@ -30,7 +30,7 @@
   "process_url": "https://www.etsa.es/conductor-a-repartidor-a-de-vehiculos-ligeros-con-adr/",
   "source": "etsa",
   "state": "curso",
-  "system": "concurso",
+  "system": "concurso-oposicion",
   "title": "Resultado fase concurso",
   "url": "https://www.etsa.es/etsa/wp-content/uploads/4.-Oferta_RH2026045_resultado-fase-concurso.pdf",
   "via": "otro"
@@ -87,6 +87,24 @@
   "system": "concurso-oposicion",
   "title": "Resultado fase final",
   "url": "https://www.etsa.es/etsa/wp-content/uploads/6.-Oferta_RH2026040_resultado-fase-final-concurso-oposicion.pdf",
+  "via": "otro"
+ },
+ "etsa:b174faaad902": {
+  "access": "libre",
+  "apply_url": null,
+  "contract": "temporal",
+  "date": "2026-10-28",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-12-03T08:07:30+00:00",
+  "location": null,
+  "process": "Conductor/a repartidor/a de vehículos ligeros con ADR (RH2026045)",
+  "process_url": "https://www.etsa.es/conductor-a-repartidor-a-de-vehiculos-ligeros-con-adr/",
+  "source": "etsa",
+  "state": "curso",
+  "system": "concurso-oposicion",
+  "title": "Resultado fase final",
+  "url": "https://www.etsa.es/etsa/wp-content/uploads/5.-Oferta_RH2026045_resultado-fase-final-concurso-oposicion.pdf",
   "via": "otro"
  },
  "etsa:ed017dd8266c": {

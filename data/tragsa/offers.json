@@ -9477,12 +9477,12 @@
  "58116": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58116",
   "category": "Específica",
-  "closed_at": "2026-11-28T07:07:23+00:00",
+  "closed_at": null,
   "code": "58116",
   "company": "Tragsatec",
   "contract": null,
-  "deadline": "2026-11-27",
-  "deadline_time": "23:59",
+  "deadline": "2026-12-15",
+  "deadline_time": null,
   "department": "Málaga",
   "detail_ok": true,
   "detail_version": 3,
@@ -9490,9 +9490,9 @@
   "first_seen": "2026-11-14T06:37:58+00:00",
   "id": "tragsa:58116",
   "kind": "temporal",
-  "listed_deadline": "2026-11-27",
+  "listed_deadline": "2026-12-15",
   "location": "Málaga",
-  "missed_runs": 1,
+  "missed_runs": 0,
   "opens_on": "2026-11-13",
   "parent_ref": null,
   "place": "Málaga",
@@ -9503,7 +9503,7 @@
   "region": "Andalucía",
   "sections": [
    {
-    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 2 Ingenieros/as de Caminos, Canales y Puertos para Infraestructuras del Agua en Málaga</p>",
+    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 2 Ingeniero/a de Caminos, Canales y Puertos - Infraestructuras del Agua (Málaga) en Málaga. En relación al proceso publicado el pasado 13/11/2026 se amplía el plazo de recepción de candidaturas desde el 03/12/2026 hasta el 15/12/2026 a las 23:59 (hora peninsular).</p>",
     "level": 2,
     "title": "Proyecto/ Motivo contratación"
    },
@@ -9558,14 +9558,14 @@
     "title": "Experiencia Previa"
    },
    {
-    "html": "<ul><li>Se ofrece:<br/>- Contrato temporal con una duración estimada de 11 meses renovables, asociado a la ejecución del encargo detallado en la publicación para el plan de Recuperación, Transformación y Resilencia o con financiación que provenga de Fondos de la Unión Europea.<br/>- Jornada Completa.<br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 13/11/2026 hasta el próximo 27/11/2026 a las 23:59 (hora peninsular).<br/><br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 12 horas del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "html": "<ul><li>Se ofrece:<br/>- Contrato temporal con una duración estimada de 11 meses renovables, asociado a la ejecución del encargo detallado en la publicación para el plan de Recuperación, Transformación y Resilencia o con financiación que provenga de Fondos de la Unión Europea.<br/>- Jornada Completa.<br/><br/>En relación al proceso publicado el pasado 13/11/2026 se amplía el plazo de recepción de candidaturas desde el 03/12/2026 hasta el 15/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 12 horas del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
     "level": 2,
     "title": "Observaciones"
    }
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "closed",
+  "status": "open",
   "title": "Ingeniero/a de Caminos, Canales y Puertos - Infraestructuras del Agua (Málaga)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58116"
  },
@@ -18789,11 +18789,11 @@
  "58457": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58457",
   "category": "Específica",
-  "closed_at": "2026-12-01T05:07:30+00:00",
+  "closed_at": null,
   "code": "58457",
   "company": "Tragsatec",
   "contract": null,
-  "deadline": "2026-11-30",
+  "deadline": "2026-12-09",
   "deadline_time": null,
   "department": "Pesca y Asuntos Marítimos",
   "detail_ok": true,
@@ -18802,9 +18802,9 @@
   "first_seen": "2026-11-06T23:24:02+00:00",
   "id": "tragsa:58457",
   "kind": "temporal",
-  "listed_deadline": "2026-11-30",
+  "listed_deadline": "2026-12-09",
   "location": "Embarcado/a en Buque Oceanográfico",
-  "missed_runs": 1,
+  "missed_runs": 0,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -18815,7 +18815,7 @@
   "region": "Sin ubicación",
   "sections": [
    {
-    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 1 Primer/a Oficial/a de Puente para embarcar en Buque Oceanográfico.<br/><br/>En relación al proceso publicado el pasado 20/11/2026 se amplía el plazo de recepción de candidaturas desde el 26/11/2026 hasta el 30/11/2026 a las 23:59 (hora peninsular).</p>",
+    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 1 Primer/a Oficial/a de Puente para embarcar en Buque Oceanográfico.<br/><br/>En relación al proceso publicado el pasado 26/11/2026 se amplía el plazo de recepción de candidaturas desde el 03/12/2026 hasta el 09/12/2026 a las 23:59 (hora peninsular).</p>",
     "level": 2,
     "title": "Proyecto/ Motivo contratación"
    },
@@ -18870,14 +18870,14 @@
     "title": "Experiencia Previa"
    },
    {
-    "html": "<ul><li>Se ofrece: <br/><br/>- Contrato de duración determinada por sustitución con una duración estimada de 1 mes, en función del hecho causante.<br/><br/>- Jornada completa. <br/><br/>En relación al proceso publicado el pasado 20/11/2026 se amplía el plazo de recepción de candidaturas desde el 26/11/2026 hasta el 30/11/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "html": "<ul><li>Se ofrece: <br/><br/>- Contrato de duración determinada por sustitución con una duración estimada de 1 mes, en función del hecho causante.<br/><br/>- Jornada completa. <br/><br/>En relación al proceso publicado el pasado 26/11/2026 se amplía el plazo de recepción de candidaturas desde el 03/12/2026 hasta el 09/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
     "level": 2,
     "title": "Observaciones"
    }
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "closed",
+  "status": "open",
   "title": "Primer/a Oficial/a de Puente (Buque Oceanográfico)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58457"
  },
@@ -24065,12 +24065,12 @@
  "58550": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58550",
   "category": "Específica",
-  "closed_at": "2026-11-19T05:07:26+00:00",
+  "closed_at": null,
   "code": "58550",
   "company": "Tragsa",
   "contract": null,
-  "deadline": "2026-11-18",
-  "deadline_time": "23:59",
+  "deadline": "2026-12-09",
+  "deadline_time": null,
   "department": "Toledo",
   "detail_ok": true,
   "detail_version": 3,
@@ -24078,9 +24078,9 @@
   "first_seen": "2026-11-06T23:24:02+00:00",
   "id": "tragsa:58550",
   "kind": "temporal",
-  "listed_deadline": "2026-11-18",
+  "listed_deadline": "2026-12-09",
   "location": "Toledo",
-  "missed_runs": 1,
+  "missed_runs": 0,
   "opens_on": "2026-11-04",
   "parent_ref": null,
   "place": "Toledo",
@@ -24091,7 +24091,7 @@
   "region": "Castilla-La Mancha",
   "sections": [
    {
-    "html": "<p>Empresa de Transformación Agraria, S.A., S.M.E., M.P., empresa matriz del GRUPO TRAGSA, especializada en trabajos relacionados con el desarrollo del medio rural y conservación de la naturaleza, busca incorporar 1 Delineante en Toledo</p>",
+    "html": "<p>Empresa de Transformación Agraria, S.A., S.M.E., M.P., empresa matriz del GRUPO TRAGSA, especializada en trabajos relacionados con el desarrollo del medio rural y conservación de la naturaleza, busca incorporar 1 Delineante en Toledo.<br/><br/><br/>En relación al proceso publicado el pasado 04/11/2026 se amplía el plazo de recepción de candidaturas desde el 03/12/2026 hasta el 09/12/2026 a las 23:59 (hora peninsular).</p>",
     "level": 2,
     "title": "Proyecto/ Motivo contratación"
    },
@@ -24146,14 +24146,14 @@
     "title": "Experiencia Previa"
    },
    {
-    "html": "<ul><li>Se ofrece:<br/><br/>- Contrato de duración determinada estimada de 6 meses con posibilidad de prórroga hasta un máximo de 12 meses en total, si procede<br/><br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 04/11/2026 hasta el próximo 18/11/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "html": "<ul><li>Se ofrece:<br/><br/>- Contrato de duración determinada estimada de 6 meses con posibilidad de prórroga hasta un máximo de 12 meses en total, si procede<br/><br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
     "level": 2,
     "title": "Observaciones"
    }
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "closed",
+  "status": "open",
   "title": "Delineante (Toledo)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58550"
  },
