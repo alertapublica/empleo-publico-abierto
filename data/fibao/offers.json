@@ -373,5 +373,52 @@
   "status": "open",
   "title": "Contrato investigador/a Nutrición/Endocrino",
   "url": "https://www.fibao.es/ofertas/ficha/1513/"
+ },
+ "1514": {
+  "apply_url": "https://www.fibao.es/ofertas/ficha/1514/",
+  "category": null,
+  "closed_at": null,
+  "code": "99/2026",
+  "company": "FIBAO",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-13",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-03T08:37:25+00:00",
+  "id": "fibao:1514",
+  "kind": null,
+  "listed_deadline": "2026-12-13",
+  "location": "Andalucía",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": null,
+  "published_on": "2026-12-03",
+  "ref": "1514",
+  "region": "Andalucía",
+  "sections": [
+   {
+    "html": "<p>FIBAO e ibs.GRANADA convocan un contrato de Técnico/a de investigación, en régimen de concurrencia competitiva, con\r\ndedicación a tiempo parcial (32 horas semanales), en el marco del art. 23 bis de la Ley 14/2011 de la Ciencia, la Tecnología y la Innovación, vinculado la línea de investigación del grupo de ibs.GRANADA MP- 03 Lupus. Medicina de Precisión, en el marco del proyecto de investigación “Descifrando el impacto del ejercicio físico sobre el fitness cardiorrespiratorio, la aterosclerosis y los mecanismos subyacentes en pacientes con hipercolesterolemia familiar”, con n.º de expediente PID2022-142844OB-I00, financiado por la convocatoria de 2022 de Proyectos de Generación de Conocimiento, de la Agencia Estatal de Investigación del Ministerio de Ciencia e Innovación. Titulación requerida: Licenciatura o Grado en Ciencias de la Actividad Física y del Deporte</p>",
+    "level": 2,
+    "title": "Convocatoria"
+   },
+   {
+    "html": "<ul><li><a href=\"https://www.fibao.es/media/uploads/99.__ctto_tecn._invest._pid2022_142844ob_i00(f).pdf\">Bases de la convocatoria</a></li></ul>",
+    "level": 2,
+    "title": "Documentación"
+   }
+  ],
+  "source": "fibao",
+  "source_title": "99/2026.- Técnico/a de Investigación, PID2022-142844OB",
+  "status": "open",
+  "title": "Técnico/a de Investigación, PID2022-142844OB",
+  "url": "https://www.fibao.es/ofertas/ficha/1514/"
  }
 }
