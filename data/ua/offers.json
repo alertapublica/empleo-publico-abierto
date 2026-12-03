@@ -872,6 +872,58 @@
   "title": "Personal investigador colaborador para colaborar con la línea de investigación financiada «Investigación para eliminación de contaminantes emergentes en depuradoras»",
   "url": "https://ssp.ua.es/es/selecinvest/03-personal-investigador/2026/pi98/convocatoria-i-pi-98-26.html"
  },
+ "2026-pi99": {
+  "apply_url": "https://ssp.ua.es/es/selecinvest/03-personal-investigador/2026/pi99/convocatoria-i-pi-99-26.html",
+  "category": "Investigador/a Sénior",
+  "closed_at": null,
+  "code": "I-PI 99-26",
+  "company": "Universidad de Alicante",
+  "contract": "contratación indefinida",
+  "country": null,
+  "deadline": "2026-12-18",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": "Departamento de Ciencias del Mar y Biología Aplicada",
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-03T09:07:28+00:00",
+  "id": "ua:2026-pi99",
+  "kind": "indefinido",
+  "listed_deadline": "2026-12-18",
+  "location": "Comunitat Valenciana",
+  "missed_runs": 0,
+  "opens_on": "2026-12-04",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 1,
+  "positions": null,
+  "published_on": "2026-12-03",
+  "ref": "2026-pi99",
+  "region": "Comunitat Valenciana",
+  "sections": [
+   {
+    "html": "<p><strong>RESOLUCIÓN de 26 de noviembre de 2026, del Rectorado de la Universidad de Alicante, por la que se convoca un proceso selectivo para la contratación indefinida de personal de investigación de la categoría de personal investigador sénior para colaborar con la línea de investigación financiada «Desarrollo de formulaciones de quitosano compatibles con agentes de control biológico para su aplicación en cultivos agrícolas». Referencia: I-PI 99-26</strong></p><p><strong>Primer proyecto en el que va a colaborar:</strong></p><p><strong>Proyecto 101209410 financiado por la Comisión Europea</strong></p>",
+    "level": 2,
+    "title": "Convocatoria"
+   },
+   {
+    "html": "<p><strong>Plazas Personal Investigador Proy. Investigación</strong></p>\n<p><strong>Investigador/a Sénior</strong></p>\n<p><strong>Convocatoria I-PI 99-26</strong></p>\n<p><strong>DOGV: <a href=\"https://ssp.ua.es/es/selecinvest/03-personal-investigador/2026/pi99/01.-convocatoria-dogv-i-pi-99-26-cas.pdf\">03/12/2026</a>  </strong></p>\n<p><strong>Euraxess</strong></p>\n<p><strong><a href=\"https://ssp.ua.es/es/selecinvest/documentos/plazas-personal-investigador-para-proyectos-investigacion/baremo-2024.pdf\">Baremo</a></strong> </p>",
+    "level": 2,
+    "title": "Datos de la convocatoria"
+   },
+   {
+    "html": "<p><strong>PLAZO DE PRESENTACIÓN DE SOLICITUDES: Del 4 al 18 de diciembre de 2026</strong></p>\n\n<p><a href=\"https://cvnet.cpd.ua.es/eadmua/Tramites/IniciarTramite?pCodigoTramite=TRAM_CONTPILAB_SOL\">Solicitud de participación</a></p>\n<p>(Debe acentuar siempre que corresponda el nombre y apellidos en la solicitud, independientemente de que escriba en letras mayúsculas)</p>\n<p>Al pinchar sobre \"Solicitud de participación\" irá al trámite de <em>Solicitud de plazas personal investigador para proyectos de investigación</em> y deberá elegir en el desplegable ‘Convocatoria’ la referencia de la convocatoria a la que quiere presentarse de entre las que tienen el plazo de presentación de solicitudes abierto.</p>\n<p>Guía de ayuda / Applicant guide</p>\n<p><a href=\"https://ssp.ua.es/es/selecinvest/documentos/plazas-personal-investigador-para-proyectos-investigacion/guia-para-el-solicitante.pdf\">Guía para el solicitante</a></p>\n<p><a href=\"https://ssp.ua.es/es/selecinvest/documentos/plazas-personal-investigador-para-proyectos-investigacion/guide-on-how-to-apply-for-research-staff-positions-on-research-projects.pdf\">Guide on how to apply for research staff positions</a></p>\n<p>Modelo de Currículum, de uso obligatorio (<a href=\"https://ssp.ua.es/es/selecinvest/documentos/plazas-personal-investigador-para-proyectos-investigacion/curriculum-e-adm.docx\">Word</a>, <a href=\"https://ssp.ua.es/es/selecinvest/documentos/plazas-personal-investigador-para-proyectos-investigacion/curriculum-e-adm.pdf\">Pdf</a>)</p>\n<p><strong>Muy importante </strong></p>\n<p><strong>(*) En la siguiente web puede consultar toda la información sobre traducciones de documentos en idioma extranjero aceptadas por la Universidad de Alicante: <a href=\"https://sga.ua.es/es/normativa-academica/legalizacion/legalizacion-de-documentos.html\">Traducción Oficial de Documentos</a></strong></p>",
+    "level": 2,
+    "title": "Solicitudes"
+   }
+  ],
+  "source": "ua",
+  "source_title": null,
+  "status": "open",
+  "title": "Personal investigador sénior para colaborar con la línea de investigación financiada «Desarrollo de formulaciones de quitosano compatibles con agentes de control biológico para su aplicación en cultivos agrícolas»",
+  "url": "https://ssp.ua.es/es/selecinvest/03-personal-investigador/2026/pi99/convocatoria-i-pi-99-26.html"
+ },
  "2026-ptgai49": {
   "apply_url": "https://ssp.ua.es/es/selecinvest/04-personal-tecnico/2026/ptgai49/convocatoria-i-ptgai-49-26.html",
   "category": "Especialista",
