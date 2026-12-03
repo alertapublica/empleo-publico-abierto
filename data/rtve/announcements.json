@@ -107,6 +107,24 @@
   "url": "https://convocatorias.rtve.es/Documentos/convocatoria-1/listados/ILU_P3_Adjudicaci%C3%B3n-bolsa-de-reserva_PUBLICO.pdf",
   "via": "otro"
  },
+ "rtve:245b2c5773d3": {
+  "access": null,
+  "apply_url": null,
+  "contract": null,
+  "date": "2026-12-03",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-12-03T14:07:30+00:00",
+  "location": null,
+  "process": "Convocatoria Banco de Datos · Enfermería de empresa · Banco de datos",
+  "process_url": "https://convocatorias.rtve.es/",
+  "source": "rtve",
+  "state": "curso",
+  "system": null,
+  "title": "Cuadernillo preguntas prueba teórico-práctica",
+  "url": "https://convocatorias.rtve.es/Documentos/convocatoria-9/listados/ENFEMP_BD_Cuadernillo-preguntas-prueba-te%C3%B3rico-pr%C3%A1ctica_PUBLICO.pdf",
+  "via": "bolsa"
+ },
  "rtve:263afafb1441": {
   "access": "libre",
   "apply_url": null,
@@ -664,6 +682,24 @@
   "title": "Adjudicación bolsa de reserva 02",
   "url": "https://convocatorias.rtve.es/Documentos/convocatoria-1/listados/IYC_P3_Adjudicaci%C3%B3n-bolsa-de-reserva-02_PUBLICO.pdf",
   "via": "otro"
+ },
+ "rtve:c436dafce1d5": {
+  "access": null,
+  "apply_url": null,
+  "contract": null,
+  "date": "2026-12-03",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-12-03T14:07:30+00:00",
+  "location": null,
+  "process": "Convocatoria Banco de Datos · Enfermería de empresa · Banco de datos",
+  "process_url": "https://convocatorias.rtve.es/",
+  "source": "rtve",
+  "state": "curso",
+  "system": null,
+  "title": "Plantilla respuestas prueba teórico-práctica",
+  "url": "https://convocatorias.rtve.es/Documentos/convocatoria-9/listados/ENFEMP_BD_Plantilla-respuestas-prueba-te%C3%B3rico-pr%C3%A1ctica_PUBLICO.pdf",
+  "via": "bolsa"
  },
  "rtve:c4d7e75bd6ba": {
   "access": "libre",

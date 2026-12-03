@@ -89,6 +89,24 @@
   "url": "https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-indefinido/tasa-reposicion-especifica-estudios-sociologicos-estadisticos-tragsatec/Paginas/default.aspx",
   "via": "tasa"
  },
+ "tragsa:2a649ea72e27": {
+  "access": "libre",
+  "apply_url": null,
+  "contract": "indefinido",
+  "date": "2026-12-03",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-12-03T14:07:30+00:00",
+  "location": null,
+  "process": "Tasa de reposición 2025-2026 puestos PRE de Tragsatec",
+  "process_url": "https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-indefinido/tasa-reposicion-2025-2026-puestos-pre-tragsatec/Paginas/default.aspx",
+  "source": "tragsa",
+  "state": "curso",
+  "system": "concurso-oposicion",
+  "title": "Publicación de las calificaciones provisionales de las pruebas orales técnico competenciales del proceso selectivo para la cobertura de puestos de trabajo incluidos en la tasa de reposición de los años 2025 Y 2026 de puestos de especial responsabilidad (puestos PRE), intermedios de gestión y de la carrera del especialista / especialización de la empresa Tecnologías y Servicios Agrarios (Tragsatec).",
+  "url": "https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-indefinido/tasa-reposicion-2025-2026-puestos-pre-tragsatec/Paginas/default.aspx",
+  "via": "tasa"
+ },
  "tragsa:2aa381fe3596": {
   "access": "libre",
   "apply_url": null,

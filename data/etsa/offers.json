@@ -39,7 +39,7 @@
  "RH2026048": {
   "apply_url": "https://www.etsa.es/conductor-a-repartidor-a-de-vehiculos-ligeros-con-adr-2/",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-03T14:07:30+00:00",
   "code": "RH2026048",
   "company": "ETSA",
   "contract": null,
@@ -74,7 +74,7 @@
   ],
   "source": "etsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Conductor/a repartidor/a de vehículos ligeros con ADR",
   "url": "https://www.etsa.es/conductor-a-repartidor-a-de-vehiculos-ligeros-con-adr-2/"
  }
