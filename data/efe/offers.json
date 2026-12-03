@@ -39,5 +39,52 @@
   "status": "open",
   "title": "Director Auditoría (interadministrativa)",
   "url": "https://agenciaefe.es/wp-content/uploads/2026/10/MI-2025-01-02-Director-Auditoria-interadministrativa_.pdf"
+ },
+ "TRO2026 36-01 y 37-01 - TR2025 10-02": {
+  "apply_url": "https://agenciaefe.es/wp-content/uploads/2026/12/TRO2026-36-01-y-37-01-TRA2026-10-02-Tecnicos-Direccion-Economico-Financiera.pdf",
+  "category": "Oferta de empleo público",
+  "closed_at": null,
+  "code": "TRO2026 36-01 y 37-01 - TR2025 10-02",
+  "company": "Agencia EFE",
+  "contract": null,
+  "country": null,
+  "deadline": "2027-01-10",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": "Dirección Económico Financiera",
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-03T11:07:30+00:00",
+  "id": "efe:TRO2026 36-01 y 37-01 - TR2025 10-02",
+  "kind": "indefinido",
+  "listed_deadline": "2027-01-10",
+  "location": "Madrid",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 1,
+  "positions": 3,
+  "published_on": "2026-12-03",
+  "ref": "TRO2026 36-01 y 37-01 - TR2025 10-02",
+  "region": "Comunidad de Madrid",
+  "sections": [
+   {
+    "html": "<ul><li><a href=\"https://agenciaefe.es/wp-content/uploads/2026/12/TRO2026-36-01-y-37-01-TRA2026-10-02-Tecnicos-Direccion-Economico-Financiera.pdf\">Bases de la convocatoria</a></li></ul>",
+    "level": 2,
+    "title": "Documentos de la convocatoria"
+   },
+   {
+    "html": "<p>Las bases de la convocatoria explican cómo y dónde presentar la candidatura. La Agencia EFE no publica una ficha propia de cada oferta.</p>",
+    "level": 2,
+    "title": "Cómo presentar la candidatura"
+   }
+  ],
+  "source": "efe",
+  "source_title": null,
+  "status": "open",
+  "title": "Técnicos Contabilidad y Fiscalidad - Control Interno",
+  "url": "https://agenciaefe.es/wp-content/uploads/2026/12/TRO2026-36-01-y-37-01-TRA2026-10-02-Tecnicos-Direccion-Economico-Financiera.pdf"
  }
 }
