@@ -2,7 +2,7 @@
  "53978": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=53978",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": "53978",
   "company": "Tragsatec",
   "contract": null,
@@ -19,7 +19,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-02",
   "location": "Comunidad de Madrid",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": "Madrid",
@@ -82,7 +82,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Jefes/as de Equipo turno de tarde - Encuestas Sociológicas (Madrid)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=53978"
  },
@@ -136,7 +136,7 @@
  "55272": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=55272",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": "55272",
   "company": "Tragsatec",
   "contract": null,
@@ -153,7 +153,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-02",
   "location": "Comunidad de Aragón",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-18",
   "parent_ref": null,
   "place": null,
@@ -231,7 +231,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Graduado/a, Ingeniero/a técnico/a o Técnico/a - Análisis e inventario de obras de drenaje (Aragón y Cataluña)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=55272"
  },
@@ -793,7 +793,7 @@
  "56251": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=56251",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": "56251",
   "company": "Tragsa",
   "contract": null,
@@ -810,7 +810,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-02",
   "location": "Almería",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": "Almería",
@@ -893,7 +893,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Administrativos/as - Apoyo Obras (Convocatoria en turno exclusivo para personas con discapacidad) (Almería)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=56251"
  },
@@ -3999,7 +3999,7 @@
  "57658": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=57658",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": "57658",
   "company": "Tragsa",
   "contract": null,
@@ -4014,7 +4014,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-02",
   "location": "Lugo",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-26",
   "parent_ref": null,
   "place": "Lugo",
@@ -4092,7 +4092,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Encargado/a Técnico/a (prácticas) - Edificación Civil (Lugo)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=57658"
  },
@@ -5787,7 +5787,7 @@
  "57883": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=57883",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": "57883",
   "company": "Tragsatec",
   "contract": null,
@@ -5804,7 +5804,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-02",
   "location": "Comunidad de Madrid",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": "Madrid",
@@ -5877,7 +5877,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Técnicos/as - Sistemas de Gestión Administración Pública (Madrid)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=57883"
  },
@@ -9577,7 +9577,7 @@
   "company": "Tragsatec",
   "contract": null,
   "country": null,
-  "deadline": "2026-12-16",
+  "deadline": "2026-12-18",
   "deadline_rule": null,
   "deadline_time": "23:59",
   "department": "Huelva",
@@ -9587,7 +9587,7 @@
   "first_seen": "2026-12-02T16:07:32+00:00",
   "id": "tragsa:58118",
   "kind": "temporal",
-  "listed_deadline": "2026-12-16",
+  "listed_deadline": "2026-12-18",
   "location": "Huelva",
   "missed_runs": 0,
   "opens_on": "2026-12-02",
@@ -9655,7 +9655,7 @@
     "title": "Experiencia Previa"
    },
    {
-    "html": "<ul><li>Se ofrece:<br/>- Contrato temporal con una duración estimada de 12 meses renovables, asociado a la ejecución del encargo detallado en la publicación para el plan de Recuperación, Transformación y Resilencia o con financiación que provenga de Fondos de la Unión Europea.<br/>- Jornada Completa.<br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 02/12/2026 hasta el próximo 16/12/2026 a las 23:59 (hora peninsular).<br/><br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 12 horas del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "html": "<ul><li>Se ofrece:<br/>- Contrato temporal con una duración estimada de 12 meses renovables, asociado a la ejecución del encargo detallado en la publicación para el plan de Recuperación, Transformación y Resilencia o con financiación que provenga de Fondos de la Unión Europea.<br/>- Jornada Completa.<br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 02/12/2026 hasta el próximo 18/12/2026 a las 23:59 (hora peninsular).<br/><br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 12 horas del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
     "level": 2,
     "title": "Observaciones"
    }
@@ -9669,7 +9669,7 @@
  "58136": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58136",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": "58136",
   "company": "Tragsa",
   "contract": null,
@@ -9686,7 +9686,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-02",
   "location": "Sede Madrid Tragsa",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-18",
   "parent_ref": null,
   "place": "Madrid",
@@ -9764,7 +9764,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Analista de Inteligencia Artificial (Madrid)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTI&jobid=58136"
  },
@@ -11927,7 +11927,7 @@
  "58210": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58210",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": "58210",
   "company": "Tragsatec",
   "contract": null,
@@ -11942,7 +11942,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-02",
   "location": "Comunidad de Galicia",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-26",
   "parent_ref": null,
   "place": "Santiago de Compostela",
@@ -12025,7 +12025,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Ingeniero/a Agrónomo/a o Ingeniero/a de Montes - Coordinación seguridad y salud (Santiago de Compostela)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58210"
  },
@@ -12124,7 +12124,7 @@
  "58230": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58230",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": "58230",
   "company": "Tragsatec",
   "contract": null,
@@ -12141,7 +12141,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-02",
   "location": "Comunidad de Madrid",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-18",
   "parent_ref": null,
   "place": "Madrid",
@@ -12214,7 +12214,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Licenciado/a o Diplomado/a/Graduado/a + Máster Oficial - Gestión de Fondos Europeos (Madrid)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58230"
  },
@@ -18884,7 +18884,7 @@
  "58458": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58458",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": "58458",
   "company": "Tragsatec",
   "contract": null,
@@ -18901,7 +18901,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-02",
   "location": "Nacional",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-18",
   "parent_ref": null,
   "place": null,
@@ -18979,7 +18979,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Técnico/a de Sistemas - pruebas y scripts (Nacional)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTI&jobid=58458"
  },
@@ -19086,7 +19086,7 @@
  "58460": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58460",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": "58460",
   "company": "Tragsatec",
   "contract": null,
@@ -19103,7 +19103,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-02",
   "location": "Sede Madrid Tragsatec",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-18",
   "parent_ref": null,
   "place": "Madrid",
@@ -19181,7 +19181,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Analista Programador/a - Desarrollo Móvil (Madrid)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTI&jobid=58460"
  },
@@ -22597,7 +22597,7 @@
  "58525": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58525",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": "58525",
   "company": "Tragsatec",
   "contract": null,
@@ -22614,7 +22614,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-02",
   "location": "Fuerteventura y Lanzarote",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": "Fuerteventura y Lanzarote",
@@ -22682,7 +22682,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Licenciado/a o Graduado/a + Máster Oficial en Biología Marina o Ciencias del Mar o Ciencias Ambientales + Máster Oficial (Fuerteventura y Lanzarote)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58525"
  },
@@ -30600,7 +30600,7 @@
  "58660": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58660",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": "58660",
   "company": "Tragsatec",
   "contract": null,
@@ -30617,7 +30617,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-02",
   "location": "Comunidad de Madrid",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-18",
   "parent_ref": null,
   "place": "Madrid",
@@ -30685,7 +30685,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Administrativo/a - Apoyo administrativo-documental sector audiovisual (Madrid)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58660"
  },
@@ -30892,7 +30892,7 @@
  "58663": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58663",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": "58663",
   "company": "Tragsatec",
   "contract": null,
@@ -30909,7 +30909,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-02",
   "location": "Toledo",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-17",
   "parent_ref": null,
   "place": "Toledo",
@@ -30992,7 +30992,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Licenciado/a o Graduado/a en Veterinaria - Saneamiento ganadero (Toledo)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58663"
  },
@@ -31191,7 +31191,7 @@
  "58671": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58671",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": "58671",
   "company": "Tragsatec",
   "contract": null,
@@ -31208,7 +31208,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-02",
   "location": "Comunidad de Madrid",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-18",
   "parent_ref": null,
   "place": "Madrid",
@@ -31296,7 +31296,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Licenciado/a, Ingeniero/a o Graduado/a + Máster Oficial - Seguimiento de flora (Madrid)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58671"
  },
@@ -34296,7 +34296,7 @@
  "58722": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58722",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": "58722",
   "company": "Tragsatec",
   "contract": null,
@@ -34313,7 +34313,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-02",
   "location": "València/Valencia",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-18",
   "parent_ref": null,
   "place": "Valencia",
@@ -34386,7 +34386,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Licenciado/a o Graduado/a + Máster o Ingeniero/a o Arquitecto/a - Apoyo Proyectos Emergencias (Valencia)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58722"
  },
@@ -35001,7 +35001,7 @@
  "58731": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58731",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": "58731",
   "company": "Tragsatec",
   "contract": null,
@@ -35018,7 +35018,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-02",
   "location": "Palma Mallorca",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-18",
   "parent_ref": null,
   "place": "Palma de Mallorca",
@@ -35091,7 +35091,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Programador/a Java (Palma de Mallorca)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTI&jobid=58731"
  },
@@ -35205,7 +35205,7 @@
  "58735": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58735",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": "58735",
   "company": "Tragsatec",
   "contract": null,
@@ -35222,7 +35222,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-02",
   "location": "Comunidad de Madrid",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": "Madrid",
@@ -35295,7 +35295,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Diplomados/as, Graduados/as, Ingenieros/as Técnicos/as o Arquitectos/as Técnicos/as - Apoyo tramitación expedientes de licencia y/o asistencia técnica de equipos de rayos X (Madrid)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58735"
  },
@@ -36094,7 +36094,7 @@
  "58746": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58746",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": "58746",
   "company": "Tragsa",
   "contract": null,
@@ -36111,7 +36111,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-02",
   "location": "Comunidad de Madrid",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-17",
   "parent_ref": null,
   "place": "Madrid",
@@ -36184,7 +36184,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Educador/a Ambiental – Centro de Visitantes de la Pedriza (Madrid)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58746"
  },
@@ -37662,7 +37662,7 @@
  "58776": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58776",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": "58776",
   "company": "Tragsatec",
   "contract": null,
@@ -37679,7 +37679,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-02",
   "location": "Sede Madrid Tragsatec",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": "Madrid",
@@ -37757,7 +37757,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Arquitectos/as Técnicos/as, Ingenieros/as Técnicos/as o Graduados/as en Ingeniería - Revisión técnica alojamientos turísticos (Madrid)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58776"
  },
@@ -38578,7 +38578,7 @@
  "58790": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58790",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": "58790",
   "company": "Tragsatec",
   "contract": null,
@@ -38595,7 +38595,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-02",
   "location": "Zaragoza",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-18",
   "parent_ref": null,
   "place": "Zaragoza",
@@ -38683,7 +38683,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Diplomado/a o Graduado/a en Biblioteconomía o Información y Documentación - Digitalización Patrimonial (Zaragoza)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58790"
  },
@@ -39790,7 +39790,7 @@
  "58813": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58813",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": "58813",
   "company": "Tragsa",
   "contract": null,
@@ -39807,7 +39807,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-02",
   "location": "Badajoz",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-19",
   "parent_ref": null,
   "place": "Badajoz",
@@ -39880,7 +39880,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Encargados/as Técnicos/as - Obras (Badajoz)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58813"
  },
@@ -41894,7 +41894,7 @@
  "58842": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58842",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": "58842",
   "company": "Tragsa",
   "contract": null,
@@ -41911,7 +41911,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-02",
   "location": "València/Valencia",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-19",
   "parent_ref": null,
   "place": "Provincia Valencia",
@@ -41984,7 +41984,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Capataz/a- Obras Reconstrucción de Daños MENRRED MUNICIPIOS (Provincia Valencia)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58842"
  },
@@ -42896,6 +42896,108 @@
   "title": "Ingeniero/a en Caminos Canales y Puertos, Agrónomo o Montes - Gestión DPH (Santiago de Compostela)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58859"
  },
+ "58862": {
+  "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58862",
+  "category": "Específica",
+  "closed_at": null,
+  "code": "58862",
+  "company": "Tragsatec",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-18",
+  "deadline_rule": null,
+  "deadline_time": "23:59",
+  "department": "Madrid",
+  "detail_ok": true,
+  "detail_version": 3,
+  "family": "Técnicos Titulados",
+  "first_seen": "2026-12-03T05:07:25+00:00",
+  "id": "tragsa:58862",
+  "kind": "temporal",
+  "listed_deadline": "2026-12-18",
+  "location": "Comunidad de Madrid",
+  "missed_runs": 0,
+  "opens_on": "2026-12-02",
+  "parent_ref": null,
+  "place": "Madrid",
+  "portal_tries": 1,
+  "positions": 1,
+  "published_on": "2026-12-02",
+  "ref": "58862",
+  "region": "Comunidad de Madrid",
+  "sections": [
+   {
+    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 1 Arquitecto/a para dar apoyo a estructuras en Leganés, Comunidad de Madrid.</p>",
+    "level": 2,
+    "title": "Proyecto/ Motivo contratación"
+   },
+   {
+    "html": "<ul><li>Comunidad de Madrid<br/>Dirección: Leganés</li></ul>",
+    "level": 2,
+    "title": "Lugar de Trabajo"
+   },
+   {
+    "html": "<ul><li>Asesoramiento técnico en obra sobre soluciones estructurales y procedimientos de ejecución conforme al proyecto constructivo.</li><li>Análisis y revisión de soluciones estructurales propuestas durante la ejecución de las obras</li><li>Revisión de documentación técnica y emisión de informes especializados</li><li>Apoyo a la dirección facultativa en materia estructural durante la ejecución de los trabajos</li></ul>",
+    "level": 2,
+    "title": "Funciones y Tareas"
+   },
+   {
+    "html": "<p>El cumplimiento de los requisitos y/o méritos deberá justificarse mediante la realización de pruebas de valoración y/o adjuntando la documentación necesaria en el apartado “Anexos” del cuestionario de inscripción. El Grupo Tragsa se reserva la facultad de solicitar en cualquier momento del proceso los documentos acreditativos de los datos consignados en la solicitud, así como de requerir la ampliación de la información contenida en el curriculum vitae, siempre que esta sea necesaria para la acreditación de los requisitos y/o méritos detallados en la vacante ofertada.</p>FormaciónTitulación<ul><li>Posees la titulación de Arquitectura (Nivel 3 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades).</li></ul>Experiencia Previa<ul><li>Al menos 2 años de experiencia en estructuras de edificación y/o obra civil con contrato laboral (se comprobará en valoración técnica)</li></ul>Otros Requisitos Imprescindibles<ul><li>Permiso de conducción tipo B en vigor</li><li>Disponibilidad para desplazamientos y visitas a obra en la Comunidad de Madrid</li></ul>",
+    "level": 2,
+    "title": "Requisitos Específicos"
+   },
+   {
+    "html": "Titulación<ul><li>Posees la titulación de Arquitectura (Nivel 3 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades).</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Posees la titulación de Arquitectura (Nivel 3 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades).</li></ul>",
+    "level": 3,
+    "title": "Titulación"
+   },
+   {
+    "html": "<ul><li>Al menos 2 años de experiencia en estructuras de edificación y/o obra civil con contrato laboral (se comprobará en valoración técnica)</li></ul>",
+    "level": 3,
+    "title": "Experiencia Previa"
+   },
+   {
+    "html": "<ul><li>Permiso de conducción tipo B en vigor</li><li>Disponibilidad para desplazamientos y visitas a obra en la Comunidad de Madrid</li></ul>",
+    "level": 3,
+    "title": "Otros Requisitos Imprescindibles"
+   },
+   {
+    "html": "FormaciónFormación Complementaria<ul><li>Curso de Especialista en Cálculo Avanzado de estructuras</li></ul>Otros Factores Meritorios<ul><li>Experiencia de al menos 3 años en asistencia técnica o dirección de obras (se comprobará en valoración técnica)</li><li>Conocimientos de metodología BIM aplicada a estructuras (se comprobará en valoración técnica)</li><li>Experiencia con contrato laboral en control del proceso constructivo y supervisión de ejecución estructural</li></ul>",
+    "level": 2,
+    "title": "Méritos (Valorables)"
+   },
+   {
+    "html": "Formación Complementaria<ul><li>Curso de Especialista en Cálculo Avanzado de estructuras</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Curso de Especialista en Cálculo Avanzado de estructuras</li></ul>",
+    "level": 3,
+    "title": "Formación Complementaria"
+   },
+   {
+    "html": "<ul><li>Experiencia de al menos 3 años en asistencia técnica o dirección de obras (se comprobará en valoración técnica)</li><li>Conocimientos de metodología BIM aplicada a estructuras (se comprobará en valoración técnica)</li><li>Experiencia con contrato laboral en control del proceso constructivo y supervisión de ejecución estructural</li></ul>",
+    "level": 3,
+    "title": "Otros Factores Meritorios"
+   },
+   {
+    "html": "<ul><li>Se ofrece: <br/><br/>- Contrato de duración determinada estimada de 5 meses con posibilidad de prórroga hasta un máximo de 9 meses en total, si procede. <br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 02/12/2026 hasta el próximo 18/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "level": 2,
+    "title": "Observaciones"
+   }
+  ],
+  "source": "tragsa",
+  "source_title": null,
+  "status": "open",
+  "title": "Arquitecto/a - Estructuras (Madrid)",
+  "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58862"
+ },
  "58863": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58863",
   "category": "Específica",
@@ -43093,7 +43195,7 @@
  "58870": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58870",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": "58870",
   "company": "Tragsa",
   "contract": null,
@@ -43110,7 +43212,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-02",
   "location": "València/Valencia",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-19",
   "parent_ref": null,
   "place": "Provincia Valencia",
@@ -43183,7 +43285,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Capataz/a- Obras Reconstrucción de Daños MENRRED MUNICIPIOS (Provincia Valencia)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58870"
  },
@@ -44103,7 +44205,7 @@
  "58909": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58909",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": "58909",
   "company": "Tragsa",
   "contract": null,
@@ -44120,7 +44222,7 @@
   "kind": "indefinido",
   "listed_deadline": "2026-12-02",
   "location": "Araba/Álava",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -44163,7 +44265,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Gerente Autonómico de País Vasco en la Unidad Territorial 3 (TRAGSA). Puesto de especial responsabilidad. Personal de organigrama. Libre designación. Provisión interna y externa.",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FIG&jobid=58909"
  },
@@ -44481,7 +44583,7 @@
  "58921": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58921",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": "58921",
   "company": "Tragsa",
   "contract": null,
@@ -44498,7 +44600,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-02",
   "location": "Barcelona",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-25",
   "parent_ref": null,
   "place": "Girona y Barcelona",
@@ -44576,7 +44678,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Capataces/zas Forestales - Trabajos emergencia de reparación de cauces (Girona y Barcelona)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58921"
  },

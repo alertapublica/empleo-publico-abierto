@@ -1570,7 +1570,7 @@
  "2358": {
   "apply_url": "https://idibell.fundanetsuite.com/convocatoriaspropias/es/Convocatorias/VerConvocatoria/2358",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": "26-173_SS_MM",
   "company": "IDIBELL",
   "contract": "Temporary (6 months)",
@@ -1587,7 +1587,7 @@
   "kind": null,
   "listed_deadline": "2026-12-02",
   "location": "Cataluña",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-18",
   "parent_ref": null,
   "place": null,
@@ -1611,7 +1611,7 @@
   ],
   "source": "idibell",
   "source_title": "26-173_SS_MM Research Technician - Histology (Temporary)",
-  "status": "open",
+  "status": "closed",
   "title": "Research Technician - Histology (Temporary)",
   "url": "https://idibell.fundanetsuite.com/convocatoriaspropias/es/Convocatorias/VerConvocatoria/2358"
  },

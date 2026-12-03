@@ -68,5 +68,15 @@
   "at": "2026-12-02T05:07:24+00:00",
   "kind": "closed",
   "offer": "gesplan:tf-gc-gestor-de-recursos-emergencias"
+ },
+ {
+  "at": "2026-12-03T05:07:25+00:00",
+  "kind": "closed",
+  "offer": "gesplan:tf-gc-coordinador-a-multisectorial-emergencias"
+ },
+ {
+  "at": "2026-12-03T05:07:25+00:00",
+  "kind": "closed",
+  "offer": "gesplan:tf-gc-periodista-emergencias"
  }
 ]

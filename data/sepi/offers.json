@@ -2,7 +2,7 @@
  "convocatoria-de-proceso-de-seleccion-para-la-cobertura-de-15-puestos-de-personal": {
   "apply_url": "https://www.sepi.es/es/empleo-publico/convocatoria-de-proceso-de-seleccion-para-la-cobertura-de-15-puestos-de-personal",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": null,
   "company": "SEPI",
   "contract": null,
@@ -19,7 +19,7 @@
   "kind": null,
   "listed_deadline": "2026-12-02",
   "location": null,
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -42,7 +42,7 @@
   ],
   "source": "sepi",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "CONVOCATORIA DE PROCESO DE SELECCIÓN PARA LA COBERTURA DE 15 PUESTOS DE PERSONAL TITULADO/A SUPERIOR (TASA DE REPOSICIÓN ESPECÍFICA 2026)",
   "url": "https://www.sepi.es/es/empleo-publico/convocatoria-de-proceso-de-seleccion-para-la-cobertura-de-15-puestos-de-personal"
  }

@@ -225,7 +225,7 @@
  "885": {
   "apply_url": "https://fisabio.fundanetsuite.com/convocatoriaspropias/es/Convocatorias/VerConvocatoria/885",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": "2026/71",
   "company": "FISABIO",
   "contract": "contrato indefinido de actividades científico-técnicas",
@@ -242,7 +242,7 @@
   "kind": null,
   "listed_deadline": "2026-12-02",
   "location": "Comunitat Valenciana",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-17",
   "parent_ref": null,
   "place": null,
@@ -265,7 +265,7 @@
   ],
   "source": "fisabio",
   "source_title": "2026/71 UN/A TÉCNICO/A DE INVESTIGACIÓN (T3)",
-  "status": "open",
+  "status": "closed",
   "title": "UN/A TÉCNICO/A DE INVESTIGACIÓN (T3)",
   "url": "https://fisabio.fundanetsuite.com/convocatoriaspropias/es/Convocatorias/VerConvocatoria/885"
  },

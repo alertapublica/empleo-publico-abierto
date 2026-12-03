@@ -283,7 +283,7 @@
  "tf-gc-coordinador-a-multisectorial-emergencias": {
   "apply_url": "https://www.gesplan.es/ofertas_de_empleo/tf-gc-coordinador-a-multisectorial-emergencias/",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": null,
   "company": "GESPLAN",
   "contract": "Según las necesidades del proyecto",
@@ -300,7 +300,7 @@
   "kind": null,
   "listed_deadline": "2026-12-02",
   "location": "Tenerife, Gran Canaria",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -343,7 +343,7 @@
   ],
   "source": "gesplan",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "TF/GC Coordinador/a Multisectorial, Emergencias",
   "url": "https://www.gesplan.es/ofertas_de_empleo/tf-gc-coordinador-a-multisectorial-emergencias/"
  },
@@ -484,7 +484,7 @@
  "tf-gc-periodista-emergencias": {
   "apply_url": "https://www.gesplan.es/ofertas_de_empleo/tf-gc-periodista-emergencias/",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-03T05:07:25+00:00",
   "code": null,
   "company": "GESPLAN",
   "contract": "Según las necesidades del proyecto",
@@ -501,7 +501,7 @@
   "kind": null,
   "listed_deadline": "2026-12-02",
   "location": "Tenerife, Gran Canaria",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -544,7 +544,7 @@
   ],
   "source": "gesplan",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "TF/GC Periodista, Emergencias",
   "url": "https://www.gesplan.es/ofertas_de_empleo/tf-gc-periodista-emergencias/"
  }

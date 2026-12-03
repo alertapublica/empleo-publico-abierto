@@ -5035,5 +5035,142 @@
   "before": "2026-12-16",
   "kind": "deadline_changed",
   "offer": "tragsa:59047"
+ },
+ {
+  "at": "2026-12-03T05:07:25+00:00",
+  "kind": "new",
+  "offer": "tragsa:58862"
+ },
+ {
+  "after": "2026-12-18",
+  "at": "2026-12-03T05:07:25+00:00",
+  "before": "2026-12-16",
+  "kind": "deadline_changed",
+  "offer": "tragsa:58118"
+ },
+ {
+  "at": "2026-12-03T05:07:25+00:00",
+  "kind": "closed",
+  "offer": "tragsa:53978"
+ },
+ {
+  "at": "2026-12-03T05:07:25+00:00",
+  "kind": "closed",
+  "offer": "tragsa:55272"
+ },
+ {
+  "at": "2026-12-03T05:07:25+00:00",
+  "kind": "closed",
+  "offer": "tragsa:56251"
+ },
+ {
+  "at": "2026-12-03T05:07:25+00:00",
+  "kind": "closed",
+  "offer": "tragsa:57658"
+ },
+ {
+  "at": "2026-12-03T05:07:25+00:00",
+  "kind": "closed",
+  "offer": "tragsa:57883"
+ },
+ {
+  "at": "2026-12-03T05:07:25+00:00",
+  "kind": "closed",
+  "offer": "tragsa:58136"
+ },
+ {
+  "at": "2026-12-03T05:07:25+00:00",
+  "kind": "closed",
+  "offer": "tragsa:58210"
+ },
+ {
+  "at": "2026-12-03T05:07:25+00:00",
+  "kind": "closed",
+  "offer": "tragsa:58230"
+ },
+ {
+  "at": "2026-12-03T05:07:25+00:00",
+  "kind": "closed",
+  "offer": "tragsa:58458"
+ },
+ {
+  "at": "2026-12-03T05:07:25+00:00",
+  "kind": "closed",
+  "offer": "tragsa:58460"
+ },
+ {
+  "at": "2026-12-03T05:07:25+00:00",
+  "kind": "closed",
+  "offer": "tragsa:58525"
+ },
+ {
+  "at": "2026-12-03T05:07:25+00:00",
+  "kind": "closed",
+  "offer": "tragsa:58660"
+ },
+ {
+  "at": "2026-12-03T05:07:25+00:00",
+  "kind": "closed",
+  "offer": "tragsa:58663"
+ },
+ {
+  "at": "2026-12-03T05:07:25+00:00",
+  "kind": "closed",
+  "offer": "tragsa:58671"
+ },
+ {
+  "at": "2026-12-03T05:07:25+00:00",
+  "kind": "closed",
+  "offer": "tragsa:58722"
+ },
+ {
+  "at": "2026-12-03T05:07:25+00:00",
+  "kind": "closed",
+  "offer": "tragsa:58731"
+ },
+ {
+  "at": "2026-12-03T05:07:25+00:00",
+  "kind": "closed",
+  "offer": "tragsa:58735"
+ },
+ {
+  "at": "2026-12-03T05:07:25+00:00",
+  "kind": "closed",
+  "offer": "tragsa:58746"
+ },
+ {
+  "at": "2026-12-03T05:07:25+00:00",
+  "kind": "closed",
+  "offer": "tragsa:58776"
+ },
+ {
+  "at": "2026-12-03T05:07:25+00:00",
+  "kind": "closed",
+  "offer": "tragsa:58790"
+ },
+ {
+  "at": "2026-12-03T05:07:25+00:00",
+  "kind": "closed",
+  "offer": "tragsa:58813"
+ },
+ {
+  "at": "2026-12-03T05:07:25+00:00",
+  "kind": "closed",
+  "offer": "tragsa:58842"
+ },
+ {
+  "at": "2026-12-03T05:07:25+00:00",
+  "kind": "closed",
+  "offer": "tragsa:58870"
+ },
+ {
+  "at": "2026-12-03T05:07:25+00:00",
+  "kind": "closed",
+  "offer": "tragsa:58909"
+ },
+ {
+  "at": "2026-12-03T05:07:25+00:00",
+  "kind": "closed",
+  "offer": "tragsa:58921"
  }
 ]
