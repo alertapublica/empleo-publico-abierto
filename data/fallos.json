@@ -1,27 +1,27 @@
 {
  "emasesa": {
   "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 303,
+  "lecturas": 304,
   "resultado": "error"
  },
  "enusa": {
   "desde": "2026-12-02T11:37:27+00:00",
-  "lecturas": 28,
+  "lecturas": 29,
   "resultado": "error"
  },
  "idibaps": {
   "desde": "2026-12-03T09:07:28+00:00",
-  "lecturas": 5,
+  "lecturas": 6,
   "resultado": "error"
  },
  "ineco": {
   "desde": "2026-12-03T08:07:30+00:00",
-  "lecturas": 7,
+  "lecturas": 8,
   "resultado": "error"
  },
  "senasa": {
   "desde": "2026-12-01T12:37:25+00:00",
-  "lecturas": 53,
+  "lecturas": 54,
   "resultado": "error"
  }
 }
