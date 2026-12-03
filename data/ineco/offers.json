@@ -7938,7 +7938,7 @@
  "3324541": {
   "apply_url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3324541",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-03T16:07:31+00:00",
   "code": "28508",
   "company": "Ineco",
   "contract": null,
@@ -7955,7 +7955,7 @@
   "kind": null,
   "listed_deadline": null,
   "location": "Madrid",
-  "missed_runs": 2,
+  "missed_runs": 3,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -7993,7 +7993,7 @@
   ],
   "source": "ineco",
   "source_title": "28508 - Supervisor/a BIM",
-  "status": "open",
+  "status": "closed",
   "title": "Supervisor/a BIM",
   "url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3324541"
  },

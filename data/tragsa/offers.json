@@ -44396,6 +44396,108 @@
   "title": "Capataces_Forestales (Soria)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58894"
  },
+ "58906": {
+  "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58906",
+  "category": "Específica",
+  "closed_at": null,
+  "code": "58906",
+  "company": "Tragsa",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-18",
+  "deadline_rule": null,
+  "deadline_time": "23:59",
+  "department": "Madrid",
+  "detail_ok": true,
+  "detail_version": 3,
+  "family": "Técnicos Titulados",
+  "first_seen": "2026-12-03T16:07:31+00:00",
+  "id": "tragsa:58906",
+  "kind": "temporal",
+  "listed_deadline": "2026-12-18",
+  "location": "Comunidad de Madrid",
+  "missed_runs": 0,
+  "opens_on": "2026-12-03",
+  "parent_ref": null,
+  "place": "San Fernando de Henares, Madrid",
+  "portal_tries": 1,
+  "positions": 1,
+  "published_on": "2026-12-03",
+  "ref": "58906",
+  "region": "Comunidad de Madrid",
+  "sections": [
+   {
+    "html": "<p>Empresa de Transformación Agraria, S.A., S.M.E., M.P., empresa matriz del GRUPO TRAGSA, especializada en trabajos relacionados con el desarrollo del medio rural y conservación de la naturaleza, busca incorporar 1 Ingeniero/a de Caminos, Canales y Puertos o Ingeniero/a Industrial en San Fernando de Henares, Comunidad de Madrid</p>",
+    "level": 2,
+    "title": "Proyecto/ Motivo contratación"
+   },
+   {
+    "html": "<ul><li>Comunidad de Madrid<br/>Dirección: C. de Ventura de Argumosa, 20, 28830 San Fernando de Henares, Madrid</li></ul>",
+    "level": 2,
+    "title": "Lugar de Trabajo"
+   },
+   {
+    "html": "<ul><li>Estudio y análisis del proyecto ejecutivo</li><li>Planificación y programación de los trabajos</li><li>Control de ejecución y control económico de las obras</li><li>Medición y valoración de obra ejecutada a efectos de certificaciones de obra</li><li>Mediciones y presupuestos de precios contradictorios de partidas surgidas en obra, con elaboración de precios unitarios, auxiliares, descompuestos y complejos</li><li>Comprobación/validación de las certificaciones de empresas subcontratistas y suministradoras</li></ul>",
+    "level": 2,
+    "title": "Funciones y Tareas"
+   },
+   {
+    "html": "<p>El cumplimiento de los requisitos y/o méritos deberá justificarse mediante la realización de pruebas de valoración y/o adjuntando la documentación necesaria en el apartado “Anexos” del cuestionario de inscripción. El Grupo Tragsa se reserva la facultad de solicitar en cualquier momento del proceso los documentos acreditativos de los datos consignados en la solicitud, así como de requerir la ampliación de la información contenida en el curriculum vitae, siempre que esta sea necesaria para la acreditación de los requisitos y/o méritos detallados en la vacante ofertada.</p>FormaciónTitulación<ul><li>Posees alguna de las siguientes titulaciones (nivel 3 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades):<br/>- Titulación que habilite a la profesión regulada de Ingeniero/a de Caminos, Canales y Puertos<br/>- Ingeniería Industrial o Grado + Máster Oficial en el campo de la ingeniería industrial</li></ul>Otros Requisitos Imprescindibles<ul><li>Carnet de conducir tipo B válido en España y en vigor</li></ul>",
+    "level": 2,
+    "title": "Requisitos Específicos"
+   },
+   {
+    "html": "Titulación<ul><li>Posees alguna de las siguientes titulaciones (nivel 3 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades):<br/>- Titulación que habilite a la profesión regulada de Ingeniero/a de Caminos, Canales y Puertos<br/>- Ingeniería Industrial o Grado + Máster Oficial en el campo de la ingeniería industrial</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Posees alguna de las siguientes titulaciones (nivel 3 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades):<br/>- Titulación que habilite a la profesión regulada de Ingeniero/a de Caminos, Canales y Puertos<br/>- Ingeniería Industrial o Grado + Máster Oficial en el campo de la ingeniería industrial</li></ul>",
+    "level": 3,
+    "title": "Titulación"
+   },
+   {
+    "html": "<ul><li>Carnet de conducir tipo B válido en España y en vigor</li></ul>",
+    "level": 3,
+    "title": "Otros Requisitos Imprescindibles"
+   },
+   {
+    "html": "FormaciónFormación Complementaria<ul><li>Curso de Prevención de Riesgos Laborales (60 horas)</li></ul>Experiencia Previa<ul><li>Desde 1 día Hasta 3 años de experiencia en gestión de proyectos y obras</li></ul>Otros Factores Meritorios<ul><li>Coche propio</li></ul>",
+    "level": 2,
+    "title": "Méritos (Valorables)"
+   },
+   {
+    "html": "Formación Complementaria<ul><li>Curso de Prevención de Riesgos Laborales (60 horas)</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Curso de Prevención de Riesgos Laborales (60 horas)</li></ul>",
+    "level": 3,
+    "title": "Formación Complementaria"
+   },
+   {
+    "html": "<ul><li>Desde 1 día Hasta 3 años de experiencia en gestión de proyectos y obras</li></ul>",
+    "level": 3,
+    "title": "Experiencia Previa"
+   },
+   {
+    "html": "<ul><li>Coche propio</li></ul>",
+    "level": 3,
+    "title": "Otros Factores Meritorios"
+   },
+   {
+    "html": "<ul><li>Se ofrece:<br/><br/>- Contrato de duración determinada estimada de 12 meses.<br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 03/12/2026 hasta el próximo 18/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "level": 2,
+    "title": "Observaciones"
+   }
+  ],
+  "source": "tragsa",
+  "source_title": null,
+  "status": "open",
+  "title": "Ingeniero/a de Caminos, Canales y Puertos o Ingeniero/a Industrial (San Fernando de Henares, Madrid)",
+  "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58906"
+ },
  "58909": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58909",
   "category": "Específica",
@@ -47151,6 +47253,98 @@
   "status": "open",
   "title": "Ingeniería Agrónoma y/o Grado en Ingeniería Técnica + Máster Oficial en Ingeniería Agrónoma o Agronómica_Obras (Burgos)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=59019"
+ },
+ "59026": {
+  "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=59026",
+  "category": "Específica",
+  "closed_at": null,
+  "code": "59026",
+  "company": "Tragsa",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-18",
+  "deadline_rule": null,
+  "deadline_time": "23:59",
+  "department": "Madrid",
+  "detail_ok": true,
+  "detail_version": 3,
+  "family": "Técnicos Titulados",
+  "first_seen": "2026-12-03T16:07:31+00:00",
+  "id": "tragsa:59026",
+  "kind": "temporal",
+  "listed_deadline": "2026-12-18",
+  "location": "Comunidad de Madrid",
+  "missed_runs": 0,
+  "opens_on": "2026-12-03",
+  "parent_ref": null,
+  "place": "Madrid",
+  "portal_tries": 1,
+  "positions": 1,
+  "published_on": "2026-12-03",
+  "ref": "59026",
+  "region": "Comunidad de Madrid",
+  "sections": [
+   {
+    "html": "<p>Empresa de Transformación Agraria, S.A., S.M.E., M.P., empresa matriz del GRUPO TRAGSA, especializada en trabajos relacionados con el desarrollo del medio rural y conservación de la naturaleza, busca incorporar 1 Ingeniero/a Industrial para obras en Getafe, Comunidad de Madrid</p>",
+    "level": 2,
+    "title": "Proyecto/ Motivo contratación"
+   },
+   {
+    "html": "<ul><li>Comunidad de Madrid<br/>Dirección: C. la Cieguecita de Getafe, s/n, 28901 Getafe, Madrid</li></ul>",
+    "level": 2,
+    "title": "Lugar de Trabajo"
+   },
+   {
+    "html": "<ul><li>Estudio y análisis de proyecto para generar contrataciones</li><li>Petición y análisis de ofertas de empresas subcontratistas y suministradoras. Asesoramiento en la contratación y en la selección y compra de productos, materiales e instalaciones. Redacción de informes técnicos de adjudicación y contratación</li><li>Planificación, programación y control de ejecución y económico</li><li>Valoraciones y certificaciones de empresas subcontratistas y suministradoras</li><li>Medición y valoración de obra ejecutada a efectos de certificaciones de obra</li><li>Mediciones y presupuestos de precios contradictorios de partidas surgidas en obra, con elaboración de precios unitarios, auxiliares, descompuestos y complejos</li><li>Gestión de licencias, autorizaciones y permisos necesarios</li><li>Organización y control de trabajadores de empresa y subcontratas o autónomos relativos a la Seguridad y Salud</li><li>Control de Calidad: asistencia técnica en la verificación de la calidad de los trabajos, de los materiales y de la ejecución de las obras de acuerdo con el proyecto y la normativa aplicable</li><li>Estudios de conservación y elaboración del plan de mantenimiento del edificio y sus instalaciones</li><li>Seguimiento de expedientes administrativos de legalización de instalaciones, gestión con las distintas OCAS</li></ul>",
+    "level": 2,
+    "title": "Funciones y Tareas"
+   },
+   {
+    "html": "<p>El cumplimiento de los requisitos y/o méritos deberá justificarse mediante la realización de pruebas de valoración y/o adjuntando la documentación necesaria en el apartado “Anexos” del cuestionario de inscripción. El Grupo Tragsa se reserva la facultad de solicitar en cualquier momento del proceso los documentos acreditativos de los datos consignados en la solicitud, así como de requerir la ampliación de la información contenida en el curriculum vitae, siempre que esta sea necesaria para la acreditación de los requisitos y/o méritos detallados en la vacante ofertada.</p>FormaciónTitulación<ul><li>Posees la titulación de Ingeniería Industrial o Grado + Máster Oficial en el campo de la ingeniería industrial (nivel 3 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades)</li></ul>Otros Requisitos Imprescindibles<ul><li>Carnet de conducir tipo B válido en España y en vigor</li></ul>",
+    "level": 2,
+    "title": "Requisitos Específicos"
+   },
+   {
+    "html": "Titulación<ul><li>Posees la titulación de Ingeniería Industrial o Grado + Máster Oficial en el campo de la ingeniería industrial (nivel 3 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades)</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Posees la titulación de Ingeniería Industrial o Grado + Máster Oficial en el campo de la ingeniería industrial (nivel 3 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades)</li></ul>",
+    "level": 3,
+    "title": "Titulación"
+   },
+   {
+    "html": "<ul><li>Carnet de conducir tipo B válido en España y en vigor</li></ul>",
+    "level": 3,
+    "title": "Otros Requisitos Imprescindibles"
+   },
+   {
+    "html": "FormaciónFormación Complementaria<ul><li>Formación en Presto</li><li>Formación en Paquete Office</li><li>Formación en Microsoft Project</li></ul>",
+    "level": 2,
+    "title": "Méritos (Valorables)"
+   },
+   {
+    "html": "Formación Complementaria<ul><li>Formación en Presto</li><li>Formación en Paquete Office</li><li>Formación en Microsoft Project</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Formación en Presto</li><li>Formación en Paquete Office</li><li>Formación en Microsoft Project</li></ul>",
+    "level": 3,
+    "title": "Formación Complementaria"
+   },
+   {
+    "html": "<ul><li>Se ofrece:<br/><br/>- Contrato  de duración determinada estimada de 12 meses.<br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 03/12/2026 hasta el próximo 18/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "level": 2,
+    "title": "Observaciones"
+   }
+  ],
+  "source": "tragsa",
+  "source_title": null,
+  "status": "open",
+  "title": "Ingeniero/a Industrial - Obras (Madrid)",
+  "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=59026"
  },
  "59036": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=59036",
