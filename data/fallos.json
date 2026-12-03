@@ -1,22 +1,42 @@
 {
+ "cesga": {
+  "desde": "2026-12-03T14:37:34+00:00",
+  "lecturas": 1,
+  "resultado": "error"
+ },
  "emasesa": {
   "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 309,
+  "lecturas": 310,
   "resultado": "error"
  },
  "enusa": {
   "desde": "2026-12-02T11:37:27+00:00",
-  "lecturas": 34,
+  "lecturas": 35,
+  "resultado": "error"
+ },
+ "idis": {
+  "desde": "2026-12-03T14:37:34+00:00",
+  "lecturas": 1,
   "resultado": "error"
  },
  "ineco": {
   "desde": "2026-12-03T08:07:30+00:00",
-  "lecturas": 13,
+  "lecturas": 14,
   "resultado": "error"
  },
  "senasa": {
   "desde": "2026-12-01T12:37:25+00:00",
-  "lecturas": 59,
+  "lecturas": 60,
+  "resultado": "error"
+ },
+ "udc": {
+  "desde": "2026-12-03T14:37:34+00:00",
+  "lecturas": 1,
+  "resultado": "error"
+ },
+ "uvigo": {
+  "desde": "2026-12-03T14:37:34+00:00",
+  "lecturas": 1,
   "resultado": "error"
  }
 }
