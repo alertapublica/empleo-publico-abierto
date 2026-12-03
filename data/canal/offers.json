@@ -2,7 +2,7 @@
  "G00642026": {
   "apply_url": "https://www.convocatoriascanaldeisabelsegunda.es/convocatoria-254",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-03T12:37:28+00:00",
   "code": "G00642026",
   "company": "Canal de Isabel II",
   "contract": null,
@@ -19,7 +19,7 @@
   "kind": null,
   "listed_deadline": "2026-12-23",
   "location": "Comunidad de Madrid",
-  "missed_runs": 2,
+  "missed_runs": 3,
   "opens_on": "2026-12-03",
   "parent_ref": null,
   "place": null,
@@ -31,7 +31,7 @@
   "sections": [],
   "source": "canal",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Titulado/a medio Trabajador/a social",
   "url": "https://www.convocatoriascanaldeisabelsegunda.es/convocatoria-254"
  },
