@@ -1,37 +1,27 @@
 {
  "emasesa": {
   "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 301,
+  "lecturas": 302,
   "resultado": "error"
  },
  "enusa": {
   "desde": "2026-12-02T11:37:27+00:00",
-  "lecturas": 26,
-  "resultado": "error"
- },
- "fgv": {
-  "desde": "2026-12-03T10:07:26+00:00",
-  "lecturas": 1,
-  "resultado": "error"
- },
- "galiciasur": {
-  "desde": "2026-12-03T10:07:26+00:00",
-  "lecturas": 1,
+  "lecturas": 27,
   "resultado": "error"
  },
  "idibaps": {
   "desde": "2026-12-03T09:07:28+00:00",
-  "lecturas": 3,
+  "lecturas": 4,
   "resultado": "error"
  },
  "ineco": {
   "desde": "2026-12-03T08:07:30+00:00",
-  "lecturas": 5,
+  "lecturas": 6,
   "resultado": "error"
  },
  "senasa": {
   "desde": "2026-12-01T12:37:25+00:00",
-  "lecturas": 51,
+  "lecturas": 52,
   "resultado": "error"
  }
 }
