@@ -303,6 +303,58 @@
   "title": "Convocatoria del proceso selectivo para cubrir dos plazas de técnico o técnica de grado superior de apoyo a la investigación, del grupo profesional C, para el proyecto «Empowering healthy lifestyle behaviour through personalised intervention portfolios to prevent and control obesity during vulnerable stages of life » (HealthyW8)",
   "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/5114/convocatoria-del-proceso-selectivo-para-cubrir-dos-plazas-de-tecnico-o-tecnica-de-grado-superior-de-apoyo-a-la-investigacion-del-grupo-profesional-c-p"
  },
+ "2026-61-NAIDISBA": {
+  "apply_url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/5116/convocatoria-del-proceso-selectivo-para-cubrir-una-plaza-de-tecnico-o-tecnica-titulado-superior-de-apoyo-a-la-investigacion-del-grupo-profesional-a-pa",
+  "category": null,
+  "closed_at": null,
+  "code": "2026-61-NAIDISBA",
+  "company": "IdISBa",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-18",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-03T07:37:26+00:00",
+  "id": "idisba:2026-61-NAIDISBA",
+  "kind": null,
+  "listed_deadline": "2026-12-18",
+  "location": "Palma",
+  "missed_runs": 0,
+  "opens_on": "2026-12-03",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 1,
+  "positions": null,
+  "published_on": null,
+  "ref": "2026-61-NAIDISBA",
+  "region": "Illes Balears",
+  "sections": [
+   {
+    "html": "<p>Inicio: 03/12/2026 - Fin: 18/12/2026</p>",
+    "level": 2,
+    "title": "Plazo de presentación"
+   },
+   {
+    "html": "<p>Núm. BOIB: 155 - 03/12/2026. <a href=\"https://www.caib.es/eboibfront/ca/2026/12369/seccio-ii-autoritats-i-personal/473\">Publicación oficial</a></p>",
+    "level": 2,
+    "title": "Publicación en el BOIB"
+   },
+   {
+    "html": "<ul><li><a href=\"https://www.idisba.es/media/upload/pdf/boib-2026-61-naidisba-es-bases_1796112278.pdf\">2026-61-NAIDISBA Bases</a></li><li><a href=\"https://www.idisba.es/media/upload/pdf/boib-2026-61-naidisba-es-anexo-ii_1796112278.pdf\">2026-61-NAIDISBA Anexo II</a></li><li><a href=\"https://www.idisba.es/media/upload/pdf/boib-2026-61-naidisba-es-anexo-iii_1796112278.pdf\">2026-61-NAIDISBA Anexo III</a></li></ul>",
+    "level": 2,
+    "title": "Documentación"
+   }
+  ],
+  "source": "idisba",
+  "source_title": null,
+  "status": "open",
+  "title": "Convocatoria del proceso selectivo para cubrir una plaza de técnico o técnica titulado superior de apoyo a la investigación, del grupo profesional A, para el proyecto «Vesículas extracelulares derivadas de células madre educadas en sustratos biomiméticos de tendón para tratar enfermedades crónicas de los tendones» (AP-16041/2024)",
+  "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/5116/convocatoria-del-proceso-selectivo-para-cubrir-una-plaza-de-tecnico-o-tecnica-titulado-superior-de-apoyo-a-la-investigacion-del-grupo-profesional-a-pa"
+ },
  "L03110004": {
   "apply_url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/5103/convocatoria-para-la-cobertura-de-una-plaza-de-tecnico-a-superior-en-gestion-del-conocimiento-y-calidad-de-la-fundacion-instituto-de-investigacion-san",
   "category": null,

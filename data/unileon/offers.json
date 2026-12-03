@@ -417,5 +417,47 @@
   "status": "open",
   "title": "Personal investigador · Proyecto I511",
   "url": "https://www.unileon.es/convocatorias-ptgas-pdi/convocatoria-de-plaza-de-personal-con-cargo-al-proyecto-i511-personal"
+ },
+ "112682": {
+  "apply_url": "https://www.unileon.es/convocatorias-ptgas-pdi/convocatoria-de-plaza-de-personal-con-cargo-al-proyecto-am239-personal",
+  "category": "Personal investigador",
+  "closed_at": null,
+  "code": "AM239",
+  "company": "Universidad de León",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-21",
+  "deadline_rule": null,
+  "deadline_time": "12:06",
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-03T07:37:26+00:00",
+  "id": "unileon:112682",
+  "kind": null,
+  "listed_deadline": "2026-12-21",
+  "location": "Castilla y León",
+  "missed_runs": 0,
+  "opens_on": "2026-12-03",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": null,
+  "published_on": "2026-12-03",
+  "ref": "112682",
+  "region": "Castilla y León",
+  "sections": [
+   {
+    "html": "<p>Podrán presentarse hasta las 12:06 horas del día 21 de diciembre de 2026, a través del formulario que encontrará en el siguiente enlace: <a href=\"https://script.google.com/a/macros/unileon.es/s/AKfycbzOv6No2e1oG0VB9gEz8C6pL00rwRMVdh-_r7LNMl_GMnai1RTUjSgaPiMd3lsA6eBN/exec?plaza=PL2026-009\">Formulario de Solicitud</a>.</p>\n<p>La fecha y hora de presentación será la que figure en el formulario de solicitud.</p>\n<p>Archivos públicos:</p><ul><li><a href=\"http://www.unileon.es/files/2026-12/convocatoria_am239_20261203.pdf\">Convocatoria (03/12/2026)</a></li></ul>",
+    "level": 2,
+    "title": "La convocatoria"
+   }
+  ],
+  "source": "unileon",
+  "source_title": "Convocatoria de Plaza de Personal con cargo al Proyecto AM239. Personal Investigador",
+  "status": "open",
+  "title": "Personal investigador · Proyecto AM239",
+  "url": "https://www.unileon.es/convocatorias-ptgas-pdi/convocatoria-de-plaza-de-personal-con-cargo-al-proyecto-am239-personal"
  }
 }
