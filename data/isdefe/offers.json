@@ -3240,5 +3240,47 @@
   "status": "open",
   "title": "Analista de datos",
   "url": "https://seleccionisdefe.es/convocatoria-2689"
+ },
+ "2690": {
+  "apply_url": "https://seleccionisdefe.es/registro-2690",
+  "category": null,
+  "closed_at": null,
+  "code": "2025-T00330 (12)",
+  "company": "ISDEFE",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-11",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-03T15:07:31+00:00",
+  "id": "isdefe:2690",
+  "kind": null,
+  "listed_deadline": "2026-12-11",
+  "location": null,
+  "missed_runs": 0,
+  "opens_on": "2026-12-03",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": null,
+  "published_on": "2026-12-03",
+  "ref": "2690",
+  "region": "Sin ubicación",
+  "sections": [
+   {
+    "html": "<p>En <strong>ISDEFE</strong> - <em>(Ingeniería de Sistemas para la Defensa de España S.A., S.M.E, M.,), empresa dedicada a la Ingeniería de capital público 100% del Ministerio de Defensa -</em>, estamos buscando incorporar un/a Consultor/a Modernización Tecnológica del Análisis de Datos y Automatización</p><p><strong>Titulación Requerida</strong></p><p>Titulación STEM, preferiblemente ingeniería en telecomunicacionese</p><p><strong>Funciones Habituales</strong></p><ul>\n<li>Redacción de documentación técnica para proyectos TIC.</li>\n<li>Definición de requisitos funcionales.</li>\n<li>Validación de la solución.</li>\n<li>Elaboración de estudios de mercado y nuevas tecnologías.</li>\n<li>Apoyo al seguimiento económico, revisión de presupuestos y facturación.</li>\n<li>Revisión y automatización de procesos, definición de indicadores y cuadros de mando.</li>\n<li>Seguimiento de proyectos</li>\n</ul><p><strong>Requisitos imprescindibles que debe cumplir el/la candidato/a:</strong></p><p>» Titulación: Titulación STEM</p><p>» Años de experiencia: <strong>Entre 1 y 4 años de experiencia de experiencia total</strong></p><p>» Tipo de experiencia: </p><ul>\n<li>Revisión y elaboración de documentación técnica.</li>\n<li>Gestión de proyectos TIC</li>\n<li>Conocimientos y uso habitual de herramientas de MS 365</li>\n</ul><p>» Conocimientos:</p><ul>\n<li>Gestión de contratación TIC</li>\n<li>Definición y control de requisitos técnicos</li>\n<li>Planificación y gestión de la ejecución de proyectos</li>\n<li>MS Office y herramientas colaborativas de MS 365</li>\n</ul><p><strong>Requisitos valorables:</strong></p><p>» Tipo de experiencia: </p><ul>\n<li>Experiencia en gestión presupuestaria</li>\n<li>Experiencia en el uso de herramientas de análisis y tratamiento de datos.</li>\n<li>Experiencia en gobierno del dato.</li>\n</ul><p>» Conocimientos: </p><ul>\n<li>Conocimiento y uso de herramientas de BI</li>\n<li>Conocimiento y uso de agentes de IA</li>\n<li>Conocimiento y uso de Azure</li>\n</ul><p><strong>Capacidad de trabajo en equipo, proactividad y autonomía</strong></p><p>Certificaciones en gestión de proyectos o Ingeniería de sistemas</p><p><strong>Inglés</strong>: Valorable 700 puntos en prueba TOEIC<!--ScriptorStartFragment--></p><p>(A efectos de procesos de selección, la prueba TOEIC tendrá una validez de dos años desde la fecha de su última realización a través de ISDEFE.<br/>\r\nExcepcionalmente, cuando se exija un nivel mínimo de inglés, la persona podrá repetir la prueba siempre y cuando hayan transcurrido al menos tres meses desde la última convocatoria realizada por ISDEFE.<br/>\r\nEl personal interno se regirá por la política de la empresa.)</p><p><strong>Se ofrece: CONTRATO INDEFINIDO</strong></p>",
+    "level": 2,
+    "title": "Perfil del puesto"
+   }
+  ],
+  "source": "isdefe",
+  "source_title": "Consultor/a TIC (2025-T00330) (12)",
+  "status": "open",
+  "title": "Consultor/a TIC",
+  "url": "https://seleccionisdefe.es/convocatoria-2690"
  }
 }
