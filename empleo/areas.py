@@ -70,6 +70,7 @@ SOURCE_AREAS = {
     "uco": "investigacion",  # ídem: tandas de contratos de personal investigador y técnico (PIT)
     "uji": "investigacion",  # ídem: plazas de personal investigador y tecnólogo con cargo a proyectos
     "uv": "investigacion",  # ídem: contratos de personal investigador y técnico con cargo a proyectos (CPI)
+    "udl": "investigacion",  # ídem: concursos de personal investigador y de PTGAS laboral con cargo a proyectos
 }
 GROUP_AREAS = {"investigacion": "investigacion"}
 
@@ -84,8 +85,15 @@ PROJECT_TITLES = {
     "uji": re.compile(r"^(.+?) · "),
     "unileon": re.compile(r"^(.+?) · "),  # solo las de investigación; el PTGAS va con el título literal
     "uv": re.compile(r"^(.+?) · "),
+    "udl": re.compile(r"^(.+?) · "),
     "ua": re.compile(r"^(.+?) para colaborar con (?:el proyecto|la línea de investigación)\b"),
 }
+
+
+# Nombre del colectivo, no del puesto: «Personal tècnic, de gestió i d'administració i serveis» (PTGAS, UdL) es la
+# categoría de las plazas de proyecto de laboratorio y de las de gestión. Ni área ni perfil (texto normalizado).
+PTGAS_NAME = re.compile(r"personal tecnic\w*,? de gestion?,? (?:i|y) (?:de )?(?:d['’]|de )?administracion? "
+                        r"(?:i|y) (?:serveis|servicios)")
 
 
 def project_category(title: str, source: str) -> str:
@@ -96,6 +104,7 @@ def project_category(title: str, source: str) -> str:
 
 FRASES = [
     # nombres de organismos y fórmulas que no dicen nada del puesto
+    (PTGAS_NAME.pattern, {}),
     (r"autoridad portuaria[^)]*|puertos del estado|grupo tragsa|correos express|jovenes talentos?|"
      r"(fundacion )?instituto de investigacion sanitaria[^)]*|"
      r"convocatoria (publica|externa|interna)|banco de datos|proceso libre", {}),

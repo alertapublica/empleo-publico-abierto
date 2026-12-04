@@ -36,6 +36,13 @@ class Reglas(unittest.TestCase):
         self.assertEqual(perfiles.classify("Gestor/a de datos"), "datos")
         self.assertEqual(perfiles.classify("Técnico/a de gestión de la investigación"), "gestion")
 
+    def test_el_nombre_del_colectivo_ptgas_no_da_perfil(self):
+        # UdL: la categoría de las plazas de proyecto, de laboratorio o de gestión (la 58/2026 es de láminas de suelo)
+        udl = "Personal tècnic, de gestió i d'administració i serveis · P23019 – Biocalcificaciones en suelos"
+        self.assertEqual(perfiles.classify(udl, "udl"), "")
+        self.assertEqual(perfiles.classify("Personal técnico, de gestión y de administración y servicios"), "")
+        self.assertEqual(perfiles.classify("Técnico/a de gestión de la investigación"), "gestion")
+
     def test_en_formacion_solo_del_investigador(self):
         self.assertEqual(perfiles.classify("Personal investigador en formación"), "predoctoral")
         self.assertEqual(perfiles.classify("Personal investigador en formació"), "predoctoral")
