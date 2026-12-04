@@ -2194,7 +2194,7 @@
  "2395": {
   "apply_url": "https://idibell.fundanetsuite.com/convocatoriaspropias/es/Convocatorias/VerConvocatoria/2395",
   "category": null,
-  "closed_at": "2026-12-04T11:07:33+00:00",
+  "closed_at": null,
   "code": "26-186_SS_PC",
   "company": "IDIBELL",
   "contract": "Permanent linked to a project",
@@ -2211,7 +2211,7 @@
   "kind": null,
   "listed_deadline": "2026-12-18",
   "location": "Cataluña",
-  "missed_runs": 3,
+  "missed_runs": 0,
   "opens_on": "2026-12-04",
   "parent_ref": null,
   "place": null,
@@ -2235,7 +2235,7 @@
   ],
   "source": "idibell",
   "source_title": "26-186_SS_PC - Data Entry -Neurologic diseases and neurogenetics (35h/w)",
-  "status": "closed",
+  "status": "open",
   "title": "Data Entry -Neurologic diseases and neurogenetics (35h/w)",
   "url": "https://idibell.fundanetsuite.com/convocatoriaspropias/es/Convocatorias/VerConvocatoria/2395"
  }

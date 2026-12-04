@@ -521,6 +521,24 @@
   "url": "https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-indefinido/tasa-reposicion-2025-2026/Paginas/default.aspx",
   "via": "tasa"
  },
+ "tragsa:8b5efd8c61fa": {
+  "access": "libre",
+  "apply_url": null,
+  "contract": "indefinido",
+  "date": "2026-12-04",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-12-04T11:37:25+00:00",
+  "location": null,
+  "process": "Tasa de reposición específica 2026 Grupo Tragsa",
+  "process_url": "https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-indefinido/tasas-reposicion-especifica-2025-2026/Paginas/tre-2026-grupo-tragsa.aspx",
+  "source": "tragsa",
+  "state": "curso",
+  "system": "concurso-oposicion",
+  "title": "PUBLICACIÓN DE UNA MODIFICACIÓN DE LAS BASES GENERALES DE LA TASA DE REPOSICIÓN ESPECÍFICA 2026 DE LA EMPRESA TRAGSATEC, POR LA QUE SE NOMBRAN NUEVOS VOCALES TITULAR Y VOCAL SUPLENTE EN EL ÓRGANO DE SELECCIÓN DEL PROCESO SELECTIVO.",
+  "url": "https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-indefinido/tasas-reposicion-especifica-2025-2026/Paginas/tre-2026-grupo-tragsa.aspx",
+  "via": "tasa"
+ },
  "tragsa:8ce6176a9283": {
   "access": "libre",
   "apply_url": null,
