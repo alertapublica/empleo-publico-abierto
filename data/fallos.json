@@ -1,17 +1,17 @@
 {
  "emasesa": {
   "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 321,
+  "lecturas": 322,
   "resultado": "error"
  },
  "ineco": {
   "desde": "2026-12-03T08:07:30+00:00",
-  "lecturas": 25,
+  "lecturas": 26,
   "resultado": "error"
  },
  "senasa": {
   "desde": "2026-12-01T12:37:25+00:00",
-  "lecturas": 71,
+  "lecturas": 72,
   "resultado": "error"
  }
 }
