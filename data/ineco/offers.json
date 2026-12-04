@@ -622,7 +622,7 @@
  "3172940": {
   "apply_url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3172940",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-04T13:07:37+00:00",
   "code": "26417",
   "company": "Ineco",
   "contract": null,
@@ -639,7 +639,7 @@
   "kind": null,
   "listed_deadline": null,
   "location": "Madrid",
-  "missed_runs": 2,
+  "missed_runs": 3,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -677,7 +677,7 @@
   ],
   "source": "ineco",
   "source_title": "26417 - Gestor/a Modelos BIM / GIS",
-  "status": "open",
+  "status": "closed",
   "title": "Gestor/a Modelos BIM / GIS",
   "url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3172940"
  },
@@ -7194,7 +7194,7 @@
  "3316083": {
   "apply_url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3316083",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-04T13:07:37+00:00",
   "code": "28517",
   "company": "Ineco",
   "contract": null,
@@ -7211,7 +7211,7 @@
   "kind": null,
   "listed_deadline": null,
   "location": "Madrid",
-  "missed_runs": 2,
+  "missed_runs": 3,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -7249,7 +7249,7 @@
   ],
   "source": "ineco",
   "source_title": "28517 - Técnico/a Sistemas Gestión Seguridad Ferroviaria",
-  "status": "open",
+  "status": "closed",
   "title": "Técnico/a Sistemas Gestión Seguridad Ferroviaria",
   "url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3316083"
  },
