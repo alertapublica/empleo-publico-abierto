@@ -13329,6 +13329,68 @@
   "title": "Especialista en sistemas de gases industriales y especiales.",
   "url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3376019"
  },
+ "3376044": {
+  "apply_url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3376044",
+  "category": null,
+  "closed_at": null,
+  "code": "29064",
+  "company": "Ineco",
+  "contract": null,
+  "country": "España",
+  "deadline": null,
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-04T07:37:26+00:00",
+  "id": "ineco:3376044",
+  "kind": "beca",
+  "listed_deadline": null,
+  "location": "Madrid",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": 1,
+  "published_on": "2026-12-04",
+  "ref": "3376044",
+  "region": "Comunidad de Madrid",
+  "sections": [
+   {
+    "html": "<p>CONSULTORÍA</p>",
+    "level": 2,
+    "title": "Oficina"
+   },
+   {
+    "html": "<p>Ingeniería y consultoría de referencia en el ámbito de la movilidad sostenible y la transformación digital<br/><br/>Ineco lleva 55 años diseñando soluciones integrales, innovadoras y tecnológicas que han permitido avanzar hacia un nuevo modelo de movilidad más sostenible y más segura. Soluciones que contribuyen de manera directa en la mejora de la calidad de vida de millones de personas.<br/><br/>Con un equipo multidisciplinar de más de 6.000 profesionales, la empresa está presente en todos los continentes donde despliega su experiencia y capacidad para afrontar trabajos técnicamente complejos gracias a su conocimiento especializado y a la aplicación de la tecnología más avanzada y vanguardista.</p>",
+    "level": 2,
+    "title": "Descripción"
+   },
+   {
+    "html": "<p>Buscamos incorporar un/a Becario/a de Planificación Aeroportuaria para apoyar a nuestro equipo en proyectos nacionales e internacionales relacionados con la planificación, desarrollo y gestión de infraestructuras aeroportuarias.<br/><br/>Esta oportunidad está dirigida a estudiantes que estén cursando el Grado de Gestión Aeronáutica o titulación equivalente, que quieran complementar su formación académica participando en proyectos reales de consultoría aeroportuaria.<br/><br/>¿Qué harás?<br/>Colaborar en estudios de planificación aeroportuaria y desarrollo de infraestructuras.<br/>Apoyar en la elaboración de planes maestros, estudios de capacidad, diseños funcionales, etc. <br/>Elaborar documentación técnica, informes y presentaciones.</p>",
+    "level": 2,
+    "title": "Funciones"
+   },
+   {
+    "html": "<p>Años de experiencia en el puesto: Se valorará una experiencia profesional de hasta 2 años en funciones relacionadas con el puesto.<br/>Titulación: Grado en Gestión y Operaciones del Transporte Aéreo, Grado en Ingeniería Aeroespacial, otras titulaciones similares o equivalentes.<br/>Idiomas: Inglés nivel B2.<br/></p>",
+    "level": 2,
+    "title": "Requisitos"
+   },
+   {
+    "html": "<p>¡En INECO apostamos por el Talento Joven!<br/><br/>Ofrecemos la oportunidad de realizar las prácticas formativas dentro de un equipo real de trabajo, donde serás mentorizado y acompañado durante todo el proceso para tu crecimiento profesional en la empresa.<br/><br/>Ineco tiene como base entornos de trabajo retadores y estimulantes que promueven el desarrollo personal y profesional.<br/><br/>Formarás parte de proyectos punteros tanto nacionales como internacionales, con un plan de desarrollo y formación personalizada. Con la oportunidad de participar en programas de formación de alto valor añadido como foros de gran relevancia, además de tener polivalencia para rotar en diferentes disciplinas, garantizando el cumplimiento de los principios de igualdad, mérito y capacidad, así como la trasparencia, objetividad e igualdad de oportunidades.<br/><br/>Somos un equipo multidisciplinar de trabajo que prioriza la innovación, orientación al logro, adaptación al cambio, flexibilidad y el trabajo en equipo.<br/><br/>¡Únete al equipo Ineco!<br/><br/>¡Dale un impulso a tu carrera profesional!</p>",
+    "level": 2,
+    "title": "Se ofrece"
+   }
+  ],
+  "source": "ineco",
+  "source_title": "29064 - Beca de Planificación Aeroportuaria",
+  "status": "open",
+  "title": "Beca de Planificación Aeroportuaria",
+  "url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3376044"
+ },
  "3376200": {
   "apply_url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3376200",
   "category": null,
