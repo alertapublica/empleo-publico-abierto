@@ -13,13 +13,38 @@ def fixture(name):
     return (FIXTURES / name).read_text(encoding="utf-8")
 
 
+def pager(start, nonce):
+    """Pie de la lista con el enlace a otra página, como lo publica Cegid."""
+    return (
+        '<table class = "tablanavegacion"><tr><td class="fuentebarraregistros">\n\t<a href="javascript:'
+        "parametros=['zinicios','estado','item','nodo','valor','nombre_valor'];"
+        f"valores=['{start}','11','null','null','null','null'];"
+        f"m4navegar('jobsite/js_proces_anonymous_nonce_{nonce}.jsp',parametros,valores);\">"
+        "11&nbsp;-&nbsp;13</a></td></tr></table>")
+
+
+SECOND_PAGE = """<td>Núm. de ofertas:&nbsp;7</td>
+<table><tr class = "fuentecampo">
+<td width="60%" align="left"><a onClick="visible_procesos(881);" style="cursor:hand;" href="#destino_descripcion">T&#201;CNICO/A TITULADO/A DESMANTELAMIENTO MV-944</a> </td>
+<td width="20%" align="right"> 881-TTRECAM </td>
+<td width="20%" align="right">&nbsp;2026-11-13 </td>
+</tr></table>
+<table class="invisible2" width="100%" id="CAPA881" name="CAPA881"><tr><td class="fuentevalor">
+<p>ENUSA necesita cubrir un puesto. Inscripción hasta el próximo día 18 de diciembre de 2026.</p>
+</td></tr></table>
+""" + pager(1, "C")
+SECOND_URL = (f"{enusa.HOST}/servlet/CheckSecurity/JSP/jobsite/js_proces_anonymous_nonce_B.jsp"
+              "?zinicios=11&estado=11&item=null&nodo=null&valor=null&nombre_valor=null")
+
+
 class FakeHttp:
-    def __init__(self, html=None):
+    def __init__(self, html=None, pages=None):
         self.html, self.requests = html or fixture("enusa-bolsa.html"), []
+        self.pages = pages or {}
 
     def get(self, url):
         self.requests.append(("GET", url))
-        return "<html></html>"
+        return self.pages.get(url, "<html></html>")
 
     def post(self, url, fields):
         self.requests.append(("POST", url, fields))
@@ -56,6 +81,30 @@ class Listing(unittest.TestCase):
         html = fixture("enusa-bolsa.html").replace("ofertas:&nbsp;6", "ofertas:&nbsp;13")
         with self.assertRaises(SourceLayoutError):
             enusa.parse_listing(html)
+
+    def test_pagina_repetida_no_cuenta_dos_veces(self):
+        html = fixture("enusa-bolsa.html").replace("ofertas:&nbsp;6", "ofertas:&nbsp;12")
+        with self.assertRaises(SourceLayoutError):
+            enusa.parse_listing(html, html)
+
+
+class Pages(unittest.TestCase):
+    def setUp(self):
+        first = fixture("enusa-bolsa.html").replace("ofertas:&nbsp;6", "ofertas:&nbsp;7") + pager(11, "B")
+        self.http = FakeHttp(first, {SECOND_URL: SECOND_PAGE})
+        self.source = enusa.EnusaSource()
+        self.offers = {o.ref: o for o in self.source.list_offers(self.http)}
+
+    def test_enlace_del_pie(self):
+        self.assertEqual(enusa.page_links(pager(11, "B")), {11: SECOND_URL})
+
+    def test_sigue_el_pie_sin_volver_a_la_primera(self):
+        self.assertEqual([r[:2] for r in self.http.requests],
+                         [("GET", enusa.LANDING), ("POST", enusa.LOGIN), ("GET", SECOND_URL)])
+
+    def test_lee_las_ofertas_de_la_segunda_pagina(self):
+        self.assertEqual(self.offers["881-TTRECAM"].deadline, "2026-12-18")
+        self.assertEqual(len(self.offers), 5)
 
 
 class Offers(unittest.TestCase):

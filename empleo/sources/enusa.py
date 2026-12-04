@@ -2,7 +2,9 @@
 
 Bolsa de trabajo de Cegid (Talent), con sesión de invitado: una petición a la página de entrada
 y un POST a `/servlet/login` con `_TYPE_LOGON=ANONYMOUS` devuelven una página con la lista
-de procesos y, oculta, la descripción completa de cada uno.
+de procesos y, oculta, la descripción completa de cada uno. La lista va de 10 en 10: el pie de
+cada página enlaza a las demás con un GET (`?zinicios=11&estado=11…`) cuya ruta lleva un nonce
+que cambia en cada página.
 
 Un proceso con plazo de inscripción es una oferta. Uno sin plazo, porque ya publica el resultado
 de la revisión de requisitos, es un anuncio. De esas listas de candidaturas no se copia nada.
@@ -11,6 +13,7 @@ from __future__ import annotations
 
 import re
 from datetime import date
+from urllib.parse import urlencode
 
 from bs4 import BeautifulSoup
 
@@ -33,6 +36,9 @@ GUEST = {
 }
 COMPANY = "Enusa"
 COUNT = re.compile(r"N[úu]m\. de ofertas:\s*(\d+)")
+# href="javascript:parametros=['zinicios',…];valores=['11',…];m4navegar('jobsite/…_nonce_….jsp',…)"
+PAGER = re.compile(r"parametros=\[([^\]]*)\];\s*valores=\[([^\]]*)\];\s*m4navegar\('([^']+)'")
+MAX_PAGES = 10
 DEADLINE = re.compile(
     r"hasta el pr[óo]ximo d[íi]a\s+(\d{1,2})\s+de\s+([a-záéíóú]+)(?:\s+de\s+(\d{4}))?", re.I)
 PUBLISHED = re.compile(r"Fecha de publicaci[óo]n\s+(\d{2})/(\d{2})/(\d{4})")
@@ -76,35 +82,50 @@ def _place(text: str) -> str | None:
     return re.sub(r"\s+de\s+ENUSA", "", _clean(match.group(1)), flags=re.I) if match else None
 
 
-def parse_listing(html: str) -> list[dict]:
-    """Un diccionario por proceso: datos de la fila y descripción completa."""
-    soup = BeautifulSoup(html, "html.parser")
-    counter = COUNT.search(_clean(soup.get_text(" ")))
+def page_links(html: str) -> dict[int, str]:
+    """Enlaces del pie a cada página de la lista, por su primera fila (`zinicios`)."""
+    links = {}
+    for link in BeautifulSoup(html, "html.parser").select("table.tablanavegacion a[href]"):
+        match = PAGER.search(link["href"])
+        if match is None:
+            continue
+        names, values = (re.findall(r"'([^']*)'", group) for group in match.group(1, 2))
+        params = dict(zip(names, values))
+        if params.get("zinicios", "").isdigit():
+            links[int(params["zinicios"])] = f"{HOST}/servlet/CheckSecurity/JSP/{match.group(3)}?{urlencode(params)}"
+    return links
+
+
+def parse_listing(*pages: str) -> list[dict]:
+    """Un diccionario por proceso: datos de la fila y descripción completa, de todas las páginas."""
+    soups = [BeautifulSoup(html, "html.parser") for html in pages]
+    counter = COUNT.search(_clean(soups[0].get_text(" ")))
     if counter is None:
         raise SourceLayoutError("Enusa: no aparece «Núm. de ofertas» en la bolsa de trabajo")
-    links = soup.select("tr.fuentecampo a[onclick^=visible_procesos]")
-    # Con más de una página solo llega la primera, y el resto se daría por retirado: mejor fallar.
-    if len(links) < int(counter.group(1)):
-        raise SourceLayoutError(f"Enusa: la bolsa declara {counter.group(1)} ofertas y se leen {len(links)} filas")
-    processes = []
-    for link in links:
-        match = re.search(r"visible_procesos\((\d+)\)", link["onclick"])
-        cells = [_clean(td.get_text(" ")) for td in link.find_parent("tr").find_all("td")]
-        block = soup.find(id=f"CAPA{match.group(1)}") if match else None
-        if match is None or len(cells) < 3 or block is None:
-            raise SourceLayoutError("Enusa: fila de proceso sin su descripción")
-        body = block.select_one("td.fuentevalor")
-        text = _clean(body.get_text(" ")) if body else ""
-        published = re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})", cells[2])
-        processes.append({
-            "id": match.group(1),
-            "title": re.sub(r"\s+MV-[\d-]+$", "", cells[0]),
-            "code": cells[1],
-            "published_on": cells[2] if published else None,
-            "text": text,
-            "html": body.decode_contents() if body else "",
-        })
-    return processes
+    processes = {}
+    for soup in soups:
+        for link in soup.select("tr.fuentecampo a[onclick^=visible_procesos]"):
+            match = re.search(r"visible_procesos\((\d+)\)", link["onclick"])
+            cells = [_clean(td.get_text(" ")) for td in link.find_parent("tr").find_all("td")]
+            block = soup.find(id=f"CAPA{match.group(1)}") if match else None
+            if match is None or len(cells) < 3 or block is None:
+                raise SourceLayoutError("Enusa: fila de proceso sin su descripción")
+            body = block.select_one("td.fuentevalor")
+            text = _clean(body.get_text(" ")) if body else ""
+            published = re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})", cells[2])
+            processes.setdefault(match.group(1), {
+                "id": match.group(1),
+                "title": re.sub(r"\s+MV-[\d-]+$", "", cells[0]),
+                "code": cells[1],
+                "published_on": cells[2] if published else None,
+                "text": text,
+                "html": body.decode_contents() if body else "",
+            })
+    # Si falta una página (o llega dos veces), el resto se daría por retirado: mejor fallar.
+    if len(processes) < int(counter.group(1)):
+        raise SourceLayoutError(
+            f"Enusa: la bolsa declara {counter.group(1)} ofertas y se leen {len(processes)} filas")
+    return list(processes.values())
 
 
 def _published(text: str, fallback: str | None) -> str | None:
@@ -124,7 +145,13 @@ class EnusaSource(Source):
 
     def _read(self, http: Client) -> list[dict]:
         http.get(LANDING)
-        return parse_listing(http.post(LOGIN, GUEST))
+        pages = [http.post(LOGIN, GUEST)]
+        read, links = {1}, page_links(pages[0])
+        while (pending := sorted(set(links) - read)) and len(pages) < MAX_PAGES:
+            read.add(pending[0])
+            pages.append(http.get(links[pending[0]]))
+            links.update(page_links(pages[-1]))  # el nonce del enlace cambia de una página a otra
+        return parse_listing(*pages)
 
     def list_offers(self, http: Client) -> list[ListedOffer]:
         self._processes = self._read(http)
