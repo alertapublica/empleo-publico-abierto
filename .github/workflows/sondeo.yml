@@ -19,8 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
       - name: Leer las páginas (una petición por página, con pausa)
@@ -29,7 +29,7 @@ jobs:
           RELAY_CF_CLAVE: ${{ secrets.RELAY_CF_CLAVE }}
           RELAY_CF_URL: ${{ secrets.RELAY_CF_URL }}
         run: python -m empleo.sondeo sondeo "${{ inputs.ronda }}" | tee -a "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: sondeo
           path: sondeo

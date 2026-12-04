@@ -15,8 +15,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
           cache: pip
@@ -28,7 +28,7 @@ jobs:
         env:
           # Clave de pruebas de Turnstile (siempre acepta): la web se genera con el formulario de correo.
           CORREO_SITEKEY: 1x00000000000000000000AA
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: "22"
       - name: Tests de la paleta de apariencia
