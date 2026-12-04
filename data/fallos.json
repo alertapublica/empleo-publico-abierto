@@ -1,17 +1,12 @@
 {
  "emasesa": {
   "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 327,
+  "lecturas": 328,
   "resultado": "error"
  },
  "enusa": {
   "desde": "2026-12-04T07:37:26+00:00",
-  "lecturas": 4,
-  "resultado": "error"
- },
- "fgv": {
-  "desde": "2026-12-04T08:37:59+00:00",
-  "lecturas": 2,
+  "lecturas": 5,
   "resultado": "error"
  }
 }

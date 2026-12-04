@@ -9521,12 +9521,12 @@
  "58114": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58114",
   "category": "Específica",
-  "closed_at": "2026-11-28T07:07:23+00:00",
+  "closed_at": null,
   "code": "58114",
   "company": "Tragsatec",
   "contract": null,
-  "deadline": "2026-11-27",
-  "deadline_time": "23:59",
+  "deadline": "2026-12-16",
+  "deadline_time": null,
   "department": "Sevilla",
   "detail_ok": true,
   "detail_version": 3,
@@ -9534,9 +9534,9 @@
   "first_seen": "2026-11-13T11:37:25+00:00",
   "id": "tragsa:58114",
   "kind": "temporal",
-  "listed_deadline": "2026-11-27",
+  "listed_deadline": "2026-12-16",
   "location": "Sevilla",
-  "missed_runs": 1,
+  "missed_runs": 0,
   "opens_on": "2026-11-13",
   "parent_ref": null,
   "place": "Sevilla",
@@ -9547,7 +9547,7 @@
   "region": "Andalucía",
   "sections": [
    {
-    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 2 Ingenieros/as de Caminos, Canales y Puertos para Infraestructuras del Agua en Sevilla.</p>",
+    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 2 Ingeniero/a de Caminos, Canales y Puertos - Infraestructuras del Agua (Sevilla) en Sevilla. En relación al proceso publicado el pasado 13/11/2026 se amplía el plazo de recepción de candidaturas desde el 04/12/2026 hasta el 16/12/2026 a las 23:59 (hora peninsular).</p>",
     "level": 2,
     "title": "Proyecto/ Motivo contratación"
    },
@@ -9602,14 +9602,14 @@
     "title": "Experiencia Previa"
    },
    {
-    "html": "<ul><li>Se ofrece:<br/>- Contrato temporal con una duración estimada de 12 meses renovables, asociado a la ejecución del encargo detallado en la publicación para el plan de Recuperación, Transformación y Resilencia o con financiación que provenga de Fondos de la Unión Europea.<br/>- Jornada Completa.<br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 13/11/2026 hasta el próximo 27/11/2026 a las 23:59 (hora peninsular).<br/><br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 12 horas del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "html": "<ul><li>Se ofrece:<br/>- Contrato temporal con una duración estimada de 12 meses renovables, asociado a la ejecución del encargo detallado en la publicación para el plan de Recuperación, Transformación y Resilencia o con financiación que provenga de Fondos de la Unión Europea.<br/>- Jornada Completa.<br/><br/>En relación al proceso publicado el pasado 13/11/2026 se amplía el plazo de recepción de candidaturas desde el 04/12/2026 hasta el 16/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 12 horas del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
     "level": 2,
     "title": "Observaciones"
    }
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "closed",
+  "status": "open",
   "title": "Ingeniero/a de Caminos, Canales y Puertos - Infraestructuras del Agua (Sevilla)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58114"
  },
