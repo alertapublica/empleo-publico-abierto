@@ -616,5 +616,10 @@
   "before": "2026-12-25",
   "kind": "deadline_changed",
   "offer": "idibell:2399"
+ },
+ {
+  "at": "2026-12-04T14:37:27+00:00",
+  "kind": "new",
+  "offer": "idibell:2404"
  }
 ]

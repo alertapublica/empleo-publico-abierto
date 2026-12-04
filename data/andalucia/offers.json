@@ -1983,5 +1983,52 @@
   "status": "open",
   "title": "Técnico/a en el Departamento de Ingeniería y Soluciones.",
   "url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/698713.html"
+ },
+ "699451": {
+  "apply_url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/699451.html",
+  "category": null,
+  "closed_at": null,
+  "code": null,
+  "company": "Escuela Andaluza de Salud Pública, S.A.",
+  "contract": "Indefinido",
+  "country": null,
+  "deadline": "2026-12-22",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-04T14:37:27+00:00",
+  "id": "andalucia:699451",
+  "kind": "indefinido",
+  "listed_deadline": "2026-12-22",
+  "location": "Granada (Granada)",
+  "missed_runs": 0,
+  "opens_on": "2026-12-05",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": 1,
+  "published_on": "2026-12-04",
+  "ref": "699451",
+  "region": "Andalucía",
+  "sections": [
+   {
+    "html": "<p><strong>Tipo de convocatoria:</strong> Oferta de empleo</p><p><strong>Perfil del puesto de trabajo:</strong> Perfil técnico especialista o experto</p><p><strong>Titulación oficial requerida:</strong> Grado Universitario/ Licenciatura e Ingenierías/ Diplomaturas e Ingenierías Técnicas</p><p><strong>Titulación específica requerida:</strong> Grado, licenciatura o diplomatura en: Medicina; Enfermería; Farmacia; Odontología; Veterinaria; Fisioterapia; Podología; Óptica y Optometría; Terapia Ocupacional; Logopedia; Nutrición Humana y Dietética; Psicología; Biomedicina o Ciencias Biomédicas; Biología; Bioquímica; Biotecnología. También los títulos oficiales cuya denominación corresponda a estas disciplinas y los títulos extranjeros homologados o declarados equivalentes.</p>",
+    "level": 2,
+    "title": "Datos de la convocatoria"
+   },
+   {
+    "html": "<ul><li><a href=\"https://www.easp.es/wp-content/uploads/2026/12/20261204_Bases_TII_V4__004_signed.pdf\">Bases del proceso de selección</a></li></ul>",
+    "level": 2,
+    "title": "Convocatoria y bases de la oferta"
+   }
+  ],
+  "source": "andalucia",
+  "source_title": null,
+  "status": "open",
+  "title": "Técnico/a Nivel II",
+  "url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/699451.html"
  }
 }
