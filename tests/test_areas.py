@@ -97,6 +97,10 @@ class Reglas(unittest.TestCase):
         self.assertEqual(areas.project_category(udc, "udc"), "Colaborador de investigación a tempo completo")
         self.assertEqual(areas.classify(udc, source="udc", group="universidades")[0], ["investigacion", "juridico"])
         self.assertTrue(site.research_only(offer(udc, "udc"), "universidades"))
+        # UdL: el nombre del colectivo PTGAS no da área; el proyecto, como siempre, la segunda
+        udl = "Personal tècnic, de gestió i d'administració i serveis · P23019 – Biocalcificaciones en suelos"
+        self.assertEqual(areas.classify(udl, source="udl", group="universidades"), (["investigacion"], "título"))
+        self.assertEqual(areas.classify("Personal técnico, de gestión y de administración y servicios")[0], [])
         # solo con ese formato y en esas fuentes
         self.assertEqual(areas.project_category("Administrativo/a de compras", "ua"), "")
         self.assertEqual(areas.project_category("Titulado Superior · Titulación Superior en Biomedicina", "ciber"), "")

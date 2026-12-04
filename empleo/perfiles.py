@@ -7,7 +7,8 @@ título con reglas deterministas (sin servicios externos): gana la primera regla
 case, así que el orden importa. Antes que ellas va ARRANQUE: un título que empieza por «Técnico/a de
 laboratorio» o «de apoyo» es de técnico aunque el resto nombre la gestión o al investigador (salvo
 «de apoyo a la gestión», que sigue las reglas). Sin regla, la oferta queda sin perfil.
-En los títulos «categoría + nombre del proyecto» (areas.PROJECT_TITLES) solo se mira la categoría.
+En los títulos «categoría + nombre del proyecto» (areas.PROJECT_TITLES) solo se mira la categoría. El nombre del
+colectivo PTGAS (areas.PTGAS_NAME) no da perfil: lo llevan igual las plazas de laboratorio y las de gestión.
 Los casos revisados están en perfiles_referencia.csv (fuente, título, perfil): los tests exigen que
 sigan saliendo igual; añadir allí una oferta es darla por revisada. `python -m empleo.perfiles
 informe` lista las ofertas abiertas sin revisar que quedan sin perfil o en las que casan reglas de
@@ -21,7 +22,7 @@ import sys
 import unicodedata
 from pathlib import Path
 
-from .areas import project_category
+from .areas import PTGAS_NAME, project_category
 
 PERFILES = (
     ("predoctoral", "Predoctoral y en formación", r"predoc|pre-doc|\br1\b|phd (call|student|position)|en practicas|investigador\w* en formaci|doctoral student"),
@@ -64,7 +65,7 @@ def normalize(text: str) -> str:
 
 def matches(title: str, source: str = "") -> list[str]:
     """Perfiles con alguna regla que case, en el orden de las reglas: el primero es el que gana."""
-    text = normalize(project_category(title, source) or title)
+    text = PTGAS_NAME.sub(" ", normalize(project_category(title, source) or title))
     return list(dict.fromkeys(key for key, rule in RULES if rule.search(text)))
 
 
