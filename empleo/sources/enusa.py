@@ -4,7 +4,7 @@ Bolsa de trabajo de Cegid (Talent), con sesión de invitado: una petición a la 
 y un POST a `/servlet/login` con `_TYPE_LOGON=ANONYMOUS` devuelven una página con la lista
 de procesos y, oculta, la descripción completa de cada uno. La lista va de 10 en 10: el pie de
 cada página enlaza a las demás con un GET (`?zinicios=11&estado=11…`) cuya ruta lleva un nonce
-que cambia en cada página.
+de la sesión, así que el enlace se toma del pie y no se construye.
 
 Un proceso con plazo de inscripción es una oferta. Uno sin plazo, porque ya publica el resultado
 de la revisión de requisitos, es un anuncio. De esas listas de candidaturas no se copia nada.
@@ -99,9 +99,14 @@ def page_links(html: str) -> dict[int, str]:
 def parse_listing(*pages: str) -> list[dict]:
     """Un diccionario por proceso: datos de la fila y descripción completa, de todas las páginas."""
     soups = [BeautifulSoup(html, "html.parser") for html in pages]
-    counter = COUNT.search(_clean(soups[0].get_text(" ")))
-    if counter is None:
+    counters = [COUNT.search(_clean(soup.get_text(" "))) for soup in soups]
+    if None in counters:
         raise SourceLayoutError("Enusa: no aparece «Núm. de ofertas» en la bolsa de trabajo")
+    declared = {int(counter.group(1)) for counter in counters}
+    # Si la bolsa cambia entre páginas, las filas se desplazan y una oferta puede quedar sin leer.
+    if len(declared) > 1:
+        raise SourceLayoutError(f"Enusa: la bolsa ha cambiado mientras se leía ({sorted(declared)} ofertas)")
+    (total,) = declared
     processes = {}
     for soup in soups:
         for link in soup.select("tr.fuentecampo a[onclick^=visible_procesos]"):
@@ -122,9 +127,8 @@ def parse_listing(*pages: str) -> list[dict]:
                 "html": body.decode_contents() if body else "",
             })
     # Si falta una página (o llega dos veces), el resto se daría por retirado: mejor fallar.
-    if len(processes) < int(counter.group(1)):
-        raise SourceLayoutError(
-            f"Enusa: la bolsa declara {counter.group(1)} ofertas y se leen {len(processes)} filas")
+    if len(processes) < total:
+        raise SourceLayoutError(f"Enusa: la bolsa declara {total} ofertas y se leen {len(processes)} filas")
     return list(processes.values())
 
 
@@ -150,7 +154,7 @@ class EnusaSource(Source):
         while (pending := sorted(set(links) - read)) and len(pages) < MAX_PAGES:
             read.add(pending[0])
             pages.append(http.get(links[pending[0]]))
-            links.update(page_links(pages[-1]))  # el nonce del enlace cambia de una página a otra
+            links.update(page_links(pages[-1]))
         return parse_listing(*pages)
 
     def list_offers(self, http: Client) -> list[ListedOffer]:

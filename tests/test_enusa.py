@@ -82,10 +82,19 @@ class Listing(unittest.TestCase):
         with self.assertRaises(SourceLayoutError):
             enusa.parse_listing(html)
 
-    def test_pagina_repetida_no_cuenta_dos_veces(self):
-        html = fixture("enusa-bolsa.html").replace("ofertas:&nbsp;6", "ofertas:&nbsp;12")
+    def test_pagina_repetida_cuenta_una_vez(self):
+        html = fixture("enusa-bolsa.html")
+        self.assertEqual(len(enusa.parse_listing(html, html)), 6)
+        twelve = html.replace("ofertas:&nbsp;6", "ofertas:&nbsp;12")
         with self.assertRaises(SourceLayoutError):
-            enusa.parse_listing(html, html)
+            enusa.parse_listing(twelve, twelve)
+
+    def test_bolsa_que_cambia_entre_paginas(self):
+        # 6 + 1 filas cuadran con el 7 de la primera, pero la segunda ya declara 8: falta una.
+        first = fixture("enusa-bolsa.html").replace("ofertas:&nbsp;6", "ofertas:&nbsp;7")
+        self.assertEqual(len(enusa.parse_listing(first, SECOND_PAGE)), 7)
+        with self.assertRaises(SourceLayoutError):
+            enusa.parse_listing(first, SECOND_PAGE.replace("ofertas:&nbsp;7", "ofertas:&nbsp;8"))
 
 
 class Pages(unittest.TestCase):
