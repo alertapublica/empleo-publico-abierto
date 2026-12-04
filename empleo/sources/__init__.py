@@ -77,7 +77,7 @@ from .zarzuela import ZarzuelaSource
 CORREOS = SuccessFactorsSource(
     id="correos", name="Grupo Correos", host="https://empleo.correos.com", company="Correos",
     categories=[
-        ("practicas", "/go/Programa-J%C3%B3venes-Talentos/4508201/"),
+        ("beca", "/go/Programa-J%C3%B3venes-Talentos/4508201/"),  # «Una beca de 6 meses…», con convenio
         (None, "/go/Perfiles-Corporativos/9700001/"),
         (None, "/go/Ofertas-publicadas/4331401/"),
     ],

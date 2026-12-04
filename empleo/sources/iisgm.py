@@ -7,7 +7,8 @@ a la más antigua: título, «Ref.», estado («Abierta», «En proceso», «Cer
 El orden no sigue el cierre (en la página 3 del 2026-11-12, la 102 cierra en abril y la 101 en
 julio): se leen todas las páginas que enlaza la paginación (4, unos seis meses), hasta `MAX_PAGES`.
 
-Las becas («BECA UNIDAD TÉCNICA…»; también «OFERTA DE BECA…», por si acaso) salen en la misma lista y no se publican. La
+Las becas («BECA UNIDAD TÉCNICA…»; también «OFERTA DE BECA…», por si acaso) salen en la misma lista, con la misma
+ficha, y se publican como beca (sección Becas, fuera de la portada; decidido con el usuario el 2026-12-04). La
 ficha (`/ofertas-de-empleo/<id>/<slug>`) trae los datos del puesto (grupo de investigación,
 categoría, titulación), los requisitos con la forma de presentarse (por correo) y «Documentos
 relacionados» (la oferta en PDF). El título se copia tal cual, con su referencia: la «Ref.» de la
@@ -109,9 +110,10 @@ class IisgmSource(Source):
         now = self._now or datetime.now(timezone.utc)
         return [
             ListedOffer(ref=row["ref"], title=row["title"], company=self.name, url=row["url"], apply_url=row["url"],
-                        kind=None, opens_on=row["opens_on"], deadline=row["deadline"])
+                        kind="beca" if GRANT.search(row["title"]) else None,
+                        opens_on=row["opens_on"], deadline=row["deadline"])
             for row in self._rows(http)
-            if not deadline_passed(row["deadline"], None, now) and not GRANT.search(row["title"])
+            if not deadline_passed(row["deadline"], None, now)
         ]
 
     def fetch_detail(self, http: Client, offer: ListedOffer) -> OfferDetail | None:

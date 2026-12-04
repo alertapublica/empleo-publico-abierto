@@ -44,10 +44,10 @@ class Iisgm(unittest.TestCase):
         self.assertEqual(rows[0]["url"], iisgm.SITE + "/ofertas-de-empleo/135/study-coordinator-oncohematologia-pediatrica-ref-108-2026")
         self.assertEqual(rows[0]["title"], "STUDY COORDINATOR ONCOHEMATOLOGÍA PEDIÁTRICA REF.108_2026")
 
-    def test_en_plazo_y_sin_becas(self):
+    def test_en_plazo_y_becas_como_beca(self):
         http = Http({iisgm.PAGE: "iisgm-lista.html"})
         offers = iisgm.IisgmSource(at(2026, 11, 12, 12, 0)).list_offers(http)
-        self.assertEqual([o.ref for o in offers], ["135", "132"])  # 133 es una beca; 129 cerró el 6
+        self.assertEqual([(o.ref, o.kind) for o in offers], [("135", None), ("133", "beca"), ("132", None)])  # 129 cerró el 6
         self.assertEqual(http.urls, [iisgm.PAGE])  # sin paginación, una sola página
         self.assertEqual((offers[0].opens_on, offers[0].deadline, offers[0].deadline_time), ("2026-11-10", "2026-11-19", None))
 
@@ -60,7 +60,7 @@ class Iisgm(unittest.TestCase):
         http = Http({iisgm.PAGE: first, iisgm.PAGE + "page/2": later})
         offers = iisgm.IisgmSource(at(2026, 11, 12, 12, 0)).list_offers(http)
         self.assertEqual(http.urls, [iisgm.PAGE, iisgm.PAGE + "page/2"])
-        self.assertEqual([o.ref for o in offers], ["135", "132", "935", "932", "929"])
+        self.assertEqual([o.ref for o in offers], ["135", "133", "132", "935", "933", "932", "929"])
 
     def test_demasiadas_paginas_se_detiene(self):
         http = Http({iisgm.PAGE: paginated(fixture("iisgm-lista.html"), iisgm.MAX_PAGES + 1)})
@@ -68,10 +68,10 @@ class Iisgm(unittest.TestCase):
             iisgm.IisgmSource(at(2026, 11, 12, 12, 0)).list_offers(http)
         self.assertEqual(http.urls, [iisgm.PAGE])
 
-    def test_oferta_de_beca_tampoco(self):
+    def test_oferta_de_beca_tambien(self):
         html = fixture("iisgm-lista.html").replace(">BECA UNIDAD", ">OFERTA DE BECA UNIDAD")
         offers = iisgm.IisgmSource(at(2026, 11, 12, 12, 0)).list_offers(Http({iisgm.PAGE: html}))
-        self.assertEqual([o.ref for o in offers], ["135", "132"])
+        self.assertEqual([(o.ref, o.kind) for o in offers], [("135", None), ("133", "beca"), ("132", None)])
 
     def test_ficha(self):
         detail = iisgm.parse_detail(fixture("iisgm-ficha.html"))
