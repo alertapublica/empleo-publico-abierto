@@ -352,6 +352,24 @@
   "url": "https://www.cesce.es/documents/20122/19770789/Listado+de+Admitidos+Definitivo+%28DDNSIP+-+2026%29.pdf/01f11959-b301-b850-eba1-4b2304075b8c?t=1795001618584",
   "via": "tasa"
  },
+ "cesce:bf3a61f90536": {
+  "access": null,
+  "apply_url": null,
+  "contract": "indefinido",
+  "date": "2026-12-04",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-12-04T08:37:59+00:00",
+  "location": null,
+  "process": "CONVOCATORIA DEL 23 DE NOVIEMBRE DE 2026 DE PROCESO DE SELECCIÓN PARA CONTRATACIÓN INDEFINIDA DE UN PUESTO DE ANALISTA DE RIESGOS (EN EL MARCO DE LA TASA DE REPOSICIÓN AUTORIZADA 2026)",
+  "process_url": "https://www.cesce.es/es/corporativo/trabaja-en-cesce",
+  "source": "cesce",
+  "state": "curso",
+  "system": null,
+  "title": "Valoración fase concurso",
+  "url": "https://www.cesce.es/documents/20122/20099981/Valoraci%C3%B3n+fase+concurso+%28AR3+-+2026%29.pdf/31659e4d-6224-b7e6-6949-aac091c0a9b6?t=1796369528996",
+  "via": "tasa"
+ },
  "cesce:db21033c753a": {
   "access": null,
   "apply_url": null,
@@ -423,6 +441,24 @@
   "system": null,
   "title": "Listado de Admitidos",
   "url": "https://www.cesce.es/documents/20122/20069499/Listado+de+Admitidos+%28AAJCP-+2026%29.pdf/e43921e5-b08b-a7e2-4d73-1f0fa1f31855?t=1796056221913",
+  "via": "tasa"
+ },
+ "cesce:f394a9c629e1": {
+  "access": null,
+  "apply_url": null,
+  "contract": "indefinido",
+  "date": "2026-12-04",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-12-04T08:37:59+00:00",
+  "location": null,
+  "process": "CONVOCATORIA DEL 23 DE NOVIEMBRE DE 2026 DE PROCESO DE SELECCIÓN PARA CONTRATACIÓN INDEFINIDA DE UN PUESTO DE ANALISTA DE RIESGOS (EN EL MARCO DE LA TASA DE REPOSICIÓN AUTORIZADA 2026)",
+  "process_url": "https://www.cesce.es/es/corporativo/trabaja-en-cesce",
+  "source": "cesce",
+  "state": "curso",
+  "system": null,
+  "title": "Listado de Admitidos Definitivo",
+  "url": "https://www.cesce.es/documents/20122/20099981/Listado+de+Admitidos+Definitivo+%28AR3+-+2026%29.pdf/0b9b7b25-1fc0-75e2-e660-e69d22e7d30f?t=1796373189917",
   "via": "tasa"
  },
  "cesce:f3f22d52d7b5": {

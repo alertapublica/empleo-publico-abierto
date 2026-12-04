@@ -292,5 +292,25 @@
   "before": "2026-12-01",
   "kind": "deadline_changed",
   "offer": "senasa:21-26"
+ },
+ {
+  "at": "2026-12-04T08:37:59+00:00",
+  "kind": "new",
+  "offer": "senasa:77-26"
+ },
+ {
+  "at": "2026-12-04T08:37:59+00:00",
+  "kind": "closed",
+  "offer": "senasa:105-26"
+ },
+ {
+  "at": "2026-12-04T08:37:59+00:00",
+  "kind": "closed",
+  "offer": "senasa:68-26"
+ },
+ {
+  "at": "2026-12-04T08:37:59+00:00",
+  "kind": "closed",
+  "offer": "senasa:79-26"
  }
 ]

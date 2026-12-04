@@ -2,7 +2,7 @@
  "105-26": {
   "apply_url": "https://www.senasa.es/index.php?idPag=13&lang=es-ES",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-04T08:37:59+00:00",
   "code": "105-26",
   "company": "SENASA",
   "contract": "Temporal",
@@ -19,7 +19,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-01",
   "location": "Madrid",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -37,12 +37,12 @@
   ],
   "source": "senasa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Titulado-a Superior o Titulado-a Medio o Grado. RPAs-UAS",
   "url": "https://www.senasa.es/recursos/adobePDF/OfertasERP/105-26.pdf"
  },
  "106-26": {
-  "apply_url": "https://www.senasa.es/index.php?idPag=13&lang=es-ES",
+  "apply_url": "https://www.senasa.es/index.php?idPag=5&lang=es-ES",
   "category": null,
   "closed_at": null,
   "code": "106-26",
@@ -126,7 +126,7 @@
   "url": "https://www.senasa.es/recursos/adobePDF/OfertasERP/107-26.pdf"
  },
  "21-26": {
-  "apply_url": "https://www.senasa.es/index.php?idPag=13&lang=es-ES",
+  "apply_url": "https://www.senasa.es/index.php?idPag=5&lang=es-ES",
   "category": null,
   "closed_at": null,
   "code": "21-26",
@@ -166,7 +166,7 @@
   "url": "https://www.senasa.es/recursos/adobePDF/OfertasERP/21-26.pdf"
  },
  "41-26": {
-  "apply_url": "https://www.senasa.es/index.php?idPag=13&lang=es-ES",
+  "apply_url": "https://www.senasa.es/index.php?idPag=5&lang=es-ES",
   "category": null,
   "closed_at": null,
   "code": "41-26",
@@ -208,7 +208,7 @@
  "68-26": {
   "apply_url": "https://www.senasa.es/index.php?idPag=13&lang=es-ES",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-04T08:37:59+00:00",
   "code": "68-26",
   "company": "SENASA",
   "contract": "Temporal",
@@ -223,7 +223,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-01",
   "location": "Madrid",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -241,7 +241,7 @@
   ],
   "source": "senasa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Técnico-a Experto-a. Licencias Ferroviarias",
   "url": "https://www.senasa.es/recursos/adobePDF/OfertasERP/68-26.pdf"
  },
@@ -286,7 +286,7 @@
   "url": "https://www.senasa.es/recursos/adobePDF/OfertasERP/69-26.pdf"
  },
  "73-26": {
-  "apply_url": "https://www.senasa.es/index.php?idPag=13&lang=es-ES",
+  "apply_url": "https://www.senasa.es/index.php?idPag=5&lang=es-ES",
   "category": null,
   "closed_at": null,
   "code": "73-26",
@@ -325,10 +325,52 @@
   "title": "Titulado-a Superior o Titulado-a Medio o Grado. NA-ATM-ANS",
   "url": "https://www.senasa.es/recursos/adobePDF/OfertasERP/73-26.pdf"
  },
+ "77-26": {
+  "apply_url": "https://www.senasa.es/index.php?idPag=5&lang=es-ES",
+  "category": null,
+  "closed_at": null,
+  "code": "77-26",
+  "company": "SENASA",
+  "contract": "Temporal",
+  "country": null,
+  "deadline": "2026-12-14",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-04T08:37:59+00:00",
+  "id": "senasa:77-26",
+  "kind": "temporal",
+  "listed_deadline": "2026-12-14",
+  "location": "Salamanca",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": 2,
+  "published_on": "2026-07-31",
+  "ref": "77-26",
+  "region": "Castilla y León",
+  "sections": [
+   {
+    "html": "<ul><li><a href=\"https://www.senasa.es/recursos/adobePDF/OfertasERP/77-26.pdf\">Convocatoria 77-26 (PDF)</a></li></ul>",
+    "level": 2,
+    "title": "Documentos de la convocatoria"
+   }
+  ],
+  "source": "senasa",
+  "source_title": null,
+  "status": "open",
+  "title": "Oficial Básico Mantenimiento Aeronáutico. Salamanca",
+  "url": "https://www.senasa.es/recursos/adobePDF/OfertasERP/77-26.pdf"
+ },
  "79-26": {
   "apply_url": "https://www.senasa.es/index.php?idPag=13&lang=es-ES",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-04T08:37:59+00:00",
   "code": "79-26",
   "company": "SENASA",
   "contract": "Temporal",
@@ -343,7 +385,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-01",
   "location": "Madrid",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -361,12 +403,12 @@
   ],
   "source": "senasa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Titulado-a Superior o Titulado-a Medio o Grado. Licencias Ferroviarias",
   "url": "https://www.senasa.es/recursos/adobePDF/OfertasERP/79-26.pdf"
  },
  "87-26": {
-  "apply_url": "https://www.senasa.es/index.php?idPag=13&lang=es-ES",
+  "apply_url": "https://www.senasa.es/index.php?idPag=5&lang=es-ES",
   "category": null,
   "closed_at": null,
   "code": "87-26",
@@ -408,7 +450,7 @@
   "url": "https://www.senasa.es/recursos/adobePDF/OfertasERP/87-26.pdf"
  },
  "93-26": {
-  "apply_url": "https://www.senasa.es/index.php?idPag=13&lang=es-ES",
+  "apply_url": "https://www.senasa.es/index.php?idPag=5&lang=es-ES",
   "category": null,
   "closed_at": null,
   "code": "93-26",
@@ -448,7 +490,7 @@
   "url": "https://www.senasa.es/recursos/adobePDF/OfertasERP/93-26.pdf"
  },
  "97-26": {
-  "apply_url": "https://www.senasa.es/index.php?idPag=13&lang=es-ES",
+  "apply_url": "https://www.senasa.es/index.php?idPag=5&lang=es-ES",
   "category": null,
   "closed_at": null,
   "code": "97-26",
@@ -488,7 +530,7 @@
   "url": "https://www.senasa.es/recursos/adobePDF/OfertasERP/97-26.pdf"
  },
  "98-26": {
-  "apply_url": "https://www.senasa.es/index.php?idPag=13&lang=es-ES",
+  "apply_url": "https://www.senasa.es/index.php?idPag=5&lang=es-ES",
   "category": null,
   "closed_at": null,
   "code": "98-26",
