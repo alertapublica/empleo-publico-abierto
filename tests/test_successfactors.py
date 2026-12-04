@@ -225,6 +225,14 @@ class FakeHttp:
         return fixture("sf-ficha.html") if "/job/" in url else fixture("sf-listado.html")
 
 
+class Correos(unittest.TestCase):
+    def test_jovenes_talentos_son_becas(self):
+        # Sus fichas dicen «Una beca de 6 meses…», con convenio con la universidad: no es un contrato.
+        from empleo.sources import CORREOS
+        self.assertEqual(dict((path, kind) for kind, path in CORREOS.categories)
+                         ["/go/Programa-J%C3%B3venes-Talentos/4508201/"], "beca")
+
+
 class EndToEnd(unittest.TestCase):
     def run_once(self, source, offers):
         events = ingest.reconcile(offers, source.list_offers(FakeHttp()), source.id, NOW)
