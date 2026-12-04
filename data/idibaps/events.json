@@ -657,5 +657,10 @@
   "before": "2026-12-02",
   "kind": "deadline_changed",
   "offer": "idibaps:FU-ES-17/2026"
+ },
+ {
+  "at": "2026-12-04T12:07:38+00:00",
+  "kind": "new",
+  "offer": "idibaps:FU-401/2026"
  }
 ]

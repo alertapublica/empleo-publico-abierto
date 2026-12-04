@@ -1,12 +1,22 @@
 {
+ "adif": {
+  "desde": "2026-12-04T12:07:38+00:00",
+  "lecturas": 1,
+  "resultado": "error"
+ },
  "emasesa": {
   "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 332,
+  "lecturas": 333,
   "resultado": "error"
  },
  "enusa": {
   "desde": "2026-12-04T07:37:26+00:00",
-  "lecturas": 9,
+  "lecturas": 10,
+  "resultado": "error"
+ },
+ "galiciasur": {
+  "desde": "2026-12-04T12:07:38+00:00",
+  "lecturas": 1,
   "resultado": "error"
  }
 }
