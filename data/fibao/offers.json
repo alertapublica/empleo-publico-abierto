@@ -95,7 +95,7 @@
  "1508": {
   "apply_url": "https://www.fibao.es/ofertas/ficha/1508/",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-04T05:07:28+00:00",
   "code": "93/2026",
   "company": "FIBAO",
   "contract": null,
@@ -112,7 +112,7 @@
   "kind": null,
   "listed_deadline": "2026-12-03",
   "location": "Andalucía",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -135,7 +135,7 @@
   ],
   "source": "fibao",
   "source_title": "93/2026.- Técnico/a Investigación, PESD-0009-2026, en Almería",
-  "status": "open",
+  "status": "closed",
   "title": "Técnico/a Investigación, PESD-0009-2026, en Almería",
   "url": "https://www.fibao.es/ofertas/ficha/1508/"
  },

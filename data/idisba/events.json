@@ -53,5 +53,25 @@
   "at": "2026-12-03T07:37:26+00:00",
   "kind": "new",
   "offer": "idisba:2026-61-NAIDISBA"
+ },
+ {
+  "at": "2026-12-04T05:07:28+00:00",
+  "kind": "closed",
+  "offer": "idisba:2026-56-NAHUSE"
+ },
+ {
+  "at": "2026-12-04T05:07:28+00:00",
+  "kind": "closed",
+  "offer": "idisba:L03110004"
+ },
+ {
+  "at": "2026-12-04T05:07:28+00:00",
+  "kind": "closed",
+  "offer": "idisba:L03120003"
+ },
+ {
+  "at": "2026-12-04T05:07:28+00:00",
+  "kind": "closed",
+  "offer": "idisba:L03130017"
  }
 ]

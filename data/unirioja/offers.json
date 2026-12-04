@@ -43,7 +43,7 @@
  "pid2024-157613ob-c21": {
   "apply_url": "https://www.unirioja.es/administracion-y-servicios/servicio-de-gestion-de-la-investigacion/contrato-cargo-a-proyectos/",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-04T05:07:28+00:00",
   "code": "PID2024-157613OB-C21",
   "company": "Universidad de La Rioja",
   "contract": null,
@@ -60,7 +60,7 @@
   "kind": null,
   "listed_deadline": "2026-12-03",
   "location": "Logroño",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-19",
   "parent_ref": null,
   "place": null,
@@ -78,14 +78,14 @@
   ],
   "source": "unirioja",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Técnico · Aplicaciones sostenibles de plasma para mejorar las etapas clave de la elaboración de cerveza y valorización de sus subproductos. SPARKS",
   "url": "https://www.unirioja.es/administracion-y-servicios/servicio-de-gestion-de-la-investigacion/contrato-cargo-a-proyectos/"
  },
  "tau-protein": {
   "apply_url": "https://www.unirioja.es/administracion-y-servicios/servicio-de-gestion-de-la-investigacion/contrato-cargo-a-proyectos/",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-04T05:07:28+00:00",
   "code": "TAU Protein",
   "company": "Universidad de La Rioja",
   "contract": null,
@@ -102,7 +102,7 @@
   "kind": null,
   "listed_deadline": "2026-12-03",
   "location": "Logroño",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-19",
   "parent_ref": null,
   "place": null,
@@ -120,7 +120,7 @@
   ],
   "source": "unirioja",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Técnica/o · Systematic manipulation of tau protein aggregation: bridging biochemical and pathological properties",
   "url": "https://www.unirioja.es/administracion-y-servicios/servicio-de-gestion-de-la-investigacion/contrato-cargo-a-proyectos/"
  }

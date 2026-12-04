@@ -44,7 +44,7 @@
  "1377923957": {
   "apply_url": "https://empleo.renfe.com/talentcommunity/apply/1377923957/?locale=es_ES",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-04T05:07:28+00:00",
   "code": null,
   "company": "Renfe Viajeros",
   "contract": null,
@@ -61,7 +61,7 @@
   "kind": null,
   "listed_deadline": null,
   "location": "Madrid",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -79,7 +79,7 @@
   ],
   "source": "renfe",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "EDE26-11/3603 Jefatura de Seguridad Operacional",
   "url": "https://empleo.renfe.com/job/Madrid-EDE26-113603-Jefatura-de-Seguridad-Operacional-Madr/1377923957/"
  },

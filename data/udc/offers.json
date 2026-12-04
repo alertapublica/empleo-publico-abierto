@@ -1588,5 +1588,109 @@
   "status": "open",
   "title": "Técnico de Apoio á Investigación a tempo parcial · CICA",
   "url": "https://sede.udc.gal/services/electronic_board/EXP2026/013159"
+ },
+ "2026-cp-292": {
+  "apply_url": "https://sede.udc.gal/services/electronic_board/EXP2026/013271",
+  "category": null,
+  "closed_at": null,
+  "code": "2026/CP/292",
+  "company": "Universidade da Coruña",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-14",
+  "deadline_rule": "5 días hábiles a partir del día siguiente al de la publicación en el tablón de anuncios de la Sede electrónica de la UDC",
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-04T05:07:28+00:00",
+  "id": "udc:2026-cp-292",
+  "kind": null,
+  "listed_deadline": null,
+  "location": "Galicia",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": null,
+  "published_on": "2026-12-04",
+  "ref": "2026-cp-292",
+  "region": "Galicia",
+  "sections": [
+   {
+    "html": "<p>OPTIMIZACION AERO-ESTRUCTURAL BASADA EN FIABILIDAD DE PUENTES DE GRANDES VANOS CON GEOMETRIA COMPLEJA FRENTE A UN COMPLETO CONJUNTO DE FENOMENOS AEROELASTICOS</p>",
+    "level": 2,
+    "title": "Proyecto"
+   },
+   {
+    "html": "<p>5 días hábiles a partir del día siguiente al de la publicación en el tablón de anuncios de la Sede electrónica de la UDC.</p>",
+    "level": 2,
+    "title": "Plazo de presentación"
+   },
+   {
+    "html": "<ul><li><a href=\"https://sede.udc.gal/services/electronic_board/EXP2026/013271/document?logicalId=2064dba6-ae7f-46e7-a89a-517a60198f3a&amp;documentCsv=C379951K3LI8BDVHAN1894NV\">Anuncio GL [pdf]</a></li><li><a href=\"https://sede.udc.gal/services/electronic_board/EXP2026/013271/document?logicalId=154fd72a-0867-409b-9936-97e9db69a916&amp;documentCsv=S19NFM1MN7DSVL17A3OOIG8E\">Anuncio ES [pdf]</a></li></ul>",
+    "level": 2,
+    "title": "Documentos"
+   }
+  ],
+  "source": "udc",
+  "source_title": "Conv. contrat. 2026/CP/292. ETS Camiños, Canles e Portos",
+  "status": "open",
+  "title": "Investigador contratado doutor a tempo completo · ETS Camiños, Canles e Portos",
+  "url": "https://sede.udc.gal/services/electronic_board/EXP2026/013271"
+ },
+ "2026-cp-293": {
+  "apply_url": "https://sede.udc.gal/services/electronic_board/EXP2026/013272",
+  "category": null,
+  "closed_at": null,
+  "code": "2026/CP/293",
+  "company": "Universidade da Coruña",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-14",
+  "deadline_rule": "5 días hábiles a partir del día siguiente al de la publicación en el tablón de anuncios de la Sede electrónica de la UDC",
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-04T05:07:28+00:00",
+  "id": "udc:2026-cp-293",
+  "kind": null,
+  "listed_deadline": null,
+  "location": "Galicia",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": null,
+  "published_on": "2026-12-04",
+  "ref": "2026-cp-293",
+  "region": "Galicia",
+  "sections": [
+   {
+    "html": "<p>Interruptores basados en vermellógenos, máquinas y plataformas funcionales</p>",
+    "level": 2,
+    "title": "Proyecto"
+   },
+   {
+    "html": "<p>5 días hábiles a partir del día siguiente al de la publicación en el tablón de anuncios de la Sede electrónica de la UDC.</p>",
+    "level": 2,
+    "title": "Plazo de presentación"
+   },
+   {
+    "html": "<ul><li><a href=\"https://sede.udc.gal/services/electronic_board/EXP2026/013272/document?logicalId=959397a2-a252-4bcf-a036-8139235e4d02&amp;documentCsv=QDH4JPR36BR6FVJFQBSCI0TL\">Anuncio GL [pdf]</a></li><li><a href=\"https://sede.udc.gal/services/electronic_board/EXP2026/013272/document?logicalId=a83e24de-cc59-4031-a0d2-1e12d7e1e0b5&amp;documentCsv=BSFI77KM8VB6F0MUPRHMI8F5\">Anuncio ES [pdf]</a></li></ul>",
+    "level": 2,
+    "title": "Documentos"
+   }
+  ],
+  "source": "udc",
+  "source_title": "Conv. contrat. 2026/CP/293. CICA",
+  "status": "open",
+  "title": "Colaborador de investigación a tempo parcial · CICA",
+  "url": "https://sede.udc.gal/services/electronic_board/EXP2026/013272"
  }
 }
