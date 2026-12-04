@@ -40029,6 +40029,113 @@
   "title": "Administrativo/a - Gerencia Organización y Compensación (Madrid)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58805"
  },
+ "58807": {
+  "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58807",
+  "category": "Específica",
+  "closed_at": null,
+  "code": "58807",
+  "company": "Tragsa",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-22",
+  "deadline_rule": null,
+  "deadline_time": "23:59",
+  "department": "Incendios y Emergencias",
+  "detail_ok": true,
+  "detail_version": 3,
+  "family": "Técnicos Titulados",
+  "first_seen": "2026-12-04T13:37:25+00:00",
+  "id": "tragsa:58807",
+  "kind": "temporal",
+  "listed_deadline": "2026-12-22",
+  "location": "Sede Madrid Tragsa",
+  "missed_runs": 0,
+  "opens_on": "2026-12-04",
+  "parent_ref": null,
+  "place": "Madrid",
+  "portal_tries": 1,
+  "positions": 1,
+  "published_on": "2026-12-04",
+  "ref": "58807",
+  "region": "Comunidad de Madrid",
+  "sections": [
+   {
+    "html": "<p>Empresa de Transformación Agraria, S.A., S.M.E., M.P., empresa matriz del GRUPO TRAGSA, especializada en trabajos relacionados con el desarrollo del medio rural y conservación de la naturaleza, busca incorporar 1 Graduado/a en Ciencias Ambientales para prestar apoyo ante las emergencias contra la contaminación en la Comunidad de Madrid</p>",
+    "level": 2,
+    "title": "Proyecto/ Motivo contratación"
+   },
+   {
+    "html": "<ul><li>Sede Madrid Tragsa</li></ul>",
+    "level": 2,
+    "title": "Lugar de Trabajo"
+   },
+   {
+    "html": "<ul><li>Apoyo a emergencias</li><li>Análisis, seguimiento y elaboración de informes y documentación</li><li>Seguimiento de actuaciones y análisis de datos económicos</li><li>Control de inventario de medios y equipos de lucha contra la contaminación</li><li>Contacto y apoyo a la coordinación con actuaciones derivadas del territorio</li><li>Apoyo a la coordinación de los servicios de emergencia</li><li>Apoyo en la realización de simulacros</li></ul>",
+    "level": 2,
+    "title": "Funciones y Tareas"
+   },
+   {
+    "html": "<p>El cumplimiento de los requisitos y/o méritos deberá justificarse mediante la realización de pruebas de valoración y/o adjuntando la documentación necesaria en el apartado “Anexos” del cuestionario de inscripción. El Grupo Tragsa se reserva la facultad de solicitar en cualquier momento del proceso los documentos acreditativos de los datos consignados en la solicitud, así como de requerir la ampliación de la información contenida en el curriculum vitae, siempre que esta sea necesaria para la acreditación de los requisitos y/o méritos detallados en la vacante ofertada.</p>FormaciónTitulación<ul><li>Poseer la titulación de Grado en Ciencias Ambientales (nivel MECES 2) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades)</li></ul>Experiencia Previa<ul><li>Al menos 3 meses de experiencia con contrato laboral y/o académica en gestión y/o apoyo técnico en servicios de emergencia y/o protección ambiental</li></ul>Otros Requisitos Imprescindibles<ul><li>Carnet de conducir tipo B válido en España y en vigor</li></ul>",
+    "level": 2,
+    "title": "Requisitos Específicos"
+   },
+   {
+    "html": "Titulación<ul><li>Poseer la titulación de Grado en Ciencias Ambientales (nivel MECES 2) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades)</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Poseer la titulación de Grado en Ciencias Ambientales (nivel MECES 2) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades)</li></ul>",
+    "level": 3,
+    "title": "Titulación"
+   },
+   {
+    "html": "<ul><li>Al menos 3 meses de experiencia con contrato laboral y/o académica en gestión y/o apoyo técnico en servicios de emergencia y/o protección ambiental</li></ul>",
+    "level": 3,
+    "title": "Experiencia Previa"
+   },
+   {
+    "html": "<ul><li>Carnet de conducir tipo B válido en España y en vigor</li></ul>",
+    "level": 3,
+    "title": "Otros Requisitos Imprescindibles"
+   },
+   {
+    "html": "FormaciónFormación Complementaria<ul><li>Formación acreditable en lucha contra los vertidos de hidrocarburos</li><li>Formación acreditable en gestión de emergencias</li></ul>Experiencia Previa<ul><li>Desde 6 meses Hasta 1 año de experiencia en gestión y/o apoyo técnico en servicios de emergencia y/o protección ambiental (experiencia con contrato laboral y/o académica)</li></ul>Otros Factores Meritorios<ul><li>Disponibilidad para viajar por todo el territorio nacional (hasta un 25% del tiempo)</li></ul>",
+    "level": 2,
+    "title": "Méritos (Valorables)"
+   },
+   {
+    "html": "Formación Complementaria<ul><li>Formación acreditable en lucha contra los vertidos de hidrocarburos</li><li>Formación acreditable en gestión de emergencias</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Formación acreditable en lucha contra los vertidos de hidrocarburos</li><li>Formación acreditable en gestión de emergencias</li></ul>",
+    "level": 3,
+    "title": "Formación Complementaria"
+   },
+   {
+    "html": "<ul><li>Desde 6 meses Hasta 1 año de experiencia en gestión y/o apoyo técnico en servicios de emergencia y/o protección ambiental (experiencia con contrato laboral y/o académica)</li></ul>",
+    "level": 3,
+    "title": "Experiencia Previa"
+   },
+   {
+    "html": "<ul><li>Disponibilidad para viajar por todo el territorio nacional (hasta un 25% del tiempo)</li></ul>",
+    "level": 3,
+    "title": "Otros Factores Meritorios"
+   },
+   {
+    "html": "<ul><li>Se ofrece:<br/><br/>- Contrato de duración determinada estimada de 12 meses.<br/><br/>- Jornada completa.<br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 04/12/2026 hasta el próximo 22/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "level": 2,
+    "title": "Observaciones"
+   }
+  ],
+  "source": "tragsa",
+  "source_title": null,
+  "status": "open",
+  "title": "Graduado/a en Ciencias Ambientales - Apoyo a emergencias contra la contaminación (Madrid)",
+  "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58807"
+ },
  "58808": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58808",
   "category": "Específica",
@@ -41881,6 +41988,103 @@
   "title": "Arquitecto/a - Obras (Pontevedra)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58830"
  },
+ "58832": {
+  "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58832",
+  "category": "Específica",
+  "closed_at": null,
+  "code": "58832",
+  "company": "Tragsa",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-21",
+  "deadline_rule": null,
+  "deadline_time": "23:59",
+  "department": "Pontevedra",
+  "detail_ok": true,
+  "detail_version": 3,
+  "family": "Técnicos Titulados",
+  "first_seen": "2026-12-04T13:37:25+00:00",
+  "id": "tragsa:58832",
+  "kind": "temporal",
+  "listed_deadline": "2026-12-21",
+  "location": "Pontevedra",
+  "missed_runs": 0,
+  "opens_on": "2026-12-04",
+  "parent_ref": null,
+  "place": "Pontevedra",
+  "portal_tries": 1,
+  "positions": 1,
+  "published_on": "2026-12-04",
+  "ref": "58832",
+  "region": "Galicia",
+  "sections": [
+   {
+    "html": "<p>Empresa de Transformación Agraria, S.A., S.M.E., M.P., empresa matriz del GRUPO TRAGSA, especializada en trabajos relacionados con el desarrollo del medio rural y conservación de la naturaleza, busca incorporar 1 Licenciado/a o, Graduado/a con Máster Oficial, en Biología para prestar apoyo en los servicios especializados de gestión y seguimiento de explotaciones de bivalvos en Pontevedra.</p>",
+    "level": 2,
+    "title": "Proyecto/ Motivo contratación"
+   },
+   {
+    "html": "<ul><li>Pontevedra</li></ul>",
+    "level": 2,
+    "title": "Lugar de Trabajo"
+   },
+   {
+    "html": "<ul><li>Control de la gestión de la explotación de dos bateas para el engorde de bivalvos.</li><li>Control de los lotes, control de los parámetros fisicos-quimicos y control de los agentes patógenos de los bivalvos.</li><li>Control y gestión del traslado de dichos bivalvos.</li></ul>",
+    "level": 2,
+    "title": "Funciones y Tareas"
+   },
+   {
+    "html": "<p>El cumplimiento de los requisitos y/o méritos deberá justificarse mediante la realización de pruebas de valoración y/o adjuntando la documentación necesaria en el apartado “Anexos” del cuestionario de inscripción. El Grupo Tragsa se reserva la facultad de solicitar en cualquier momento del proceso los documentos acreditativos de los datos consignados en la solicitud, así como de requerir la ampliación de la información contenida en el curriculum vitae, siempre que esta sea necesaria para la acreditación de los requisitos y/o méritos detallados en la vacante ofertada.</p>FormaciónTitulación<ul><li>Licenciatura en Biología o Grado en Biología + Máster Oficial relacionado con las funciones del puesto (nivel 3 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades).</li></ul>Otros Requisitos Imprescindibles<ul><li>Carnet de conducir tipo B válido en España y en vigor</li></ul>",
+    "level": 2,
+    "title": "Requisitos Específicos"
+   },
+   {
+    "html": "Titulación<ul><li>Licenciatura en Biología o Grado en Biología + Máster Oficial relacionado con las funciones del puesto (nivel 3 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades).</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Licenciatura en Biología o Grado en Biología + Máster Oficial relacionado con las funciones del puesto (nivel 3 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades).</li></ul>",
+    "level": 3,
+    "title": "Titulación"
+   },
+   {
+    "html": "<ul><li>Carnet de conducir tipo B válido en España y en vigor</li></ul>",
+    "level": 3,
+    "title": "Otros Requisitos Imprescindibles"
+   },
+   {
+    "html": "FormaciónFormación Complementaria<ul><li>Formación relacionada con la gestión de bivalvos en Galicia</li><li>Publicaciones en revisitas científicas o participación en como ponente en congresos y conferencias relacionadas con la gestión y manejo de bivalvos.</li></ul>Otros Factores Meritorios<ul><li>Experiencia en tareas de gestión y cultivo (criadero, semilleros, engorde) de bivalvos en Galicia (experiencia con contrato laboral)</li></ul>",
+    "level": 2,
+    "title": "Méritos (Valorables)"
+   },
+   {
+    "html": "Formación Complementaria<ul><li>Formación relacionada con la gestión de bivalvos en Galicia</li><li>Publicaciones en revisitas científicas o participación en como ponente en congresos y conferencias relacionadas con la gestión y manejo de bivalvos.</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Formación relacionada con la gestión de bivalvos en Galicia</li><li>Publicaciones en revisitas científicas o participación en como ponente en congresos y conferencias relacionadas con la gestión y manejo de bivalvos.</li></ul>",
+    "level": 3,
+    "title": "Formación Complementaria"
+   },
+   {
+    "html": "<ul><li>Experiencia en tareas de gestión y cultivo (criadero, semilleros, engorde) de bivalvos en Galicia (experiencia con contrato laboral)</li></ul>",
+    "level": 3,
+    "title": "Otros Factores Meritorios"
+   },
+   {
+    "html": "<ul><li>Se ofrece:<br/>- Contrato de duración determinada con una duración estimada de 11 meses, con posibilidad de renovación asociado a la ejecución del encargo detallado en la publicación para el plan de Recuperación, Transformación y Resiliencia o con financiación que provenga de Fondos de la Unión Europea. <br/>- Jornada completa.<br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 04/12/2026 hasta el próximo 21/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "level": 2,
+    "title": "Observaciones"
+   }
+  ],
+  "source": "tragsa",
+  "source_title": null,
+  "status": "open",
+  "title": "Licenciado/a o Graduado/a con Máster Oficial en Biología - (Pontevedra)",
+  "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58832"
+ },
  "58833": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58833",
   "category": "Específica",
@@ -42732,12 +42936,12 @@
  "58846": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58846",
   "category": "Específica",
-  "closed_at": "2026-11-26T05:07:23+00:00",
+  "closed_at": null,
   "code": "58846",
   "company": "Tragsa",
   "contract": null,
   "country": null,
-  "deadline": "2026-11-25",
+  "deadline": "2026-12-10",
   "deadline_rule": null,
   "deadline_time": "23:59",
   "department": "Lugo",
@@ -42747,10 +42951,10 @@
   "first_seen": "2026-11-20T06:50:19+00:00",
   "id": "tragsa:58846",
   "kind": "temporal",
-  "listed_deadline": "2026-11-25",
+  "listed_deadline": "2026-12-10",
   "location": "Lugo",
-  "missed_runs": 1,
-  "opens_on": "2026-11-19",
+  "missed_runs": 0,
+  "opens_on": "2026-12-04",
   "parent_ref": null,
   "place": "Lugo",
   "portal_tries": 1,
@@ -42760,7 +42964,7 @@
   "region": "Galicia",
   "sections": [
    {
-    "html": "<p>Empresa de Transformación Agraria, S.A., S.M.E., M.P., empresa matriz del GRUPO TRAGSA, especializada en trabajos relacionados con el desarrollo del medio rural y conservación de la naturaleza, busca incorporar 1 Arquitecto/a Técnico/a o Graduado/a en Arquitectura Técnica para prestar apoyo en obra en Lugo.</p>",
+    "html": "<p>Empresa de Transformación Agraria, S.A., S.M.E., M.P., empresa matriz del GRUPO TRAGSA, especializada en trabajos relacionados con el desarrollo del medio rural y conservación de la naturaleza, busca incorporar 1 Arquitecto/a Técnico/a o Graduado/a en Arquitectura Técnica para prestar apoyo en obra en Lugo.. <br/><br/>En relación al proceso publicado el pasado 19/11/2026 se amplía el plazo de recepción de candidaturas desde el 04/12/2026 hasta el 10/12/2026 a las 23:59 (hora peninsular).</p>",
     "level": 2,
     "title": "Proyecto/ Motivo contratación"
    },
@@ -42820,14 +43024,14 @@
     "title": "Experiencia Previa"
    },
    {
-    "html": "<ul><li>Se ofrece:<br/>- Contrato de duración determinada estimada de 12 meses.<br/>- Jornada completa.<br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 19/11/2026 hasta el próximo 25/11/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 12 horas del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "html": "<ul><li>Se ofrece:<br/>- Contrato de duración determinada estimada de 12 meses.<br/>- Jornada completa.<br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 04/12/2026 hasta el próximo 10/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 12 horas del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
     "level": 2,
     "title": "Observaciones"
    }
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "closed",
+  "status": "open",
   "title": "Arquitecto/a Técnico/a o Graduado/a en Arquitectura Técnica - Obra (Lugo)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58846"
  },

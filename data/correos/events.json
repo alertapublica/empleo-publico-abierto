@@ -106,5 +106,10 @@
   "before": "2026-11-24",
   "kind": "deadline_changed",
   "offer": "correos:1413479333"
+ },
+ {
+  "at": "2026-12-04T13:37:25+00:00",
+  "kind": "new",
+  "offer": "correos:1463453333"
  }
 ]
