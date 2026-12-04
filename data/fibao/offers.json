@@ -420,5 +420,52 @@
   "status": "open",
   "title": "Técnico/a de Investigación, PID2022-142844OB",
   "url": "https://www.fibao.es/ofertas/ficha/1514/"
+ },
+ "1515": {
+  "apply_url": "https://www.fibao.es/ofertas/ficha/1515/",
+  "category": null,
+  "closed_at": null,
+  "code": "100/2026",
+  "company": "FIBAO",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-14",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-04T21:07:24+00:00",
+  "id": "fibao:1515",
+  "kind": null,
+  "listed_deadline": "2026-12-14",
+  "location": "Andalucía",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": null,
+  "published_on": "2026-12-04",
+  "ref": "1515",
+  "region": "Andalucía",
+  "sections": [
+   {
+    "html": "<p>FIBAO e ibs.GRANADA convoca un contrato de investigación, en régimen de concurrencia competitiva, con dedicación a tiempo\r\ncompleto, en el marco del art. 23 bis de la Ley de la Ciencia, vinculado a la línea de investigación del Estudio Prospectivo Europeo sobre Cáncer y Nutrición (EPIC)- España, del grupo de ibs.GRANADA A17-Epidemiología, Prevención y Control de Cáncer, a desarrollar en la Escuela Andaluza de Salud Pública. Titulación requerida: Doctorado en Salud Pública, Medicina, Farmacia, Nutrición u otra disciplina afín de las Ciencias de la Salud</p>",
+    "level": 2,
+    "title": "Convocatoria"
+   },
+   {
+    "html": "<ul><li><a href=\"https://www.fibao.es/media/uploads/100.__ctto_invest._postdoct._epic(f).pdf\">Bases de la convocatoria</a></li></ul>",
+    "level": 2,
+    "title": "Documentación"
+   }
+  ],
+  "source": "fibao",
+  "source_title": "100/2026.- Investigador/a Postdoctoral EPIC",
+  "status": "open",
+  "title": "Investigador/a Postdoctoral EPIC",
+  "url": "https://www.fibao.es/ofertas/ficha/1515/"
  }
 }
