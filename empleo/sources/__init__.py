@@ -65,6 +65,7 @@ from .ua import UaSource
 from .uco import UcoSource
 from .udl import UdlSource
 from .uji import UjiSource
+from .ull import UllSource
 from .udc import UdcSource
 from .uhu import UhuSource
 from .unileon import UnileonSource
@@ -134,7 +135,7 @@ CATALOG = {
         IdisSource(), GaliciaSurSource(), FibaoSource(), IMAS12, CesgaSource(), IisgmSource(), ImdeaEnergiaSource(), IfapaSource(), FURIOJA,
     ],
     "universidades": [UaSource(), UhuSource(), UvigoSource(), UscSource(), UdcSource(), UpfSource(), UniriojaSource(),
-                      UcoSource(), UjiSource(), UnileonSource(), UvSource(), UdlSource()],
+                      UcoSource(), UjiSource(), UnileonSource(), UvSource(), UdlSource(), UllSource()],
 }
 for _group, _sources in CATALOG.items():
     for _source in _sources:
