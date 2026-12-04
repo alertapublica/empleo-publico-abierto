@@ -71,6 +71,7 @@ SOURCE_AREAS = {
     "uji": "investigacion",  # ídem: plazas de personal investigador y tecnólogo con cargo a proyectos
     "uv": "investigacion",  # ídem: contratos de personal investigador y técnico con cargo a proyectos (CPI)
     "udl": "investigacion",  # ídem: concursos de personal investigador y de PTGAS laboral con cargo a proyectos
+    "ull": "investigacion",  # ídem: contratos laborales con cargo a proyectos
 }
 GROUP_AREAS = {"investigacion": "investigacion"}
 
@@ -86,6 +87,7 @@ PROJECT_TITLES = {
     "unileon": re.compile(r"^(.+?) · "),  # solo las de investigación; el PTGAS va con el título literal
     "uv": re.compile(r"^(.+?) · "),
     "udl": re.compile(r"^(.+?) · "),
+    "ull": re.compile(r"^(.+?) · "),  # «categoría · subárea» (o proyecto)
     "ua": re.compile(r"^(.+?) para colaborar con (?:el proyecto|la línea de investigación)\b"),
 }
 
