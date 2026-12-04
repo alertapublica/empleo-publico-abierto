@@ -251,6 +251,24 @@
   "url": "https://www.enusa.es/trabaja-con-nosotros/",
   "via": "otro"
  },
+ "enusa:bf99a4cf5565": {
+  "access": "libre",
+  "apply_url": null,
+  "contract": "temporal",
+  "date": "2026-12-04",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-12-04T14:07:31+00:00",
+  "location": null,
+  "process": "TECNICO/A TITULADO/A CONTROL Y COORDINACIÓN ECONÓMICA (879-TTCYCE)",
+  "process_url": "https://www.enusa.es/trabaja-con-nosotros/",
+  "source": "enusa",
+  "state": "curso",
+  "system": "concurso-oposicion",
+  "title": "Resultado de la revisión de requisitos mínimos",
+  "url": "https://www.enusa.es/trabaja-con-nosotros/",
+  "via": "otro"
+ },
  "enusa:ca3fad90b20a": {
   "access": "libre",
   "apply_url": null,

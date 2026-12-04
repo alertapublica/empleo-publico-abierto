@@ -233,5 +233,15 @@
   "before": "2025-12-16",
   "kind": "deadline_changed",
   "offer": "enusa:887-TTPRL"
+ },
+ {
+  "at": "2026-12-04T14:07:31+00:00",
+  "kind": "new",
+  "offer": "enusa:890-ADMADF"
+ },
+ {
+  "at": "2026-12-04T14:07:31+00:00",
+  "kind": "new",
+  "offer": "enusa:889-TTMING"
  }
 ]

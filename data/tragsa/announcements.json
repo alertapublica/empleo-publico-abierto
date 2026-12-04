@@ -665,6 +665,24 @@
   "url": "https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-indefinido/tasa-reposicion-2025-2026/Paginas/default.aspx",
   "via": "tasa"
  },
+ "tragsa:a498f70f6f91": {
+  "access": "libre",
+  "apply_url": null,
+  "contract": "indefinido",
+  "date": "2026-12-04",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-12-04T14:07:31+00:00",
+  "location": null,
+  "process": "Tasa de reposición 2025-2026",
+  "process_url": "https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-indefinido/tasa-reposicion-2025-2026/Paginas/default.aspx",
+  "source": "tragsa",
+  "state": "curso",
+  "system": "concurso-oposicion",
+  "title": "Publicación de correcciones de errores de las calificaciones provisionales y definitivas de méritos del proceso selectivo de la tasa de reposición ordinaria de los años 2025 y 2026 de las empresas Tragsa y Tragsatec",
+  "url": "https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-indefinido/tasa-reposicion-2025-2026/Paginas/default.aspx",
+  "via": "tasa"
+ },
  "tragsa:aeea7197fd99": {
   "access": "libre",
   "apply_url": null,
