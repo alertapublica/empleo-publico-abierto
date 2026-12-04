@@ -899,6 +899,24 @@
   "url": "https://convocatorias.rtve.es/Documentos/convocatoria-1/listados/IYCMET_P3_Bolsa-de-reserva-03_PUBLICO.pdf",
   "via": "otro"
  },
+ "rtve:ed72ca073606": {
+  "access": "libre",
+  "apply_url": null,
+  "contract": "indefinido",
+  "date": "2026-12-04",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-12-04T12:37:30+00:00",
+  "location": null,
+  "process": "Convocatoria 1/2022 · Ambientación musical · Proceso Libre",
+  "process_url": "https://convocatorias.rtve.es/",
+  "source": "rtve",
+  "state": "curso",
+  "system": "concurso-oposicion",
+  "title": "Bolsa de reserva 03",
+  "url": "https://convocatorias.rtve.es/Documentos/convocatoria-1/listados/AMMU_P3_Bolsa-de-reserva-03_PUBLICO.pdf",
+  "via": "otro"
+ },
  "rtve:ee98658381bd": {
   "access": "libre",
   "apply_url": null,

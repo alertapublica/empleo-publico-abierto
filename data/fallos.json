@@ -1,21 +1,31 @@
 {
- "adif": {
-  "desde": "2026-12-04T12:07:38+00:00",
+ "cesga": {
+  "desde": "2026-12-04T12:37:30+00:00",
   "lecturas": 1,
   "resultado": "error"
  },
  "emasesa": {
   "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 333,
+  "lecturas": 334,
   "resultado": "error"
  },
  "enusa": {
   "desde": "2026-12-04T07:37:26+00:00",
-  "lecturas": 10,
+  "lecturas": 11,
   "resultado": "error"
  },
- "galiciasur": {
-  "desde": "2026-12-04T12:07:38+00:00",
+ "idis": {
+  "desde": "2026-12-04T12:37:30+00:00",
+  "lecturas": 1,
+  "resultado": "error"
+ },
+ "udc": {
+  "desde": "2026-12-04T12:37:30+00:00",
+  "lecturas": 1,
+  "resultado": "error"
+ },
+ "uvigo": {
+  "desde": "2026-12-04T12:37:30+00:00",
   "lecturas": 1,
   "resultado": "error"
  }
