@@ -28,7 +28,7 @@ from ..sanitize import sanitize
 from .base import Source
 
 HOST = "https://www.senasa.es"
-PAGE = f"{HOST}/index.php?idPag=13&lang=es-ES"
+PAGE = f"{HOST}/index.php?idPag=5&lang=es-ES"
 COMPANY = "SENASA"
 ISO_DATE = r"(\d{4}-\d\d-\d\d)"
 REF = re.compile(r"Referencia:\s*(\d+-\d\d)\b")

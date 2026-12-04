@@ -113,6 +113,16 @@ class Cabeceras(unittest.TestCase):
         self.assertEqual(ineco._deadline(label, date(2026, 12, 20)), ("2027-01-05", "11:59"))
         self.assertEqual(ineco._deadline(label, date(2027, 1, 2)), ("2027-01-05", "11:59"))
 
+    def test_abierto_desde_hasta(self):
+        label = ("Abierto PLAZO DE INSCRIPCIÓN desde el 3 DE DICIEMBRE a las 12:00 horas del mediodía hasta las "
+                 "11:59 horas del mediodía del 14 DE DICIEMBRE – CLIQUE AQUÍ PARA INSCRIBIRSE")
+        self.assertEqual(ineco._deadline(label, date(2026, 12, 4)), ("2026-12-14", "11:59"))
+        items = ineco.parse_page(self.page(f"CONVOCATORIA TRO26 - BLOQUE 3 ({label})"), ineco.ORDINARIA,
+                                 date(2026, 12, 4))
+        self.assertEqual({i.state for i in items}, {"abierto"})
+        with self.assertRaises(SourceLayoutError):
+            ineco._deadline("Abierto PLAZO DE ALEGACIONES HASTA EL 14 DE DICIEMBRE", date(2026, 12, 4))
+
     def test_sin_hora(self):
         self.assertEqual(ineco._deadline("INSCRIPCIÓN HASTA EL 19 DE OCTUBRE DE 2026", TODAY), ("2026-10-19", None))
 

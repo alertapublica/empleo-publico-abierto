@@ -26,7 +26,9 @@ Experts: tasa de reposición ordinaria
 - «Inscríbete: Convocatoria - Relación de Puestos …»: un panel por bloque con la cabecera
   «CONVOCATORIA TRE26 – BLOQUE 2 SEPTIEMBRE (EN PROCESO DE RESOLUCIÓN)» y la tabla de puestos. En
   plazo, la cabecera da el cierre sin año («(INSCRIPCIÓN HASTA 11:59 DEL 12 DE JUNIO INCLUIDO – CLIQUE
-  AQUÍ PARA INSCRIBIRSE)», captura del 7/6/2026) y la tabla gana la columna «INSCRÍBETE», que abre un
+  AQUÍ PARA INSCRIBIRSE)», captura del 7/6/2026; desde el 3/12/2026, «(Abierto PLAZO DE INSCRIPCIÓN
+  desde el 3 DE DICIEMBRE a las 12:00 horas del mediodía hasta las 11:59 horas del mediodía del 14 DE
+  DICIEMBRE – CLIQUE AQUÍ PARA INSCRIBIRSE)») y la tabla gana la columna «INSCRÍBETE», que abre un
   formulario en la misma página. Los rótulos de la parte de arriba («Abierto el plazo…») se quedan
   sin actualizar: no se usan.
 - «Comunicados TRO26», «COMUNICADOS TR-REPESCA»…: una sección por convocatoria, cada comunicado con
@@ -61,7 +63,8 @@ CODE = r"TR[OE]\s?\d{2}|TR-REPESCA(?:[\s-]*\d+)?"
 COMUNICADOS = re.compile(rf"^comunicados\s+({CODE})$", re.I)
 HEADER = re.compile(rf"^CONVOCATORIA\s+({CODE})\s*[-–]\s*.+?\(([^()]*)\)\.?$", re.I)
 OPEN = re.compile(
-    r"^INSCRIPCI[ÓO]N HASTA\s+(?:LAS\s+)?(?:(\d{1,2}[:.]\d{2})\s*(?:H(?:ORAS)?\.?\s*)?)?(?:(?:DEL?|EL)\s+)?"
+    r"^(?:INSCRIPCI[ÓO]N|ABIERTO\s+(?:EL\s+)?PLAZO\s+DE\s+INSCRIPCI[ÓO]N\b.*?)\s+HASTA\s+(?:LAS\s+)?(?:(\d{1,2}[:.]\d{2})\s*(?:H(?:ORAS)?\.?\s*)?)?"
+    r"(?:DEL\s+MEDIOD[ÍI]A\s+)?(?:(?:DEL?|EL)\s+)?"
     r"(?:D[ÍI]A\s+)?(\d{1,2})\s+DE\s+([A-ZÁÉÍÓÚ]+)(?:\s+DE\s+(\d{4}))?\b", re.I)
 STAMP = re.compile(r"^(\d{1,2})/(\d{1,2})/(\d{4}|\d{2})\b")
 NAMES = {"TRO": "Tasa de reposición ordinaria", "TRE": "Tasa de reposición específica"}
@@ -119,7 +122,7 @@ def _block(anchor, today: date) -> tuple[str, dict]:
         block = {"state": "finalizado"}
     elif upper.startswith("EN PROCESO DE RESOLUCI"):
         block = {"state": "curso"}
-    elif upper.startswith("INSCRIPCI"):
+    elif upper.startswith(("INSCRIPCI", "ABIERTO")):
         deadline, hour = _deadline(status, today)
         block = {"state": "abierto", "deadline": deadline, "deadline_time": hour}
     else:
