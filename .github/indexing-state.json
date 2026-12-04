@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-04",
- "enviados": 4,
+ "enviados": 9,
  "urls": {
   "https://alertapublica.es/ofertas/andalucia-694930/": {
    "acuse": "2026-12-03T05:43:14+00:00",
@@ -93,23 +93,23 @@
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/correos-1413479333/": {
-   "acuse": "2026-11-28T10:18:53+00:00",
-   "huella": "203483e90ea07763c5e2ff27643f49669b2fe8f6afa37a72bed344d04dfbe398",
+   "acuse": "2026-12-04T09:44:26+00:00",
+   "huella": null,
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/correos-1413480533/": {
-   "acuse": "2026-11-28T10:18:53+00:00",
-   "huella": "66a9c8bb8044d8db0fd0fb37e67eb43f4ded478bb64e82ca65224141d9289d45",
+   "acuse": "2026-12-04T09:44:26+00:00",
+   "huella": null,
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/correos-1444438033/": {
-   "acuse": "2026-11-28T10:18:53+00:00",
-   "huella": "b330e3b599ac4a9019bb0f8f5738d29f21159039fac6046c6deb5a42cce0a5ed",
+   "acuse": "2026-12-04T09:44:26+00:00",
+   "huella": null,
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/correos-1453032233/": {
-   "acuse": "2026-11-28T10:18:53+00:00",
-   "huella": "cfb5cdfeea3691ad10bfe068274a1a877db458d959723ba28b7e83b1e9d08177",
+   "acuse": "2026-12-04T09:44:27+00:00",
+   "huella": null,
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/enusa-861-optaym/": {
@@ -1005,6 +1005,11 @@
   "https://alertapublica.es/ofertas/tragsa-58110/": {
    "acuse": "2026-11-28T08:26:12+00:00",
    "huella": "5b9599e06e84a0ef49db0d8bd48ecf5ac9447e229253c83bc77a7dc9f69504ba",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/tragsa-58114/": {
+   "acuse": "2026-12-04T09:44:27+00:00",
+   "huella": "02d4b31f4b5639b43b40124a17f5a9861dfb4ee891118256d09b342cd4005369",
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/tragsa-58116/": {
