@@ -281,7 +281,8 @@
   "deadline_rule": null,
   "deadline_time": null,
   "department": null,
-  "detail_ok": false,
+  "detail_ok": true,
+  "detail_version": 1,
   "family": null,
   "first_seen": "2026-12-03T12:07:29+00:00",
   "id": "ifapa:65872",
@@ -293,11 +294,22 @@
   "parent_ref": null,
   "place": null,
   "portal_tries": 0,
-  "positions": null,
+  "positions": 7,
   "published_on": "2026-12-03",
   "ref": "65872",
   "region": "Andalucía",
-  "sections": [],
+  "sections": [
+   {
+    "html": "<a href=\"https://juntadeandalucia.es/eboja/2026/234/BOJA26-234-00015-15911-01_00347138.pdf\">Resolución de 19 de noviembre de 2026</a>, de la Presidencia del Instituto Andaluz de Investigación y Formación Agraria, Pesquera, Alimentaria y de la Producción Ecológica, por la que se efectúa la convocatoria para la contratación de jóvenes investigadores y personal técnico de apoyo y de gestión de la I+D+I en el marco del programa Fondo Social Europeo Plus 2021-2027 de Andalucía (FSE+).<ul><li><p>Se convocan<strong> 7 contratos laborales.</strong></p><p><strong>Contrato1</strong>:  Refuerzo técnico para la evaluación, mantenimiento y ampliación del Banco de Germoplasma Mundial de Olivo (BGMO-ESP046).<br/><strong>Contrato2:</strong> Apoyo técnico a la experimentación y transferencia en Olivicultura en el centro Alameda del Obispo (Córdoba).<br/><strong>Contrato3:</strong>  Determinación de parámetros físico-químicos y microbiológicos del suelo y su relación con residuos traza de ácido fosfórico (y sus sales), cloratos y percloratos en frutales ecológicos de alto valor añadido.<br/><strong>Contrato4: </strong> Apoyo a la investigación, desarrollo e innovación en entomología hortícola.<br/><strong>Contrato5:</strong>  Apoyo técnico a la gestión, experimentación y transferencia de conocimiento en cítricos.<br/><strong>Contrato6:</strong>  Apoyo a la investigación, transferencia y formación en vitivinicultura andaluz.<br/><strong>Contrato7:</strong>  Apoyo técnico especializado y formación en entomología aplicada y protección vegetal sostenible.</p></li><li>El plazo de presentación será de 10 días hábiles contados desde el día siguiente al de la fecha de publicación en el Boletín Oficial de la Junta de Andalucía de esta Resolución de convocatoria. Desde las 00.00 horas del día 04<strong> diciembre</strong> hasta las 24.00 horas del día 21<strong> de diciembre </strong>de 2026.</li><li>Las solicitudes deberán ajustarse al formulario disponible en la página web del IFAPA en el apartado «Oficina Virtual/Empleo Público», sin perjuicio de lo dispuesto en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.  <a href=\"https://veaja.cloud.juntadeandalucia.es/inicio/procedimiento-detalle/PEG_VEA?otrosParametros=eyJpZFByb2NlZGltaWVudG8iOjE5Mjg0fQ%3D%3D\"><strong>Acceso tramitación on-line</strong></a></li><li>Se recuerda que la <strong>justificación documental es imprescindible para acreditar los requisitos</strong> de la convocatoria (preferentemente en formato pdf), siendo motivo de exclusión la no presentación de los mismos. </li><li><p>Al formulario de solicitud, <strong>se adjuntará digitalizada, en formato pdf, la siguiente documentación acreditativa de los requisitos exigidos y méritos alegados</strong>, de conformidad con lo establecido en el Resuelvo Octavo, apartado 4 de la Resolución de convocatoria y en su anexo I:</p><p>- Copia del título que de acceso a la plaza solicitada o e-título, o resguardo de haber abonado las tasas correspondientes para la expedición del título. La copia del título deberá presentarse escaneada por ambas caras.<br/>- Copia de la Certificación Académica Personal o en su caso del Suplemento Europeo al Título, firmada por el órgano competente en la que figuren, de forma detallada, las calificaciones obtenidas, fechas de éstas, así como la nota media del expediente académico.<br/>- Declaración jurada de disponibilidad para viajar firmada por la persona solicitante.<br/>- Copia del carnet de conducir B vigente escaneada por ambas caras.<br/> </p></li><li><strong>Más información de la convocatoria: </strong><a href=\"https://www.juntadeandalucia.es/agriculturaypesca/ifapa/web/jovenes_investigadores\">¿QUIÉN, CUÁNDO Y CÓMO  SOLICITAR?  /  ¿CÓMO ES EL PROCESO?</a></li></ul> <p><strong>Atención</strong>: No puede garantizarse que la información, disponible en línea, reproduzca exactamente un texto adoptado oficialmente. Solo se considera auténtico y surte efecto jurídico lo contenido en versión oficial y auténtica a su disposición desde la sede electrónica del BOJA. [Avisos legales]</p>",
+    "level": 2,
+    "title": "La convocatoria"
+   },
+   {
+    "html": "<p><a href=\"https://juntadeandalucia.es/boja/2026/234/28\">BOJA núm 234, de 03 de diciembre de 2026</a></p>",
+    "level": 2,
+    "title": "Publicación oficial"
+   }
+  ],
   "source": "ifapa",
   "source_title": null,
   "status": "open",

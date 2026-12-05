@@ -68,5 +68,12 @@
   "at": "2026-12-03T12:07:29+00:00",
   "kind": "new",
   "offer": "ifapa:65872"
+ },
+ {
+  "after": 7,
+  "at": "2026-12-05T10:07:30+00:00",
+  "before": null,
+  "kind": "positions_changed",
+  "offer": "ifapa:65872"
  }
 ]
