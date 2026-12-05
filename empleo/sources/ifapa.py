@@ -17,8 +17,10 @@ FPII.» (hasta 400 caracteres; a veces la categoría acaba en punto, no en dos p
 
 Título (decisión del 2026-11-15): la categoría (lo que va antes de «:» en la titulación) y el
 proyecto sin su código, separados por « · »; el código del proyecto va a `code` y el título del
-portal a `source_title`. Si la ficha no tiene exactamente un bloque de proyecto así (varios contratos
-distintos, sin ver), se publica con el título del portal y la ficha deja un aviso. Ubicación: el centro,
+portal a `source_title`. Si la ficha no tiene exactamente un bloque de proyecto así, se publica con el
+título del portal y la ficha deja un aviso; salvo que diga «Se convocan N contratos» (la 65872 del
+2026-12-04, FSE+: «Contrato1: … Contrato7: …», sin proyecto ni centro): entonces sale como una sola oferta
+de N plazas, con el cuerpo tal cual y sin lugar. Ubicación: el centro,
 tal cual (el paréntesis no siempre es el lugar: «Centro IFAPA de Málaga (sede de Churriana)»). Sin procesos: las listas de candidatos son de personas.
 """
 from __future__ import annotations
@@ -47,6 +49,7 @@ PROJECT_CODE = re.compile(r"^\(?(PR\.[\w.-]+|[A-Z]{2,}[\w.-]* \d[\d/.-]*)\)?\s+"
 CATEGORY = re.compile(r"^([^:.]{3,40}?)\s*[:.]\s")
 ACRONYM = re.compile(r"^\(([\w-]+)\)\s+(.+)$", re.S)
 POSITIONS = re.compile(r"Se convoca\s*(\d+)\s*contratos?\b", re.I)
+SEVERAL = re.compile(r"Se convocan\s*(\d+)\s*contratos\b", re.I)
 
 
 def _clean(text: str) -> str:
@@ -99,9 +102,12 @@ def parse_ficha(html: str) -> dict:
         raise SourceLayoutError("IFAPA: ficha sin cuerpo o sin fecha de publicación")
     boja = soup.select_one(".field--name-field-enlace a[href]")
     contract = contract_of(body)
+    several = None if contract else SEVERAL.search(_clean(body.get_text(" ")))
     for note in body.find_all("div", recursive=False):  # «Atención: No puede garantizarse…»
-        note.decompose()
+        if "No puede garantizarse" in note.get_text(" "):  # la 65872 abre con un div: la resolución y su PDF
+            note.decompose()
     return {"published_on": published["datetime"][:10], "contract": contract, "body": sanitize(str(body)),
+            "several": int(several.group(1)) if several else None,
             "boja": (_clean(boja.get_text(" ")), boja["href"]) if boja else None}
 
 
@@ -134,7 +140,8 @@ class IfapaSource(Source):
             contract = ficha["contract"] or {}
             offers.append(ListedOffer(
                 ref=row["ref"], title=contract.get("title") or row["title"], company=COMPANY, url=row["url"],
-                apply_url=row["url"], kind=None, contract=row["type"], positions=contract.get("positions"),
+                apply_url=row["url"], kind=None, contract=row["type"],
+                positions=contract.get("positions") or ficha["several"],
                 deadline=row["deadline"], opens_on=row["opens_on"], published_on=ficha["published_on"],
                 code=contract.get("code"), source_title=row["title"] if contract else None,
             ))
@@ -143,11 +150,11 @@ class IfapaSource(Source):
     def fetch_detail(self, http: Client, offer: ListedOffer) -> OfferDetail | None:
         ficha = self._fichas.get(offer.ref) or parse_ficha(http.get(offer.url))
         # Aquí y no en el listado: la oferta sale con el título del portal y la ficha avisa y se relee.
-        if ficha["contract"] is None:
+        if ficha["contract"] is None and ficha["several"] is None:
             raise SourceLayoutError("IFAPA: ficha sin un único bloque «Proyecto IDF / Centro / Titulación»")
         sections = [{"title": "La convocatoria", "level": 2, "html": ficha["body"]}]
         if ficha["boja"]:
             text, url = ficha["boja"]
             sections.append({"title": "Publicación oficial", "level": 2,
                              "html": sanitize(f'<p><a href="{escape(url, quote=True)}">{escape(text)}</a></p>')})
-        return OfferDetail(location=ficha["contract"]["location"], sections=sections)
+        return OfferDetail(location=(ficha["contract"] or {}).get("location"), sections=sections)
