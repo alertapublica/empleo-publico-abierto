@@ -72,6 +72,14 @@ class Ficha(unittest.TestCase):
         medio = html.replace("Técnico Superior: Personal técnico", "Titulado Grado Medio. Ingeniería Técnica")
         self.assertTrue(ifapa.parse_ficha(medio)["contract"]["title"].startswith("Titulado Grado Medio · Innovación"))
 
+    def test_varios_contratos_sin_proyecto(self):
+        # La 65872 del 2026-12-04 (FSE+): «Se convocan 7 contratos laborales.» y «Contrato1: … Contrato7: …».
+        ficha = ifapa.parse_ficha(fixture("ifapa-ficha-65872.html"))
+        self.assertIsNone(ficha["contract"])
+        self.assertEqual(ficha["several"], 7)
+        self.assertIn("Contrato7", ficha["body"])
+        self.assertIsNone(ifapa.parse_ficha(fixture("ifapa-ficha-65479.html"))["several"])
+
     def test_dos_bloques_de_proyecto_no_se_adivinan(self):
         html = fixture("ifapa-ficha-65479.html")
         start = html.index('<ul class="list-shadow"><li>') + len('<ul class="list-shadow">')
@@ -112,6 +120,24 @@ class Source(unittest.TestCase):
         self.assertIsNone(offer.source_title)
         with self.assertRaises(SourceLayoutError):
             source.fetch_detail(http, offer)
+
+    def test_varios_contratos_sale_entera_con_sus_plazas(self):
+        # Cada fila del listado de noviembre recibe la ficha 65872: una oferta por fila, con el título del portal.
+        source = ifapa.IfapaSource(now=at(11, 15))
+        http = Http(ficha=fixture("ifapa-ficha-65872.html"))
+        offers = source.list_offers(http)
+        rows = {row["ref"]: row["title"] for row in ifapa.parse_list(fixture("ifapa-empleo.html"))}
+        self.assertEqual(len(offers), 6)
+        for offer in offers:
+            self.assertEqual(offer.title, rows[offer.ref])
+            self.assertIsNone(offer.source_title)
+            self.assertEqual(offer.positions, 7)
+        detail = source.fetch_detail(http, offers[0])
+        self.assertIsNone(detail.location)
+        self.assertEqual(detail.sections[0]["title"], "La convocatoria")
+        body = detail.sections[0]["html"]
+        for text in ("Resolución de 19 de noviembre", "Se convocan", "Contrato1", "Contrato7"):
+            self.assertIn(text, body)
 
     def test_ficha_con_convocatoria_y_boja(self):
         source = ifapa.IfapaSource(now=at(11, 15))

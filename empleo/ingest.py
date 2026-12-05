@@ -37,7 +37,7 @@ FAILING_TOO_LONG = timedelta(hours=2)
 # Fuentes caídas por su lado durante días: se siguen leyendo y saliendo en el resumen, pero no ponen la
 # lectura en rojo. Cuando vuelvan a leerse bien, el resumen pide quitarlas de aquí.
 PAUSED = {
-    "emasesa": "HTTP 403 desde el 19/11/2026 (mantenimiento)",
+    "emasesa": "HTTP 403 desde el 19/11/2026: comprobación anti-bots de Cloudflare, también desde una IP doméstica",
 }
 
 
