@@ -1,22 +1,12 @@
 {
- "adif": {
-  "desde": "2026-12-05T10:07:30+00:00",
-  "lecturas": 1,
-  "resultado": "error"
- },
  "emasesa": {
   "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 348,
+  "lecturas": 349,
   "resultado": "error"
  },
- "fisevi": {
-  "desde": "2026-12-05T10:07:30+00:00",
+ "uv": {
+  "desde": "2026-12-05T13:07:24+00:00",
   "lecturas": 1,
-  "resultado": "error"
- },
- "galiciasur": {
-  "desde": "2026-12-05T10:07:30+00:00",
-  "lecturas": 1,
-  "resultado": "error"
+  "resultado": "sin tiempo"
  }
 }
