@@ -457,7 +457,7 @@
  "141": {
   "apply_url": "https://iisgm.com/ofertas-de-empleo/141/ingeniero-a-para-adquisicion-de-datos-y-procesado-de-senales-pre-durante-y-post-procedimiento-113-2026",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:07:29+00:00",
   "code": null,
   "company": "IiSGM (Instituto de Investigación Sanitaria Gregorio Marañón)",
   "contract": null,
@@ -474,7 +474,7 @@
   "kind": null,
   "listed_deadline": "2026-12-04",
   "location": "Madrid",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-25",
   "parent_ref": null,
   "place": null,
@@ -502,7 +502,7 @@
   ],
   "source": "iisgm",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "INGENIERO/A PARA ADQUISICIÓN DE DATOS Y PROCESADO DE SEÑALES PRE, DURANTE Y POST PROCEDIMIENTO 113_2026",
   "url": "https://iisgm.com/ofertas-de-empleo/141/ingeniero-a-para-adquisicion-de-datos-y-procesado-de-senales-pre-durante-y-post-procedimiento-113-2026"
  },

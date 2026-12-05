@@ -317,7 +317,7 @@
  "18622": {
   "apply_url": "https://fisevi.com/licenciatura-o-grado-en-medicina-nivel-3-meces-master-ref-307-26-huvm/",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:07:29+00:00",
   "code": "307/26 HUVM",
   "company": "FISEVI",
   "contract": "Contrato indefinido de actividades científico-técnicas (art. 23 bis de la Ley 14/2011, de 1 de junio, de la Ciencia, la Tecnología y la Innovación)",
@@ -334,7 +334,7 @@
   "kind": null,
   "listed_deadline": "2026-12-04",
   "location": "Sevilla",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -346,7 +346,7 @@
   "sections": [],
   "source": "fisevi",
   "source_title": "Licenciatura o Grado en Medicina (NIVEL 3 MECES: MÁSTER) REF: 307/26 HUVM",
-  "status": "open",
+  "status": "closed",
   "title": "Licenciatura o Grado en Medicina (NIVEL 3 MECES: MÁSTER)",
   "url": "https://fisevi.com/licenciatura-o-grado-en-medicina-nivel-3-meces-master-ref-307-26-huvm/"
  },

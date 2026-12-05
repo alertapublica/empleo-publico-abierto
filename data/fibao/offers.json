@@ -142,7 +142,7 @@
  "1509": {
   "apply_url": "https://www.fibao.es/ofertas/ficha/1509/",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:07:29+00:00",
   "code": "94/2026",
   "company": "FIBAO",
   "contract": null,
@@ -159,7 +159,7 @@
   "kind": null,
   "listed_deadline": "2026-12-04",
   "location": "Andalucía",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -182,7 +182,7 @@
   ],
   "source": "fibao",
   "source_title": "94/2026.- Investigador/a en formación PEMP-0017-2026",
-  "status": "open",
+  "status": "closed",
   "title": "Investigador/a en formación PEMP-0017-2026",
   "url": "https://www.fibao.es/ofertas/ficha/1509/"
  },

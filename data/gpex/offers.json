@@ -61,7 +61,7 @@
  "2581": {
   "apply_url": "https://candidato.gpex.es/index.php?modulo=ofertas_publico&pagina=ver.php&id_oferta=2581",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:07:29+00:00",
   "code": "BC26366",
   "company": "GPEX",
   "contract": "Cubrir plaza temporal",
@@ -78,7 +78,7 @@
   "kind": null,
   "listed_deadline": "2026-12-04",
   "location": "Mérida (Badajoz)",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-27",
   "parent_ref": null,
   "place": null,
@@ -116,7 +116,7 @@
   ],
   "source": "gpex",
   "source_title": "BC26366 Personal Técnico Especialista Medio",
-  "status": "open",
+  "status": "closed",
   "title": "Personal Técnico Especialista Medio",
   "url": "https://candidato.gpex.es/index.php?modulo=ofertas_publico&pagina=ver.php&id_oferta=2581"
  }

@@ -185,7 +185,7 @@
  "10254": {
   "apply_url": "https://www.tmb.cat/ca/w/oferta-10254-operaris-material-mobil",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:07:29+00:00",
   "code": "10254",
   "company": "TMB",
   "contract": null,
@@ -202,7 +202,7 @@
   "kind": null,
   "listed_deadline": "2026-12-04",
   "location": "Barcelona",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-25",
   "parent_ref": null,
   "place": null,
@@ -225,7 +225,7 @@
   ],
   "source": "tmb",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Oferta 10254 Operaris/es Material Mòbil",
   "url": "https://www.tmb.cat/ca/w/oferta-10254-operaris-material-mobil"
  },

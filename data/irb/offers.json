@@ -282,7 +282,7 @@
  "8671061": {
   "apply_url": "https://recruitment.irbbarcelona.org/jobs/8671061-ai-software-engineer-research-assistant-ref-lab-26-18",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:07:29+00:00",
   "code": "LAB/26/18",
   "company": "IRB Barcelona",
   "contract": null,
@@ -297,7 +297,7 @@
   "kind": null,
   "listed_deadline": "2026-12-04",
   "location": "Barcelona",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -315,7 +315,7 @@
   ],
   "source": "irb",
   "source_title": "AI Software Engineer (Research Assistant) (Ref. LAB/26/18)",
-  "status": "open",
+  "status": "closed",
   "title": "AI Software Engineer (Research Assistant)",
   "url": "https://recruitment.irbbarcelona.org/jobs/8671061-ai-software-engineer-research-assistant-ref-lab-26-18"
  },

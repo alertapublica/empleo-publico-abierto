@@ -1280,7 +1280,7 @@
  "2026-cp-286": {
   "apply_url": "https://sede.udc.gal/services/electronic_board/EXP2026/012935",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:07:29+00:00",
   "code": "2026/CP/286",
   "company": "Universidade da Coruña",
   "contract": null,
@@ -1297,7 +1297,7 @@
   "kind": null,
   "listed_deadline": null,
   "location": "Galicia",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -1325,7 +1325,7 @@
   ],
   "source": "udc",
   "source_title": "Convoc. contratación 2026/CP/286 CICA",
-  "status": "open",
+  "status": "closed",
   "title": "Técnico/a de Apoio á Investigación a tempo completo · CICA",
   "url": "https://sede.udc.gal/services/electronic_board/EXP2026/012935"
  },

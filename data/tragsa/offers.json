@@ -752,7 +752,7 @@
  "56154": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=56154",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:07:29+00:00",
   "code": "56154",
   "company": "Tragsatec",
   "contract": null,
@@ -767,7 +767,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-04",
   "location": "Barcelona",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -835,7 +835,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Arquitectos/as Técnicos/as - Asistencia técnica en trabajos de arquitectura, infraestructuras y seguimiento de obras (Varias Provincias)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=56154"
  },
@@ -2242,6 +2242,108 @@
   "status": "closed",
   "title": "Titulados/as Universitarios/as - Observadores/as científicos/as a bordo de buques pesqueros palangreros - Flota española en aguas no españolas de palangre del Atlántico, Índico y/o Pacífico",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=56995"
+ },
+ "57006": {
+  "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=57006",
+  "category": "Específica",
+  "closed_at": null,
+  "code": "57006",
+  "company": "Tragsa",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-21",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": "Tenerife",
+  "detail_ok": true,
+  "detail_version": 3,
+  "family": "Técnicos Titulados",
+  "first_seen": "2026-12-05T07:07:29+00:00",
+  "id": "tragsa:57006",
+  "kind": "temporal",
+  "listed_deadline": "2026-12-21",
+  "location": "Sta. Cruz de Tenerife",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": "Sta. Cruz de Tenerife",
+  "portal_tries": 1,
+  "positions": 1,
+  "published_on": "2026-12-04",
+  "ref": "57006",
+  "region": "Canarias",
+  "sections": [
+   {
+    "html": "<p>Empresa de Transformación Agraria, S.A., S.M.E., M.P., empresa matriz del GRUPO TRAGSA, especializada en trabajos relacionados con el desarrollo del medio rural y conservación de la naturaleza, busca incorporar 1 Diplomatura, Ingeniería Técnica o Grado universitario - servicio de limpieza (Sta. Cruz de Tenerife)</p>",
+    "level": 2,
+    "title": "Proyecto/ Motivo contratación"
+   },
+   {
+    "html": "<ul><li>Sta. Cruz de Tenerife</li></ul>",
+    "level": 2,
+    "title": "Lugar de Trabajo"
+   },
+   {
+    "html": "<ul><li>Gestión de personal. Supervisores/as y administrativo/as</li><li>Gestión de compras. Licitaciones de productos y materiales</li><li>Control de incidencias, bajas, cuadrantes y turnos.</li><li>Gestión de cliente y cuenta de gestión</li><li>Realizar desplazamientos fruto de su área de responsabilidad</li></ul>",
+    "level": 2,
+    "title": "Funciones y Tareas"
+   },
+   {
+    "html": "<p>El cumplimiento de los requisitos y/o méritos deberá justificarse mediante la realización de pruebas de valoración y/o adjuntando la documentación necesaria en el apartado “Anexos” del cuestionario de inscripción. El Grupo Tragsa se reserva la facultad de solicitar en cualquier momento del proceso los documentos acreditativos de los datos consignados en la solicitud, así como de requerir la ampliación de la información contenida en el curriculum vitae, siempre que esta sea necesaria para la acreditación de los requisitos y/o méritos detallados en la vacante ofertada.</p>FormaciónTitulación<ul><li>Posesión Ingeniería Técnica industrial, Arquitectura Técnica o Grado/Diplomatura en Ciencias empresariales / Turismo / Graduado Social / Relaciones Laborales (Nivel 2 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades)</li></ul>Experiencia Previa<ul><li>Al menos 2 años de experiencia labores de gestión en administración pública, constructora o empresa de servicios (se comprobará en valoración técnica)</li></ul>Otros Requisitos Imprescindibles<ul><li>Carnet de conducir B en vigor (adjuntar)</li></ul>",
+    "level": 2,
+    "title": "Requisitos Específicos"
+   },
+   {
+    "html": "Titulación<ul><li>Posesión Ingeniería Técnica industrial, Arquitectura Técnica o Grado/Diplomatura en Ciencias empresariales / Turismo / Graduado Social / Relaciones Laborales (Nivel 2 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades)</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Posesión Ingeniería Técnica industrial, Arquitectura Técnica o Grado/Diplomatura en Ciencias empresariales / Turismo / Graduado Social / Relaciones Laborales (Nivel 2 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades)</li></ul>",
+    "level": 3,
+    "title": "Titulación"
+   },
+   {
+    "html": "<ul><li>Al menos 2 años de experiencia labores de gestión en administración pública, constructora o empresa de servicios (se comprobará en valoración técnica)</li></ul>",
+    "level": 3,
+    "title": "Experiencia Previa"
+   },
+   {
+    "html": "<ul><li>Carnet de conducir B en vigor (adjuntar)</li></ul>",
+    "level": 3,
+    "title": "Otros Requisitos Imprescindibles"
+   },
+   {
+    "html": "FormaciónFormación Complementaria<ul><li>Prevención de Riesgos Laborales - Adjuntar certificado/diploma (se comprobará en valoración técnica)</li><li>Gestión de Recursos Humanos y Personas - Adjuntar certificado/diploma</li></ul>Experiencia Previa<ul><li>Desde 1 año Hasta 3 años realizando funciones como gestor/a de contratos de limpieza o servicios (se comprobará en valoración técnica)</li><li>Desde 1 año Hasta 3 años de experiencia en en administración publica o empresa publica (se comprobará en valoración técnica)</li></ul>",
+    "level": 2,
+    "title": "Méritos (Valorables)"
+   },
+   {
+    "html": "Formación Complementaria<ul><li>Prevención de Riesgos Laborales - Adjuntar certificado/diploma (se comprobará en valoración técnica)</li><li>Gestión de Recursos Humanos y Personas - Adjuntar certificado/diploma</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Prevención de Riesgos Laborales - Adjuntar certificado/diploma (se comprobará en valoración técnica)</li><li>Gestión de Recursos Humanos y Personas - Adjuntar certificado/diploma</li></ul>",
+    "level": 3,
+    "title": "Formación Complementaria"
+   },
+   {
+    "html": "<ul><li>Desde 1 año Hasta 3 años realizando funciones como gestor/a de contratos de limpieza o servicios (se comprobará en valoración técnica)</li><li>Desde 1 año Hasta 3 años de experiencia en en administración publica o empresa publica (se comprobará en valoración técnica)</li></ul>",
+    "level": 3,
+    "title": "Experiencia Previa"
+   },
+   {
+    "html": "<ul><li>Se ofrece:<br/><br/>- Se ofrece contrato de duración determinada estimada de 8 meses con posibilidad de prórroga hasta un máximo de 12 meses en total, si procede<br/><br/>- Jornada completa .<br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 04/12/26  hasta el próximo 21/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 12 horas del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf “</li></ul>",
+    "level": 2,
+    "title": "Observaciones"
+   }
+  ],
+  "source": "tragsa",
+  "source_title": null,
+  "status": "open",
+  "title": "Diplomatura, Ingeniería Técnica o Grado universitario - servicio de limpieza (Sta. Cruz de Tenerife)",
+  "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=57006"
  },
  "57012": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=57012",
@@ -24084,7 +24186,7 @@
  "58544": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58544",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:07:29+00:00",
   "code": "58544",
   "company": "Tragsatec",
   "contract": null,
@@ -24099,7 +24201,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-04",
   "location": "Embarcado/a en Buque Oceanográfico",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-10-30",
   "parent_ref": null,
   "place": null,
@@ -24182,7 +24284,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Primer/a Oficial/a de Máquinas (Buque Oceanográfico)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58544"
  },
@@ -25300,7 +25402,7 @@
  "58566": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58566",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:07:29+00:00",
   "code": "58566",
   "company": "Tragsatec",
   "contract": null,
@@ -25317,7 +25419,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-04",
   "location": "Comunidad de Madrid",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-20",
   "parent_ref": null,
   "place": "Madrid",
@@ -25395,7 +25497,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Administrativo/a - Apoyo Sanidad (Madrid)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58566"
  },
@@ -26409,7 +26511,7 @@
  "58587": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58587",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:07:29+00:00",
   "code": "58587",
   "company": "Tragsatec",
   "contract": null,
@@ -26426,7 +26528,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-04",
   "location": "Comunidad de Madrid",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-20",
   "parent_ref": null,
   "place": "Madrid",
@@ -26499,7 +26601,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Jefe/a de Proyecto - Formación para el empleo (Madrid)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58587"
  },
@@ -29768,7 +29870,7 @@
  "58642": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58642",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:07:29+00:00",
   "code": "58642",
   "company": "Tragsatec",
   "contract": null,
@@ -29785,7 +29887,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-04",
   "location": "Comunidad de Asturias",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-20",
   "parent_ref": null,
   "place": "Oviedo",
@@ -29863,7 +29965,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Veterinario/a (sustitución) - Campaña de saneamiento ganadero (Asturias)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58642"
  },
@@ -33235,7 +33337,7 @@
  "58697": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58697",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:07:29+00:00",
   "code": "58697",
   "company": "Tragsatec",
   "contract": null,
@@ -33252,7 +33354,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-04",
   "location": "Comunidad de Illes Balears",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-20",
   "parent_ref": null,
   "place": "Palma de Mallorca, Islas Baleares",
@@ -33335,7 +33437,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Ingeniero/a Agrónomo/a o Licenciado/a o Graduado/a + Máster Oficial en Ciencias Ambientales o Biología o Geografía - Controles de Campo (Palma de Mallorca, Islas Baleares)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58697"
  },
@@ -34128,7 +34230,7 @@
  "58715": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58715",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:07:29+00:00",
   "code": "58715",
   "company": "Tragsatec",
   "contract": null,
@@ -34145,7 +34247,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-04",
   "location": "Comunidad de Asturias",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-23",
   "parent_ref": null,
   "place": "Oviedo",
@@ -34223,14 +34325,14 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Ingeniero/a Técnico/a o Graduado/a en Ingeniería Agrícola y/o Forestal - Apoyo Concentración Parcelaria de Merás (Asturias)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58715"
  },
  "58716": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58716",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:07:29+00:00",
   "code": "58716",
   "company": "Tragsatec",
   "contract": null,
@@ -34247,7 +34349,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-04",
   "location": "Comunidad de Asturias",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-20",
   "parent_ref": null,
   "place": "Oviedo",
@@ -34325,7 +34427,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Graduado/a en Ingeniería Agrícola y/o Forestal (prácticas) - Apoyo Concentración Parcelaria de Merás (Asturias)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58716"
  },
@@ -34629,7 +34731,7 @@
  "58720": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58720",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:07:29+00:00",
   "code": "58720",
   "company": "Tragsatec",
   "contract": null,
@@ -34646,7 +34748,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-04",
   "location": "Comunidad de Asturias",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-23",
   "parent_ref": null,
   "place": "Oviedo",
@@ -34719,7 +34821,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Ingenieros/as Agrónomos/as, Ingenieros/as de Montes o Licenciados/as (graduados/as con máster) en Geografía, Ciencias Ambientales o SIG - Apoyo gestión SIGPAC (Asturias)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58720"
  },
@@ -35635,7 +35737,7 @@
  "58734": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58734",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:07:29+00:00",
   "code": "58734",
   "company": "Tragsatec",
   "contract": null,
@@ -35652,7 +35754,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-04",
   "location": "València/Valencia",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-20",
   "parent_ref": null,
   "place": "Valencia",
@@ -35735,7 +35837,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Ingeniero/a Telecomunicaciones - Proyecto de emergencias (Valencia)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58734"
  },
@@ -36337,7 +36439,7 @@
  "58743": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58743",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:07:29+00:00",
   "code": "58743",
   "company": "Tragsa",
   "contract": null,
@@ -36354,7 +36456,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-04",
   "location": "Mallorca",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-20",
   "parent_ref": null,
   "place": null,
@@ -36432,7 +36534,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Graduado/a en Biología, Ciencias Ambientales, del Mar o Geografía - Apoyo Coordinación Ambiental (Mallorca) (Contrato Formativo)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58743"
  },
@@ -37364,7 +37466,7 @@
  "58759": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58759",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:07:29+00:00",
   "code": "58759",
   "company": "Tragsatec",
   "contract": null,
@@ -37381,7 +37483,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-04",
   "location": "València/Valencia",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-20",
   "parent_ref": null,
   "place": "Valencia",
@@ -37464,7 +37566,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Licenciado/a o Graduado/a + Máster Oficial (Plan Bolonia) en Periodismo, Ciencias de la Información o Comunicación Audiovisual - Proyectos Emergencias (Valencia)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58759"
  },
@@ -37883,7 +37985,7 @@
  "58766": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58766",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:07:29+00:00",
   "code": "58766",
   "company": "Tragsatec",
   "contract": null,
@@ -37900,7 +38002,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-04",
   "location": "Sede Madrid Tragsatec",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-20",
   "parent_ref": null,
   "place": "Madrid",
@@ -37978,7 +38080,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Técnico/a Formulación y Desarrollo de componentes transversales - FCAS (Madrid)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58766"
  },
@@ -38097,7 +38199,7 @@
  "58774": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58774",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:07:29+00:00",
   "code": "58774",
   "company": "Tragsatec",
   "contract": null,
@@ -38114,7 +38216,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-04",
   "location": "Sede Madrid Tragsatec",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-20",
   "parent_ref": null,
   "place": "Madrid",
@@ -38192,7 +38294,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Arquitectos/as, Ingenieros/as o Ingenieros/as Técnicos/as/Graduados/as en Ingeniería + Máster Oficial en Ingeniería - Apoyo a Coordinación de Equipo Alojamientos Turísticos (Madrid)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58774"
  },
@@ -38520,7 +38622,7 @@
  "58781": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58781",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:07:29+00:00",
   "code": "58781",
   "company": "Tragsatec",
   "contract": null,
@@ -38537,7 +38639,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-04",
   "location": "València/Valencia",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-20",
   "parent_ref": null,
   "place": null,
@@ -38620,7 +38722,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Arquitecto/a Técnico/a o Graduado/a Ingeniería de la Edificación – Proyectos Emergencias (Valencia).",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58781"
  },
@@ -40909,7 +41011,7 @@
  "58817": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58817",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:07:29+00:00",
   "code": "58817",
   "company": "Tragsa",
   "contract": null,
@@ -40926,7 +41028,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-04",
   "location": "Ourense",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-20",
   "parent_ref": null,
   "place": "Ourense",
@@ -41009,7 +41111,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Diplomado/a, Ingeniero/a Técnico/a o Graduado/a- Informática (Ourense)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTI&jobid=58817"
  },
@@ -42282,7 +42384,7 @@
  "58836": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58836",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:07:29+00:00",
   "code": "58836",
   "company": "Tragsatec",
   "contract": null,
@@ -42299,7 +42401,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-04",
   "location": "Madrid",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-20",
   "parent_ref": null,
   "place": "Madrid",
@@ -42382,7 +42484,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Arquitecto/a - Redacción de Proyectos BIM (Madrid)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58836"
  },
@@ -43247,7 +43349,7 @@
  "58851": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58851",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:07:29+00:00",
   "code": "58851",
   "company": "Tragsatec",
   "contract": null,
@@ -43264,7 +43366,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-04",
   "location": "Mallorca",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-20",
   "parent_ref": null,
   "place": "Mallorca",
@@ -43342,7 +43444,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Ingeniero/a Agrónomo/a o Ingeniero/a de Montes - Soporte Técnico (Mallorca)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58851"
  },
@@ -44538,7 +44640,7 @@
  "58889": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58889",
   "category": "Específica",
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:07:29+00:00",
   "code": "58889",
   "company": "Tragsatec",
   "contract": null,
@@ -44555,7 +44657,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-04",
   "location": "Embarcado/a en Buque Oceanográfico",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-27",
   "parent_ref": null,
   "place": null,
@@ -44638,7 +44740,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Segundo/a Oficial/a de Máquinas (Buque Oceanográfico)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58889"
  },

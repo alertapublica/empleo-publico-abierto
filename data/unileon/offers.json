@@ -211,7 +211,7 @@
  "112652": {
   "apply_url": "https://www.unileon.es/convocatorias-ptgas-pdi/convocatoria-de-plaza-de-personal-con-cargo-al-proyecto-u283-personal-0",
   "category": "Personal investigador",
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:07:29+00:00",
   "code": "U283",
   "company": "Universidad de León",
   "contract": null,
@@ -228,7 +228,7 @@
   "kind": null,
   "listed_deadline": "2026-12-04",
   "location": "Castilla y León",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-26",
   "parent_ref": null,
   "place": null,
@@ -246,7 +246,7 @@
   ],
   "source": "unileon",
   "source_title": "Convocatoria de Plaza de Personal con cargo al Proyecto U283. Personal Investigador",
-  "status": "open",
+  "status": "closed",
   "title": "Personal investigador · Proyecto U283",
   "url": "https://www.unileon.es/convocatorias-ptgas-pdi/convocatoria-de-plaza-de-personal-con-cargo-al-proyecto-u283-personal-0"
  },
