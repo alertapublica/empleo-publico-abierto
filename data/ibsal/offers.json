@@ -2,7 +2,7 @@
  "29985": {
   "apply_url": "https://ibsal.es/convocatorias/ref-45_2026-investigador-r2-postdoctoral/",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-06T07:07:29+00:00",
   "code": null,
   "company": "FIBSAL",
   "contract": "Contrato Indefinido: actividades científicas- técnicas (art 23. Bis de la ley 14/2011 LCTI)",
@@ -19,7 +19,7 @@
   "kind": null,
   "listed_deadline": "2026-12-05",
   "location": "Salamanca",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -37,7 +37,7 @@
   ],
   "source": "ibsal",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Ref.45_2026. Investigador R2 Postdoctoral",
   "url": "https://ibsal.es/convocatorias/ref-45_2026-investigador-r2-postdoctoral/"
  },
