@@ -1,17 +1,27 @@
 {
- "emasesa": {
-  "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 355,
+ "adif": {
+  "desde": "2026-12-06T19:07:30+00:00",
+  "lecturas": 1,
   "resultado": "error"
  },
- "fgv": {
-  "desde": "2026-12-06T16:07:25+00:00",
+ "emasesa": {
+  "desde": "2026-11-19T08:07:34+00:00",
+  "lecturas": 356,
+  "resultado": "error"
+ },
+ "fisevi": {
+  "desde": "2026-12-06T19:07:30+00:00",
+  "lecturas": 1,
+  "resultado": "error"
+ },
+ "galiciasur": {
+  "desde": "2026-12-06T19:07:30+00:00",
   "lecturas": 1,
   "resultado": "error"
  },
  "idis": {
   "desde": "2026-12-06T07:07:29+00:00",
-  "lecturas": 4,
+  "lecturas": 5,
   "resultado": "error"
  }
 }
