@@ -177,7 +177,7 @@
   "kind": null,
   "listed_deadline": "2026-12-31",
   "location": "Barcelona",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -568,5 +568,47 @@
   "status": "open",
   "title": "Health & Safety Technician",
   "url": "https://recruitment.irbbarcelona.org/jobs/8818123-health-safety-technician-ref-ad-26-16"
+ },
+ "8849137": {
+  "apply_url": "https://recruitment.irbbarcelona.org/jobs/8849137-data-analysis-expert-ref-cf-26-07",
+  "category": null,
+  "closed_at": null,
+  "code": "CF/26/07",
+  "company": "IRB Barcelona",
+  "contract": null,
+  "country": null,
+  "deadline": "2027-01-25",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-07T13:37:22+00:00",
+  "id": "irb:8849137",
+  "kind": null,
+  "listed_deadline": "2027-01-25",
+  "location": "Cataluña",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": 1,
+  "published_on": "2026-12-07",
+  "ref": "8849137",
+  "region": "Cataluña",
+  "sections": [
+   {
+    "html": "<p><strong>The Bioinformatics / Biostatistics Unit collaborates with the IRB Barcelona’s community in the design and analysis of their experiments, either in vivo, in vitro or in silico. The unit is committed to providing a competitive advantage by developing tailored solutions and conducting methodological research.</strong>To do so, we engage in bioinformatics and statistical consulting from experimental design to publication, resulting in close collaborations with experimentalists in every stage of the way. We have an outstanding record of publications in high impact journals and offer a unique environment for practicing the most exciting science.</p><p><strong>IRB Barcelona is seeking a dedicated Data Analysis Expert (Research Technology Platform Expert) to support our Biostatistics/Bioinformatics Core Facility. </strong>The successful candidate will participate in data analysis and methodology development for diverse data types and research projects. This role will take part in experimental design, data processing, analysis and interpretation of results, and will offer consultation for researchers at IRB Barcelona. Moreover, she/he will actively participate in teaching of statistics courses and will help setup and apply best practices for data management and reproducible science.</p><p><strong><br/></strong></p><p><strong>KEY RESPONSABILITIES </strong></p><ul><li><p>Provide support in biological data analysis: process and analyze data from diverse platforms such as next generation sequencing, clinical databases, proteomics, single cell data, etc.</p></li><li><p>Develop tailored solutions and cutting-edge methodology for the analysis of data in collaboration with experimental researchers.</p></li><li><p>Provide access, manage information and analyze data from public databases such as dbSNP, 1000 genomes, GWAS, GEO, TCGA.</p></li><li><p>Provide statistical consulting to the IRB's community.</p></li></ul><p><strong>YOU HAVE</strong></p><p><strong>Experience</strong>:</p><ul><li><p>Programming experience in R and python for applied statistical analyses</p></li><li><p>Experience in analyzing next generation sequencing data</p></li><li><p>Experience in linear models and experimental design</p></li></ul><p><strong>Qualifications</strong>:</p><ul><li><p>Masters degree in Statistics, bioinformatics, computational biology or related fields</p></li></ul><p><strong>Languages:</strong></p><ul><li><p>Excellent use of written and spoken English</p></li><li><p>Spanish and Catalan in professional setting</p></li></ul><p><strong>Technical Skills:</strong></p><ul><li><p>Professional programming in R and/or python</p></li><li><p>Ability to apply statistical concepts to biological settings</p></li></ul><p><strong>Competences:</strong></p><ul><li><p>Good communication skills and ability to learn new biological concepts</p></li><li><p>Ability to work in multiple projects simultaneously</p></li><li><p>Excellent interpersonal and communication skills.</p></li><li><p>Highly motivated and collaborative person.</p></li><li><p>Willing to keep on learning.</p></li><li><p>Ability to work independently in a demanding research environment.</p></li></ul><p><strong>YOU MIGHT ALSO HAVE</strong></p><ul><li><p>Experience in analyzing single cell or spatial data; and/or</p></li><li><p>Experience in managing data according to best practices in the field; and/or</p></li><li><p>Use of AI as an aid for programming, literature mining or analyzing of genomic data. </p></li></ul><p><strong>WHAT WE OFFER:</strong></p><p><strong>To be a part a part of something meaningful: </strong>We are a biomedical research centre that tirelessly works to achieve a society free of diseases. Our mission is to carry out research of excellence to cure cancer and other diseases linked to ageing.</p><p><strong>Good Working conditions: Permanent Contract (contrato de actividades científico-técnicas) linked to the scientific and technical activities of the Biostatistics/Bioinformatics Core Facility. Flexible remote schedule. </strong>Employed in compliance with Spanish legislation and regulations under a full-time contract. Employees receive the benefits of the Spanish Social Security system covering sickness, maternity/paternity leave and injuries at work.</p><p><strong>Competitive salary: </strong>commensurate with experience and qualifications.</p><p><strong>International Environment: </strong>we are home to nearly 500 researchers, technical and support staff from 45 countries.</p><p><strong>Multidisciplinary Research: </strong>Research of excellence at the unique interface between biology, chemistry, and structural and computational biology.</p><p><strong>Continuous Training:</strong> Transversal and general training is offered to our community (examples include research seminars, conferences, training in time management, scientific integrity, gender equality, health and safety, languages courses and emotional wellbeing).</p><p><strong>Relocation &amp; Visa Assistance: </strong>Trained staff provides support on visa paperwork, administrative requirements, and practical information on living and working in Barcelona, etc.</p><p><strong>Social Life: </strong>We like to have fun. We promote several activities, like a Football League, an annual skiing trip, a Mountaineering Club, a Running Club and \"Cool-off sessions\", where members meet informally for drinks, snacks and scientific discussions.</p><p><strong>Fairness: </strong>Our recruitment is open, transparent and merit-based, and all applicants compete on the same terms. We are an Equal Opportunity Employer and all qualified applicants are considered for employment without regard to race, colour, religion, age, sex, sexual orientation, gender identity, nationality, ethnic origin or disability.</p><p><strong>HOW TO APPLY &amp; SELECTION PROCESS:</strong></p><ul><li><p><strong>Deadline for applications</strong>: 25/01/2027 (If no suitable candidate is found, the deadline will be extended) </p></li><li><p><strong>Number of positions available</strong>: <em>1</em></p></li><li><p><strong>Selection process:</strong></p><ul><li><p><strong>Pre-selection</strong>: Will be based on CV, motivation letter &amp; experience.</p></li></ul><ul><li><p><strong>Interviews</strong>: Short-listed candidates will be interviewed.</p></li></ul><ul><li><p><strong>Job offer</strong>: Will be sent to the successful candidate after the interview. </p></li></ul></li></ul><p>IRB BARCELONA endorses the Requirements and Principles of the European Charter for Researchers, the Code of Conduct for the Recruitment of Researchers, and Open, Transparent, Merit-based recruitment promoted by the European Commission and follows Equal Opportunities policies.</p><p>On 9 December, 2014, IRB Barcelona was awarded the \"HR Excellence in Research\" logo. This recognition reflects the commitment of the Institute to the continuous improvement of its human resources policies in line with the Charter &amp; Code. The Institute works to ensure fair and transparent recruitment and appraisal procedures.</p><p>Please check our <a href=\"https://www.irbbarcelona.org/sites/default/files/2025-09/POL-HR-2_Open_transparent_and_merit-based_Recruitment_OTM-R_Policy.pdf\">Recruitment Policy</a>.</p><p><em>Note: The strengths and weaknesses of the applications will be provided upon request.</em></p><p><strong>ABOUT IRB BARCELONA,</strong></p><p>Created in 2005 by the Generalitat de Catalunya (Government of Catalonia) and the University of Barcelona, IRB Barcelona, a Severo Ochoa Centre of Excellence since the first call in 2011, has received the accreditation four consecutive times.</p><p>The institute is devoted to conducting research of excellence in biomedicine and to transferring results to clinical practice, thus improving people’s quality of life, while simultaneously promoting the training of outstanding researchers, technology transfer, and public communication of science. Its 27 laboratories and 9 core facilities address basic questions in biology and are oriented towards diseases such as cancer, metastasis, Alzheimer’s, diabetes, and rare conditions.</p><p>IRB Barcelona is an international centre that hosts 500 members from 45 nationalities. It is located in the Barcelona Science Park. IRB Barcelona forms part of the Barcelona Institute of Science and Technology (BIST) and the “Xarxa de Centres de Recerca de Catalunya” (CERCA).<br/></p>",
+    "level": 2,
+    "title": "The position"
+   }
+  ],
+  "source": "irb",
+  "source_title": "Data Analysis Expert (Ref. CF/26/07)",
+  "status": "open",
+  "title": "Data Analysis Expert",
+  "url": "https://recruitment.irbbarcelona.org/jobs/8849137-data-analysis-expert-ref-cf-26-07"
  }
 }
