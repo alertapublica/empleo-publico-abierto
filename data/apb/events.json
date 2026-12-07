@@ -42,5 +42,10 @@
   "before": "2026-11-25",
   "kind": "deadline_changed",
   "offer": "apb:responsable-d-ordenacio-i-gestio-grafica-del-domini-public"
+ },
+ {
+  "at": "2026-12-07T12:07:26+00:00",
+  "kind": "closed",
+  "offer": "apb:responsable-de-domini-public"
  }
 ]

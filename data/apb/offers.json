@@ -57,7 +57,7 @@
  "responsable-de-domini-public": {
   "apply_url": "https://seleccio.portdebarcelona.cat/es/web/seleccio/responsable-de-domini-public",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-07T12:07:26+00:00",
   "code": null,
   "company": "Autoridad Portuaria de Barcelona",
   "contract": null,
@@ -72,7 +72,7 @@
   "kind": "indefinido",
   "listed_deadline": "2026-12-07",
   "location": "Barcelona",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -105,7 +105,7 @@
   ],
   "source": "apb",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Responsable de Dominio Público (especialidad económica)",
   "url": "https://seleccio.portdebarcelona.cat/es/web/seleccio/responsable-de-domini-public"
  },
