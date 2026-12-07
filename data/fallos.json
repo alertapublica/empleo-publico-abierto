@@ -1,27 +1,17 @@
 {
- "adif": {
-  "desde": "2026-12-07T06:07:30+00:00",
-  "lecturas": 1,
-  "resultado": "error"
- },
- "cimus": {
-  "desde": "2026-12-07T06:07:30+00:00",
-  "lecturas": 1,
-  "resultado": "error"
- },
  "emasesa": {
   "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 359,
+  "lecturas": 360,
   "resultado": "error"
  },
- "etsa": {
-  "desde": "2026-12-07T06:07:30+00:00",
+ "fgv": {
+  "desde": "2026-12-07T06:37:23+00:00",
   "lecturas": 1,
   "resultado": "error"
  },
  "idis": {
   "desde": "2026-12-06T07:07:29+00:00",
-  "lecturas": 8,
+  "lecturas": 9,
   "resultado": "error"
  }
 }
