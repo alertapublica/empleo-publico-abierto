@@ -1,7 +1,12 @@
 {
  "emasesa": {
   "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 383,
+  "lecturas": 384,
+  "resultado": "error"
+ },
+ "idisna": {
+  "desde": "2026-12-07T21:07:31+00:00",
+  "lecturas": 1,
   "resultado": "error"
  }
 }
