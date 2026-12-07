@@ -2027,7 +2027,7 @@
  "FU-380/2026": {
   "apply_url": "https://www.clinicbarcelona.org/uploads/media/default/0023/75/b0e01a5d856f37d4460dcc6247af414eab15116f.pdf",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-07T05:07:27+00:00",
   "code": "FU-380/2026",
   "company": "FRCB-IDIBAPS",
   "contract": null,
@@ -2044,7 +2044,7 @@
   "kind": null,
   "listed_deadline": "2026-12-06",
   "location": "Barcelona",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -2062,7 +2062,7 @@
   ],
   "source": "idibaps",
   "source_title": "[FRCB-IDIBAPS] Infermer/a pel grup Hematologia (Convocatòria FU-380/2026)",
-  "status": "open",
+  "status": "closed",
   "title": "Infermer/a pel grup Hematologia",
   "url": "https://www.clinicbarcelona.org/uploads/media/default/0023/75/b0e01a5d856f37d4460dcc6247af414eab15116f.pdf"
  },

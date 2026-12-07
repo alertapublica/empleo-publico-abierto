@@ -72,5 +72,10 @@
   "before": "2026-12-06",
   "kind": "deadline_changed",
   "offer": "idival:1506"
+ },
+ {
+  "at": "2026-12-07T05:07:27+00:00",
+  "kind": "closed",
+  "offer": "idival:1505"
  }
 ]

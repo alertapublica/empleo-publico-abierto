@@ -18,6 +18,24 @@
   "url": "https://www.cesce.es/documents/20122/19820672/Convocatoria+%28AR2+-2026%29.pdf/5ecb7650-ccc9-ac98-9548-2226cb0c60e9?t=1793174899666",
   "via": "tasa"
  },
+ "cesce:0e90da0149db": {
+  "access": null,
+  "apply_url": null,
+  "contract": "indefinido",
+  "date": "2026-11-24",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-12-07T05:07:27+00:00",
+  "location": null,
+  "process": "CONVOCATORIA DEL 24 DE NOVIEMBRE DE 2026 DE PROCESO DE SELECCIÓN PARA CONTRATACIÓN INDEFINIDA DE UN PUESTO DE TÉCNICO DE PRODUCTO (EN EL MARCO DE LA TASA DE REPOSICIÓN ESPECÍFICA AUTORIZADA 2026)",
+  "process_url": "https://www.cesce.es/es/corporativo/trabaja-en-cesce",
+  "source": "cesce",
+  "state": "curso",
+  "system": null,
+  "title": "Convocatoria",
+  "url": "https://www.cesce.es/documents/20122/20109437/Convocatoria+%28TP-+2026%29.pdf/09b82075-aaa5-254e-96b9-0bbdc4c8b925?t=1795524127117",
+  "via": "tasa"
+ },
  "cesce:116cb855716b": {
   "access": null,
   "apply_url": null,

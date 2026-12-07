@@ -425,7 +425,7 @@
  "18640": {
   "apply_url": "https://fisevi.com/ingenieria-del-software-ingenieria-informatica-ingenieria-de-sistemas-ingenieria-biomedica-ingenieria-de-la-salud-o-titulaciones-afines-nivel-2-meces-grado-ref-314-26-ibis/",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-07T05:07:27+00:00",
   "code": "314/26 IBiS",
   "company": "FISEVI",
   "contract": "Contrato indefinido de actividades científico-técnicas (art. 23 bis de la Ley 14/2011, de 1 de junio, de la Ciencia, la Tecnología y la Innovación)",
@@ -442,7 +442,7 @@
   "kind": null,
   "listed_deadline": "2026-12-06",
   "location": "Sevilla",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -454,7 +454,7 @@
   "sections": [],
   "source": "fisevi",
   "source_title": "Ingeniería del Software, Ingeniería Informática, Ingeniería de Sistemas, Ingeniería Biomédica, Ingeniería de la Salud o titulaciones afines (NIVEL 2 MECES: GRADO) REF: 314/26 IBiS",
-  "status": "open",
+  "status": "closed",
   "title": "Ingeniería del Software, Ingeniería Informática, Ingeniería de Sistemas, Ingeniería Biomédica, Ingeniería de la Salud o titulaciones afines (NIVEL 2 MECES: GRADO)",
   "url": "https://fisevi.com/ingenieria-del-software-ingenieria-informatica-ingenieria-de-sistemas-ingenieria-biomedica-ingenieria-de-la-salud-o-titulaciones-afines-nivel-2-meces-grado-ref-314-26-ibis/"
  },

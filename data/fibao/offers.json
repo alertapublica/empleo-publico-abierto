@@ -189,7 +189,7 @@
  "1510": {
   "apply_url": "https://www.fibao.es/ofertas/ficha/1510/",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-07T05:07:27+00:00",
   "code": "95/2026",
   "company": "FIBAO",
   "contract": null,
@@ -206,7 +206,7 @@
   "kind": null,
   "listed_deadline": "2026-12-06",
   "location": "Andalucía",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -229,7 +229,7 @@
   ],
   "source": "fibao",
   "source_title": "95/2026.- Investigador/a en formación, Fundación Mutua Madrileña",
-  "status": "open",
+  "status": "closed",
   "title": "Investigador/a en formación, Fundación Mutua Madrileña",
   "url": "https://www.fibao.es/ofertas/ficha/1510/"
  },

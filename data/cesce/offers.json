@@ -156,7 +156,7 @@
  "20109662": {
   "apply_url": "https://www.cesce.es/es/corporativo/trabaja-en-cesce",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-07T05:07:27+00:00",
   "code": null,
   "company": "CESCE",
   "contract": null,
@@ -173,7 +173,7 @@
   "kind": "indefinido",
   "listed_deadline": "2026-12-06",
   "location": null,
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -201,7 +201,7 @@
   ],
   "source": "cesce",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Técnico de producto",
   "url": "https://www.cesce.es/es/corporativo/trabaja-en-cesce"
  }
