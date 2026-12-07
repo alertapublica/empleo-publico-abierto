@@ -1,4 +1,56 @@
 {
+ "2026-pi102": {
+  "apply_url": "https://ssp.ua.es/es/selecinvest/03-personal-investigador/2026/pi102/convocatoria-i-pi-102-26.html",
+  "category": "Investigador/a Colaborador/a",
+  "closed_at": null,
+  "code": "I-PI 102-26",
+  "company": "Universidad de Alicante",
+  "contract": "contratación indefinida",
+  "country": null,
+  "deadline": "2026-12-22",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": "Instituto Universitario de Materiales",
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-07T08:07:27+00:00",
+  "id": "ua:2026-pi102",
+  "kind": "indefinido",
+  "listed_deadline": "2026-12-22",
+  "location": "Comunitat Valenciana",
+  "missed_runs": 0,
+  "opens_on": "2026-12-09",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 1,
+  "positions": null,
+  "published_on": "2026-12-07",
+  "ref": "2026-pi102",
+  "region": "Comunitat Valenciana",
+  "sections": [
+   {
+    "html": "<p><strong>Resolución de 30 de noviembre de 2026, del Rectorado de la Universidad de Alicante, por la que se convoca un proceso selectivo de preselección para la contratación indefinida de personal de investigación de la categoría de personal investigador colaborador para colaborar con la línea de investigación financiada «Nuevos avances en (micro)extracción ecológica». Referencia: I-PI 102-26 </strong></p><p><strong>Primer proyecto en el que va a colaborar:</strong></p><p><strong>Proyecto DE-SC0022991 financiado por Department of Energy of EEUU and CALTECH Institute</strong>.</p>",
+    "level": 2,
+    "title": "Convocatoria"
+   },
+   {
+    "html": "<p><strong>Plazas Personal Investigador Proy. Investigación</strong></p>\n<p><strong>Investigador/a Colaborador/a</strong></p>\n<p><strong>Convocatoria I-PI 102-26</strong></p>\n<p><strong>DOGV: <a href=\"https://ssp.ua.es/es/selecinvest/03-personal-investigador/2026/pi102/01.-convocatoria-dogv-i-pi-102-26-cas.pdf\">07/12/2026</a>  </strong></p>\n<p><strong>Euraxess</strong></p>\n<p><strong><a href=\"https://ssp.ua.es/es/selecinvest/documentos/plazas-personal-investigador-para-proyectos-investigacion/baremo-2024.pdf\">Baremo</a></strong> </p>",
+    "level": 2,
+    "title": "Datos de la convocatoria"
+   },
+   {
+    "html": "<p><strong>PLAZO DE PRESENTACIÓN DE SOLICITUDES: Del 09 al 22 de diciembre de 2026</strong></p>\n\n<p><a href=\"https://cvnet.cpd.ua.es/eadmua/Tramites/IniciarTramite?pCodigoTramite=TRAM_CONTPILAB_SOL\">Solicitud de participación</a></p>\n<p>(Debe acentuar siempre que corresponda el nombre y apellidos en la solicitud, independientemente de que escriba en letras mayúsculas)</p>\n<p>Al pinchar sobre \"Solicitud de participación\" irá al trámite de <em>Solicitud de plazas personal investigador para proyectos de investigación</em> y deberá elegir en el desplegable ‘Convocatoria’ la referencia de la convocatoria a la que quiere presentarse de entre las que tienen el plazo de presentación de solicitudes abierto.</p>\n<p>Guía de ayuda / Applicant guide</p>\n<p><a href=\"https://ssp.ua.es/es/selecinvest/documentos/plazas-personal-investigador-para-proyectos-investigacion/guia-para-el-solicitante.pdf\">Guía para el solicitante</a></p>\n<p><a href=\"https://ssp.ua.es/es/selecinvest/documentos/plazas-personal-investigador-para-proyectos-investigacion/guide-on-how-to-apply-for-research-staff-positions-on-research-projects.pdf\">Guide on how to apply for research staff positions</a></p>\n<p>Modelo de Currículum, de uso obligatorio (<a href=\"https://ssp.ua.es/es/selecinvest/documentos/plazas-personal-investigador-para-proyectos-investigacion/curriculum-e-adm.docx\">Word</a>, <a href=\"https://ssp.ua.es/es/selecinvest/documentos/plazas-personal-investigador-para-proyectos-investigacion/curriculum-e-adm.pdf\">Pdf</a>)</p>\n<p><strong>Muy importante </strong></p>\n<p><strong>(*) En la siguiente web puede consultar toda la información sobre traducciones de documentos en idioma extranjero aceptadas por la Universidad de Alicante: <a href=\"https://sga.ua.es/es/normativa-academica/legalizacion/legalizacion-de-documentos.html\">Traducción Oficial de Documentos</a></strong></p>",
+    "level": 2,
+    "title": "Solicitudes"
+   }
+  ],
+  "source": "ua",
+  "source_title": null,
+  "status": "open",
+  "title": "Personal investigador colaborador para colaborar con la línea de investigación financiada «Nuevos avances en (micro)extracción ecológica»",
+  "url": "https://ssp.ua.es/es/selecinvest/03-personal-investigador/2026/pi102/convocatoria-i-pi-102-26.html"
+ },
  "2026-pi103": {
   "apply_url": "https://ssp.ua.es/es/selecinvest/03-personal-investigador/2026/pi103/convocatoria-i-pi-103-26.html",
   "category": "Investigador/a Colaborador/a",
@@ -1333,6 +1385,58 @@
   "status": "open",
   "title": "Personal tecnólogo para colaborar con la línea de investigación financiada «Comunidades de Insectos Forestales: Tendencias ante el Cambio Climático»",
   "url": "https://ssp.ua.es/es/selecinvest/04-personal-tecnico/2026/ptgai59/convocatoria-i-ptgai-59-26.html"
+ },
+ "2026-ptgai60": {
+  "apply_url": "https://ssp.ua.es/es/selecinvest/04-personal-tecnico/2026/ptgai60/convocatoria-i-ptgai-60-26.html",
+  "category": "Tecnólogo/a superior",
+  "closed_at": null,
+  "code": "I-PTGAI 60-26",
+  "company": "Universidad de Alicante",
+  "contract": "contratación indefinida",
+  "country": null,
+  "deadline": "2026-12-22",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": "Instituto Universitario de Investigación Informática",
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-07T08:07:27+00:00",
+  "id": "ua:2026-ptgai60",
+  "kind": "indefinido",
+  "listed_deadline": "2026-12-22",
+  "location": "Comunitat Valenciana",
+  "missed_runs": 0,
+  "opens_on": "2026-12-09",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 1,
+  "positions": null,
+  "published_on": "2026-12-07",
+  "ref": "2026-ptgai60",
+  "region": "Comunitat Valenciana",
+  "sections": [
+   {
+    "html": "<p><strong>RESOLUCIÓN de 27 de noviembre de 2026, del Rectorado de la Universidad de Alicante, por la que se convoca un proceso selectivo para la contratación indefinida de personal de investigación de la categoría de personal tecnólogo superior para colaborar con la línea de investigación financiada «Entrenamiento de operaciones de seguridad, defensa y emergencias». Referencia: I-PTGAI 60-26</strong></p><p><strong>Primer proyecto en el que va a colaborar:</strong></p><p><strong>Proyecto 101300765 financiado por la Comisión Europea</strong>.</p>",
+    "level": 2,
+    "title": "Convocatoria"
+   },
+   {
+    "html": "<p><strong>Plazas Personal Técnico Proy. Investigación</strong></p>\n<p><strong>Tecnólogo/a superior</strong></p>\n<p><strong>Convocatoria I-PTGAI 60-26</strong></p>\n<p><strong>DOGV: <a href=\"https://ssp.ua.es/es/selecinvest/04-personal-tecnico/2026/ptgai60/01.-convocatoria-dogv-i-ptgai-60-26-cas.pdf\">07/12/2026</a> </strong></p>\n<p><strong>Euraxess</strong></p>",
+    "level": 2,
+    "title": "Datos de la convocatoria"
+   },
+   {
+    "html": "<p><strong>PLAZO DE PRESENTACIÓN DE SOLICITUDES: Del 9 al 22 de diciembre de 2026</strong></p>\n\n<p><a href=\"https://cvnet.cpd.ua.es/eadmua/Tramites/IniciarTramite?pCodigoTramite=TRAM_CONTPROINV_SOL\">Solicitud de participación</a></p>\n<p>(Debe acentuar siempre que corresponda el nombre y apellidos en la solicitud, independientemente de que escriba en letras mayúsculas)</p>\n<p>Al pinchar sobre \"Solicitud de participación\" irá al trámite de <em>Solicitud de plazas personal técnico para proyectos de investigación</em> y deberá elegir en el desplegable ‘Convocatoria’ la referencia de la convocatoria a la que quiere presentarse de entre las que tienen el plazo de presentación de solicitudes abierto.</p>\n<p>Guía de ayuda / Applicant guide</p>\n<p><a href=\"https://ssp.ua.es/es/selecinvest/documentos/plazas-personal-tecnico-para-proyectos-investigacion/guia-solicitante.pdf\">Guía para el solicitante</a></p>\n<p><a href=\"https://ssp.ua.es/es/selecinvest/documentos/plazas-personal-tecnico-para-proyectos-investigacion/guide-on-how-to-apply-for-technical-staff-positions-on-research-projects.pdf\">Guide on how to apply for technical staff positions</a></p>\n<p>Modelo de Currículum (<a href=\"https://ssp.ua.es/es/selecinvest/documentos/plazas-personal-tecnico-para-proyectos-investigacion/modelo-curriculum.doc\">Word</a>, <a href=\"https://ssp.ua.es/es/selecinvest/documentos/plazas-personal-tecnico-para-proyectos-investigacion/modelo-de-curriculum.pdf\">Pdf</a>)</p>",
+    "level": 2,
+    "title": "Solicitudes"
+   }
+  ],
+  "source": "ua",
+  "source_title": null,
+  "status": "open",
+  "title": "Personal tecnólogo superior para colaborar con la línea de investigación financiada «Entrenamiento de operaciones de seguridad, defensa y emergencias»",
+  "url": "https://ssp.ua.es/es/selecinvest/04-personal-tecnico/2026/ptgai60/convocatoria-i-ptgai-60-26.html"
  },
  "2026-ptgai62": {
   "apply_url": "https://ssp.ua.es/es/selecinvest/04-personal-tecnico/2026/ptgai62/convocatoria-i-ptgai-62-26.html",
