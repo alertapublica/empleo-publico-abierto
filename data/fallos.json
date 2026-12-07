@@ -1,7 +1,12 @@
 {
+ "adif": {
+  "desde": "2026-12-07T10:37:37+00:00",
+  "lecturas": 1,
+  "resultado": "error"
+ },
  "emasesa": {
   "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 367,
+  "lecturas": 368,
   "resultado": "error"
  }
 }
