@@ -126,7 +126,7 @@
  "RRHH-26/052": {
   "apply_url": "https://www.iisaragon.es/ofertas_de_empleo/tecnico-a-fp-de-apoyo-a-la-investigacion-grupo-b-ref-rrhh-26-052/",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-08T05:07:24+00:00",
   "code": "RRHH-26/052",
   "company": "IIS Aragón",
   "contract": null,
@@ -143,7 +143,7 @@
   "kind": null,
   "listed_deadline": "2026-12-07",
   "location": "Aragón",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-27",
   "parent_ref": null,
   "place": null,
@@ -161,7 +161,7 @@
   ],
   "source": "iisaragon",
   "source_title": "Técnico/a FP de Apoyo a la Investigación – Grupo B [Ref. RRHH-26/052]",
-  "status": "open",
+  "status": "closed",
   "title": "Técnico/a FP de Apoyo a la Investigación – Grupo B",
   "url": "https://www.iisaragon.es/ofertas_de_empleo/tecnico-a-fp-de-apoyo-a-la-investigacion-grupo-b-ref-rrhh-26-052/"
  },

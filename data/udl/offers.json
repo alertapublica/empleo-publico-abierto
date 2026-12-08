@@ -2,7 +2,7 @@
  "30/2026 REC": {
   "apply_url": "https://www.recercaitransferencia.udl.cat/ca/convocatories/contractes-postdoctorals/",
   "category": "Investigador/a postdoctoral",
-  "closed_at": null,
+  "closed_at": "2026-12-08T05:07:24+00:00",
   "code": "30/2026 REC",
   "company": "Universitat de Lleida",
   "contract": null,
@@ -19,7 +19,7 @@
   "kind": null,
   "listed_deadline": "2026-12-07",
   "location": "Cataluña",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -38,7 +38,7 @@
   ],
   "source": "udl",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Investigador/a postdoctoral · P26005 - Integración de especiación química y modelización de la disponibilidad para una monitorización avanzada de nutrientes y contaminantes en aguas y suelos - WASABI",
   "url": "https://tauler.seu-e.cat/detall?idEns=14&idEdicte=657720"
  },

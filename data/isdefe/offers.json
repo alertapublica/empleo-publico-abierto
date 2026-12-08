@@ -3160,7 +3160,7 @@
  "2688": {
   "apply_url": "https://seleccionisdefe.es/registro-2688",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-08T05:07:24+00:00",
   "code": "2026-T00383 2",
   "company": "ISDEFE",
   "contract": "Contrato indefinido",
@@ -3177,7 +3177,7 @@
   "kind": "indefinido",
   "listed_deadline": "2026-12-07",
   "location": null,
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-12-01",
   "parent_ref": null,
   "place": null,
@@ -3195,7 +3195,7 @@
   ],
   "source": "isdefe",
   "source_title": "Ingeniero/a de proyectos de seguridad de la información en infraestructuras estratégicas (2026-T00383)2",
-  "status": "open",
+  "status": "closed",
   "title": "Ingeniero/a de proyectos de seguridad de la información en infraestructuras estratégicas",
   "url": "https://seleccionisdefe.es/convocatoria-2688"
  },

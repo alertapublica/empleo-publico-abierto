@@ -1332,7 +1332,7 @@
  "2026-cp-287": {
   "apply_url": "https://sede.udc.gal/services/electronic_board/EXP2026/012995",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-08T05:07:24+00:00",
   "code": "2026/CP/287",
   "company": "Universidade da Coruña",
   "contract": null,
@@ -1349,7 +1349,7 @@
   "kind": null,
   "listed_deadline": null,
   "location": "Galicia",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -1377,7 +1377,7 @@
   ],
   "source": "udc",
   "source_title": "Convoc. contratación 2026/CP/287 Facultade de Dereito",
-  "status": "open",
+  "status": "closed",
   "title": "Investigador/a contratado/a doutor/a a tempo completo · Facultade de Dereito",
   "url": "https://sede.udc.gal/services/electronic_board/EXP2026/012995"
  },

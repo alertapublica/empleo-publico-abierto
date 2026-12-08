@@ -1666,7 +1666,7 @@
  "2368": {
   "apply_url": "https://idibell.fundanetsuite.com/convocatoriaspropias/es/Convocatorias/VerConvocatoria/2368",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-08T05:07:24+00:00",
   "code": "26-175_SS_CM",
   "company": "IDIBELL",
   "contract": "Permanent by projects",
@@ -1683,7 +1683,7 @@
   "kind": null,
   "listed_deadline": "2026-12-07",
   "location": "Cataluña",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-23",
   "parent_ref": null,
   "place": null,
@@ -1707,7 +1707,7 @@
   ],
   "source": "idibell",
   "source_title": "26-175_SS_CM Research Technician – Preclinical and Experimental Research in Thoracic Tumors (PRETT Group)",
-  "status": "open",
+  "status": "closed",
   "title": "Research Technician – Preclinical and Experimental Research in Thoracic Tumors (PRETT Group)",
   "url": "https://idibell.fundanetsuite.com/convocatoriaspropias/es/Convocatorias/VerConvocatoria/2368"
  },

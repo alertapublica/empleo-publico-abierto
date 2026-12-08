@@ -123,7 +123,7 @@
  "FU-320/2026": {
   "apply_url": "https://www.clinicbarcelona.org/uploads/media/default/0023/75/132d8132ca16f0e1453108493e8ef08a547f425e.pdf",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-08T05:07:24+00:00",
   "code": "FU-320/2026",
   "company": "FRCB-IDIBAPS",
   "contract": null,
@@ -138,7 +138,7 @@
   "kind": null,
   "listed_deadline": "2026-12-07",
   "location": "Barcelona",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -156,7 +156,7 @@
   ],
   "source": "idibaps",
   "source_title": "[FRCB-IDIBAPS] MD Clinical Researcher pel grup Oncologia mèdica (Convocatòria FU-320/2026)",
-  "status": "open",
+  "status": "closed",
   "title": "MD Clinical Researcher pel grup Oncologia mèdica",
   "url": "https://www.clinicbarcelona.org/uploads/media/default/0023/75/132d8132ca16f0e1453108493e8ef08a547f425e.pdf"
  },
@@ -1817,7 +1817,7 @@
  "FU-375/2026": {
   "apply_url": "https://www.clinicbarcelona.org/uploads/media/default/0023/75/b30fadc6a38f83d5c299420224fdf988a8e4d425.pdf",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-08T05:07:24+00:00",
   "code": "FU-375/2026",
   "company": "FRCB-IDIBAPS",
   "contract": null,
@@ -1834,7 +1834,7 @@
   "kind": null,
   "listed_deadline": "2026-12-07",
   "location": "Barcelona",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -1852,7 +1852,7 @@
   ],
   "source": "idibaps",
   "source_title": "[FRCB-IDIBAPS] Llicenciat/da Suport Recerca pel grup Malalties Metabòliques hereditàries i Malalties Musculars (Convocatòria FU-375/2026)",
-  "status": "open",
+  "status": "closed",
   "title": "Llicenciat/da Suport Recerca pel grup Malalties Metabòliques hereditàries i Malalties Musculars",
   "url": "https://www.clinicbarcelona.org/uploads/media/default/0023/75/b30fadc6a38f83d5c299420224fdf988a8e4d425.pdf"
  },
