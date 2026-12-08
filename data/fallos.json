@@ -1,12 +1,17 @@
 {
  "emasesa": {
   "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 391,
+  "lecturas": 392,
   "resultado": "error"
  },
- "galiciasur": {
-  "desde": "2026-12-08T07:37:27+00:00",
-  "lecturas": 2,
+ "fgv": {
+  "desde": "2026-12-08T08:37:27+00:00",
+  "lecturas": 1,
+  "resultado": "error"
+ },
+ "puertos": {
+  "desde": "2026-12-08T08:37:27+00:00",
+  "lecturas": 1,
   "resultado": "error"
  }
 }
