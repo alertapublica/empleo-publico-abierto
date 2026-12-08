@@ -33,5 +33,12 @@
   "at": "2026-11-20T14:07:25+00:00",
   "kind": "new",
   "offer": "emt:Convocatoria-25-plazas-Operador-Primera-Bicimad-Ma"
+ },
+ {
+  "after": "2027-01-03",
+  "at": "2026-12-08T16:37:29+00:00",
+  "before": "2026-12-08",
+  "kind": "deadline_changed",
+  "offer": "emt:Convocatoria-25-plazas-Operador-Primera-Bicimad-Ma"
  }
 ]

@@ -307,7 +307,7 @@
   "company": "EMT Madrid",
   "contract": null,
   "country": null,
-  "deadline": "2026-12-08",
+  "deadline": "2027-01-03",
   "deadline_rule": null,
   "deadline_time": null,
   "department": null,
@@ -317,7 +317,7 @@
   "first_seen": "2026-11-20T14:07:25+00:00",
   "id": "emt:Convocatoria-25-plazas-Operador-Primera-Bicimad-Ma",
   "kind": null,
-  "listed_deadline": "2026-12-08",
+  "listed_deadline": "2027-01-03",
   "location": "Madrid",
   "missed_runs": 0,
   "opens_on": "2026-11-21",
@@ -330,7 +330,7 @@
   "region": "Comunidad de Madrid",
   "sections": [
    {
-    "html": "<p>21/11/2026 - 08/12/2026</p>",
+    "html": "<p>21/11/2026 - 03/01/2027</p>",
     "level": 2,
     "title": "Periodo de inscripción"
    },
@@ -340,7 +340,7 @@
     "title": "La convocatoria"
    },
    {
-    "html": "<ul><li><a href=\"https://www.emtmadrid.es/getattachment/6d63eb5c-8528-47c8-9737-355e23a0169f/20261120-NV003-01-Bases-convocatoria.aspx\">1. Bases convocatoria 20-11-2026</a></li><li><a href=\"https://www.emtmadrid.es/getattachment/d19b63dc-e4a9-4ec4-96b5-c4033206fdcb/20261120-NV003-02-Indice-Temario.aspx\">2. Índice temario 20-11-2026</a></li><li><a href=\"https://www.emtmadrid.es/getattachment/9b36b9c4-4665-465d-a7e0-e808efb98da2/20261120-NV003-03-CV-Ciego-Modelo-Oficial.aspx\">3. CV Ciego modelo oficial 20-11-2026</a></li></ul>",
+    "html": "<ul><li><a href=\"https://www.emtmadrid.es/getattachment/6d63eb5c-8528-47c8-9737-355e23a0169f/20261120-NV003-01-Bases-convocatoria.aspx\">1. Bases convocatoria 20-11-2026</a></li><li><a href=\"https://www.emtmadrid.es/getattachment/d19b63dc-e4a9-4ec4-96b5-c4033206fdcb/20261120-NV003-02-Indice-Temario.aspx\">2. Índice temario 20-11-2026</a></li><li><a href=\"https://www.emtmadrid.es/getattachment/9b36b9c4-4665-465d-a7e0-e808efb98da2/20261120-NV003-03-CV-Ciego-Modelo-Oficial.aspx\">3. CV Ciego modelo oficial 20-11-2026</a></li><li><a href=\"https://www.emtmadrid.es/getattachment/454ae112-1abb-49ae-9055-994d0c44d04f/20261204-NV003-04-Ampliacion-Plazo-Inscriocion.aspx\">4. Ampliación plazo inscripción 04-12-2026</a></li></ul>",
     "level": 2,
     "title": "Documentos"
    }
