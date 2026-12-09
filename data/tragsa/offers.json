@@ -19815,11 +19815,11 @@
  "58464": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58464",
   "category": "Específica",
-  "closed_at": "2026-12-08T05:07:24+00:00",
+  "closed_at": null,
   "code": "58464",
   "company": "Tragsa",
   "contract": null,
-  "deadline": "2026-12-07",
+  "deadline": "2026-12-15",
   "deadline_time": "23:59",
   "department": "Asturias",
   "detail_ok": true,
@@ -19828,10 +19828,10 @@
   "first_seen": "2026-11-12T13:07:32+00:00",
   "id": "tragsa:58464",
   "kind": "temporal",
-  "listed_deadline": "2026-12-07",
+  "listed_deadline": "2026-12-15",
   "location": "Comunidad de Asturias",
-  "missed_runs": 1,
-  "opens_on": "2026-12-01",
+  "missed_runs": 0,
+  "opens_on": "2026-12-09",
   "parent_ref": null,
   "place": "Oviedo",
   "portal_tries": 1,
@@ -19841,7 +19841,7 @@
   "region": "Asturias",
   "sections": [
    {
-    "html": "<p>Empresa de Transformación Agraria, S.A., S.M.E., M.P., empresa matriz del GRUPO TRAGSA, especializada en trabajos relacionados con el desarrollo del medio rural y conservación de la naturaleza, busca incorporar 1 Ingeniero/a Agrónomo/a o Ingeniero/a de Montes para prestar apoyo en obras en Asturias.<br/><br/>En relación al proceso publicado el pasado 12/11/2026 se amplía el plazo de recepción de candidaturas desde el 01/12/2026 hasta el 07/12/2026 a las 23:59 (hora peninsular).</p>",
+    "html": "<p>Empresa de Transformación Agraria, S.A., S.M.E., M.P., empresa matriz del GRUPO TRAGSA, especializada en trabajos relacionados con el desarrollo del medio rural y conservación de la naturaleza, busca incorporar 1 Ingeniero/a Agrónomo/a o Ingeniero/a de Montes para prestar apoyo en obras en Asturias.<br/><br/>En relación al proceso publicado el pasado 01/12/2026 se amplía el plazo de recepción de candidaturas desde el 09/12/2026 hasta el 15/12/2026 a las 23:59 (hora peninsular).</p>",
     "level": 2,
     "title": "Proyecto/ Motivo contratación"
    },
@@ -19901,14 +19901,14 @@
     "title": "Otros Factores Meritorios"
    },
    {
-    "html": "<ul><li>Se ofrece:<br/>- Contrato de duración determinada estimada de 6 meses con posibilidad de prorroga por otros 6 meses, si procede.<br/>- Jornada completa<br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 01/12/2026 hasta el próximo 07/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 12 horas del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "html": "<ul><li>Se ofrece:<br/>- Contrato de duración determinada estimada de 6 meses con posibilidad de prorroga por otros 6 meses, si procede.<br/>- Jornada completa<br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 09/12/2026 hasta el próximo 15/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 12 horas del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
     "level": 2,
     "title": "Observaciones"
    }
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "closed",
+  "status": "open",
   "title": "Ingeniero/a Agrónomo/a o Ingeniero/a de Montes - Apoyo Obras (Asturias)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58464"
  },

@@ -5746,5 +5746,17 @@
   "before": "2026-11-26",
   "kind": "deadline_changed",
   "offer": "tragsa:58268"
+ },
+ {
+  "at": "2026-12-09T15:37:28+00:00",
+  "kind": "reopened",
+  "offer": "tragsa:58464"
+ },
+ {
+  "after": "2026-12-15",
+  "at": "2026-12-09T15:37:28+00:00",
+  "before": "2026-12-07",
+  "kind": "deadline_changed",
+  "offer": "tragsa:58464"
  }
 ]
