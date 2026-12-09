@@ -5717,5 +5717,10 @@
   "before": "2026-11-25",
   "kind": "deadline_changed",
   "offer": "tragsa:58187"
+ },
+ {
+  "at": "2026-12-09T14:37:23+00:00",
+  "kind": "new",
+  "offer": "tragsa:59039"
  }
 ]
