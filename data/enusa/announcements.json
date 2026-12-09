@@ -17,6 +17,24 @@
   "url": "https://www.enusa.es/trabaja-con-nosotros/",
   "via": "otro"
  },
+ "enusa:1cee26404970": {
+  "access": "libre",
+  "apply_url": null,
+  "contract": "temporal",
+  "date": "2026-12-09",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-12-09T16:37:30+00:00",
+  "location": null,
+  "process": "TECNICO/A TITULADO/A PLANIFICACION LOGISTICA (845-TTPLYL)",
+  "process_url": "https://www.enusa.es/trabaja-con-nosotros/",
+  "source": "enusa",
+  "state": "curso",
+  "system": null,
+  "title": "Resultado de la revisión de requisitos mínimos",
+  "url": "https://www.enusa.es/trabaja-con-nosotros/",
+  "via": "otro"
+ },
  "enusa:39d37217a619": {
   "access": "libre",
   "apply_url": null,
