@@ -4342,11 +4342,11 @@
  "57658": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=57658",
   "category": "Específica",
-  "closed_at": "2026-12-03T05:07:25+00:00",
+  "closed_at": null,
   "code": "57658",
   "company": "Tragsa",
   "contract": null,
-  "deadline": "2026-12-02",
+  "deadline": "2026-12-15",
   "deadline_time": "23:59",
   "department": "Lugo",
   "detail_ok": true,
@@ -4355,10 +4355,10 @@
   "first_seen": "2026-11-13T07:07:23+00:00",
   "id": "tragsa:57658",
   "kind": "temporal",
-  "listed_deadline": "2026-12-02",
+  "listed_deadline": "2026-12-15",
   "location": "Lugo",
-  "missed_runs": 1,
-  "opens_on": "2026-11-26",
+  "missed_runs": 0,
+  "opens_on": "2026-12-09",
   "parent_ref": null,
   "place": "Lugo",
   "portal_tries": 1,
@@ -4368,7 +4368,7 @@
   "region": "Galicia",
   "sections": [
    {
-    "html": "<p>Empresa de Transformación Agraria, S.A., S.M.E., M.P., empresa matriz del GRUPO TRAGSA, especializada en trabajos relacionados con el desarrollo del medio rural y conservación de la naturaleza, busca incorporar 1 Encargado/a Técnico/a para prestar apoyo en obras de construcción gestionadas en la Gerencia de Lugo.<br/><br/>En relación al proceso publicado el pasado 19/11/2026 se amplía el plazo de recepción de candidaturas desde el 26/11/2026 hasta el 02/12/2026 a las 23:59 (hora peninsular).</p>",
+    "html": "<p>Empresa de Transformación Agraria, S.A., S.M.E., M.P., empresa matriz del GRUPO TRAGSA, especializada en trabajos relacionados con el desarrollo del medio rural y conservación de la naturaleza, busca incorporar 1 Encargado/a Técnico/a para prestar apoyo en obras de construcción gestionadas en la Gerencia de Lugo.<br/><br/>En relación al proceso publicado el pasado 26/11/2026 se amplía el plazo de recepción de candidaturas desde el 09/12/2026 hasta el 15/12/2026 a las 23:59 (hora peninsular).</p>",
     "level": 2,
     "title": "Proyecto/ Motivo contratación"
    },
@@ -4428,14 +4428,14 @@
     "title": "Experiencia Previa"
    },
    {
-    "html": "<ul><li>Se ofrece:<br/>-  contrato de duración determinada estimada de 6 meses con posibilidad de prórroga por otros 6 meses, si procede. En caso de formalizarse un contrato en prácticas/formativo la titulación aportada por el candidato/a debe estar relacionada con las tareas del puesto ofertado, realizando actividades propias de la titulación a la que se vincula su contrato en prácticas permitiéndole obtener una práctica profesional adecuada al nivel de estudios cursados.<br/>- Jornada completa.<br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 26/11/2026 hasta el próximo 02/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 12 horas del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "html": "<ul><li>Se ofrece:<br/>-  contrato de duración determinada estimada de 6 meses con posibilidad de prórroga por otros 6 meses, si procede. En caso de formalizarse un contrato en prácticas/formativo la titulación aportada por el candidato/a debe estar relacionada con las tareas del puesto ofertado, realizando actividades propias de la titulación a la que se vincula su contrato en prácticas permitiéndole obtener una práctica profesional adecuada al nivel de estudios cursados.<br/>- Jornada completa.<br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 09/12/2026 hasta el próximo 15/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 12 horas del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
     "level": 2,
     "title": "Observaciones"
    }
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "closed",
+  "status": "open",
   "title": "Encargado/a Técnico/a (prácticas) - Edificación Civil (Lugo)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=57658"
  },
@@ -13538,11 +13538,11 @@
  "58268": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58268",
   "category": "Específica",
-  "closed_at": "2026-11-27T05:07:25+00:00",
+  "closed_at": null,
   "code": "58268",
   "company": "Tragsa",
   "contract": null,
-  "deadline": "2026-11-26",
+  "deadline": "2026-12-17",
   "deadline_time": null,
   "department": "Sistemas de Información",
   "detail_ok": true,
@@ -13551,9 +13551,9 @@
   "first_seen": "2026-11-06T23:24:02+00:00",
   "id": "tragsa:58268",
   "kind": "temporal",
-  "listed_deadline": "2026-11-26",
+  "listed_deadline": "2026-12-17",
   "location": "Sede Madrid Tragsa",
-  "missed_runs": 1,
+  "missed_runs": 0,
   "opens_on": null,
   "parent_ref": null,
   "place": "Madrid",
@@ -13564,7 +13564,7 @@
   "region": "Comunidad de Madrid",
   "sections": [
    {
-    "html": "<p>Empresa de Transformación Agraria, S.A., S.M.E., M.P., empresa matriz del GRUPO TRAGSA, especializada en trabajos relacionados con el desarrollo del medio rural y conservación de la naturaleza, busca incorporar 1 Licenciado/a/Ingeniero/a o Graduado/a o Diplomado/a + Máster Oficial o Diplomado/a, Ingeniero/a Técnica, Arquitecto/a Técnica o Graduado/a para prestar apoyo a un proyecto de Licitaciones TIC en Madrid.<br/><br/>En relación al proceso publicado el pasado 22/10/2026 se amplía el plazo de recepción de candidaturas desde el 16/11/2026 hasta el 26/11/2026 a las 23:59h (hora peninsular).</p>",
+    "html": "<p>Empresa de Transformación Agraria, S.A., S.M.E., M.P., empresa matriz del GRUPO TRAGSA, especializada en trabajos relacionados con el desarrollo del medio rural y conservación de la naturaleza, busca incorporar 1 Licenciado/a/Ingeniero/a o Graduado/a o Diplomado/a + Máster Oficial o Diplomado/a, Ingeniero/a Técnica, Arquitecto/a Técnica o Graduado/a para prestar apoyo a un proyecto de Licitaciones TIC en Madrid.<br/><br/>En relación al proceso publicado el pasado 16/11/2026 se amplía el plazo de recepción de candidaturas desde el 09/12/2026 hasta el 17/12/2026 a las 23:59h (hora peninsular).</p>",
     "level": 2,
     "title": "Proyecto/ Motivo contratación"
    },
@@ -13624,14 +13624,14 @@
     "title": "Otros Factores Meritorios"
    },
    {
-    "html": "<ul><li>Se ofrece:<br/><br/>- Contrato de duración determinada estimada de 6 meses con posibilidad de prórroga hasta un máximo de 12 meses en total, si procede.<br/><br/>- Se formalizará la contratación atendiendo a la mayor titulación oficial acreditada y homologada aportada por la persona seleccionada de las indicadas en la oferta.<br/><br/>- Jornada Laboral Completa de 37,5 h semanales.<br/><br/>- Flexibilidad horaria.<br/><br/><br/>En relación al proceso publicado el pasado 22/10/2026 se amplía el plazo de recepción de candidaturas desde el 16/11/2026 hasta el 26/11/2026 a las 23:59h (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "html": "<ul><li>Se ofrece:<br/><br/>- Contrato de duración determinada estimada de 6 meses con posibilidad de prórroga hasta un máximo de 12 meses en total, si procede.<br/><br/>- Se formalizará la contratación atendiendo a la mayor titulación oficial acreditada y homologada aportada por la persona seleccionada de las indicadas en la oferta.<br/><br/>- Jornada Laboral Completa de 37,5 h semanales.<br/><br/>- Flexibilidad horaria.<br/><br/><br/>En relación al proceso publicado el pasado 16/11/2026 se amplía el plazo de recepción de candidaturas desde el 09/12/2026 hasta el 17/12/2026 a las 23:59h (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
     "level": 2,
     "title": "Observaciones"
    }
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "closed",
+  "status": "open",
   "title": "Licenciatura/Ingeniería o Grado/Diplomatura + Máster Oficial o Diplomatura, Ingeniería Técnica, Arquitectura Técnica o Grado - Licitaciones TIC (Madrid)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58268"
  },
