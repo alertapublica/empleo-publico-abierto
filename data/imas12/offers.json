@@ -2163,5 +2163,52 @@
   "status": "open",
   "title": "TÉCNICO/A DE LABORATORIO ( REF. 2612/32 ) - Dr. Paz-Ares",
   "url": "https://fibh12o.fundanetsuite.com/convocatoriaspropias/es/Convocatorias/VerConvocatoria/72"
+ },
+ "73": {
+  "apply_url": "https://fibh12o.fundanetsuite.com/convocatoriaspropias/es/Convocatorias/VerConvocatoria/73",
+  "category": null,
+  "closed_at": null,
+  "code": null,
+  "company": "i+12 (FIBH12O)",
+  "contract": "Indefinido Art.23 Bis de la Ley 14/2011",
+  "country": null,
+  "deadline": "2026-12-13",
+  "deadline_rule": null,
+  "deadline_time": "23:59",
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-09T11:37:31+00:00",
+  "id": "imas12:73",
+  "kind": null,
+  "listed_deadline": "2026-12-13",
+  "location": "Comunidad de Madrid",
+  "missed_runs": 0,
+  "opens_on": "2026-12-09",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 1,
+  "positions": null,
+  "published_on": null,
+  "ref": "73",
+  "region": "Comunidad de Madrid",
+  "sections": [
+   {
+    "html": "<p>CATEGORÍA PROFESIONAL: ART.2.2 TITULADO SUPERIOR </p><p>PUESTO:   PERSONAL INVESTIGADOR</p><p>IP: FERNANDO BARTOLOMÉ </p>",
+    "level": 2,
+    "title": "Convocatoria"
+   },
+   {
+    "html": "<ul><li><a href=\"https://fibh12o.fundanetsuite.com/convocatoriaspropias/es/Convocatorias/DescargarDocumentoBases/73\">Bases de la convocatoria</a></li></ul>",
+    "level": 2,
+    "title": "Documentos de la convocatoria"
+   }
+  ],
+  "source": "imas12",
+  "source_title": null,
+  "status": "open",
+  "title": "PERSONAL INVESTIGADOR ( REF.2612/02) - DR. F. BARTOLOMÉ",
+  "url": "https://fibh12o.fundanetsuite.com/convocatoriaspropias/es/Convocatorias/VerConvocatoria/73"
  }
 }
