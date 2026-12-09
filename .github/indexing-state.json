@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-09",
- "enviados": 69,
+ "enviados": 73,
  "urls": {
   "https://alertapublica.es/ofertas/andalucia-694930/": {
    "acuse": "2026-12-03T05:43:14+00:00",
@@ -38,8 +38,8 @@
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/bsm-1368200755/": {
-   "acuse": "2026-12-09T05:23:56+00:00",
-   "huella": null,
+   "acuse": "2026-12-09T17:14:55+00:00",
+   "huella": "341f510d54b5a746c16cdfdaf8b8851d5c5242f5072b4d0fcb57762379322601",
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/bsm-1373793455/": {
@@ -63,9 +63,9 @@
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/bsm-1377220955/": {
-   "acuse": "2026-12-04T05:15:18+00:00",
-   "huella": null,
-   "tipo": "URL_DELETED"
+   "acuse": "2026-12-09T17:14:55+00:00",
+   "huella": "b8509742c7881bc0c7e900fb3953b874df6813a0330ec2ef6672c8381d397036",
+   "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/bsm-1377371755/": {
    "acuse": "2026-11-29T09:30:41+00:00",
@@ -160,6 +160,16 @@
   "https://alertapublica.es/ofertas/enusa-890-admadf/": {
    "acuse": "2026-12-04T14:15:05+00:00",
    "huella": "6c5b5b6d9d7cbe08c23e8fdb56389ff4b3116523eda57a9bca284ab212d1e324",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/enusa-891-ttingnuc/": {
+   "acuse": "2026-12-09T17:14:54+00:00",
+   "huella": "d9a0c97192ba7e83c508dd1e9ad0e61d77de692c601cf472ec35bc74dca38a16",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/enusa-894-ttintc/": {
+   "acuse": "2026-12-09T17:14:55+00:00",
+   "huella": "df17ee4f6b9264129984230809af3c390b8dfeedac3089e0b3f04f0ee2a963f0",
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/gesplan-ftv-gestor-a-de-recursos-emergencias/": {
