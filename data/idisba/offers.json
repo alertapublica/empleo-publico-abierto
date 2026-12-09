@@ -355,6 +355,58 @@
   "title": "Convocatoria del proceso selectivo para cubrir una plaza de técnico o técnica titulado superior de apoyo a la investigación, del grupo profesional A, para el proyecto «Vesículas extracelulares derivadas de células madre educadas en sustratos biomiméticos de tendón para tratar enfermedades crónicas de los tendones» (AP-16041/2024)",
   "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/5116/convocatoria-del-proceso-selectivo-para-cubrir-una-plaza-de-tecnico-o-tecnica-titulado-superior-de-apoyo-a-la-investigacion-del-grupo-profesional-a-pa"
  },
+ "2026-62-NAGAP": {
+  "apply_url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/5117/convocatoria-del-proceso-selectivo-para-cubrir-una-plaza-de-investigador-o-investigadora-postdoctoral-del-grupo-profesional-a-para-el-proyecto-red-de-",
+  "category": null,
+  "closed_at": null,
+  "code": "2026-62-NAGAP",
+  "company": "IdISBa",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-29",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-09T06:37:27+00:00",
+  "id": "idisba:2026-62-NAGAP",
+  "kind": null,
+  "listed_deadline": "2026-12-29",
+  "location": "Palma",
+  "missed_runs": 0,
+  "opens_on": "2026-12-09",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 1,
+  "positions": null,
+  "published_on": null,
+  "ref": "2026-62-NAGAP",
+  "region": "Illes Balears",
+  "sections": [
+   {
+    "html": "<p>Inicio: 09/12/2026 - Fin: 29/12/2026</p>",
+    "level": 2,
+    "title": "Plazo de presentación"
+   },
+   {
+    "html": "<p>Núm. BOIB: 157 - 08/12/2026. <a href=\"https://www.caib.es/eboibfront/ca/2026/12371/seccio-ii-autoritats-i-personal/473\">Publicación oficial</a></p>",
+    "level": 2,
+    "title": "Publicación en el BOIB"
+   },
+   {
+    "html": "<ul><li><a href=\"https://www.idisba.es/media/upload/pdf/boib-2026-62-nagap-es-bases_1796798028.pdf\">2026-62-NAGAP Bases</a></li><li><a href=\"https://www.idisba.es/media/upload/pdf/boib-2026-62-nagap-es-anexo-ii_1796798028.pdf\">2026-62-NAGAP Anexo II</a></li><li><a href=\"https://www.idisba.es/media/upload/pdf/boib-2026-62-nagap-es-anexo-iii_1796798029.pdf\">2026-62-NAGAP Anexo III</a></li></ul>",
+    "level": 2,
+    "title": "Documentación"
+   }
+  ],
+  "source": "idisba",
+  "source_title": null,
+  "status": "open",
+  "title": "Convocatoria del proceso selectivo para cubrir una plaza de investigador o investigadora postdoctoral, del grupo profesional A, para el proyecto «Red de Investigación en Cronicidad, Atención Primaria y Prevención y Promoción de la Salud» (RICAPPS)",
+  "url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/5117/convocatoria-del-proceso-selectivo-para-cubrir-una-plaza-de-investigador-o-investigadora-postdoctoral-del-grupo-profesional-a-para-el-proyecto-red-de-"
+ },
  "L03110004": {
   "apply_url": "https://www.idisba.es/es/trabajo/ofertas-de-trabajo/5103/convocatoria-para-la-cobertura-de-una-plaza-de-tecnico-a-superior-en-gestion-del-conocimiento-y-calidad-de-la-fundacion-instituto-de-investigacion-san",
   "category": null,
