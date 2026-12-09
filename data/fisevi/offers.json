@@ -569,7 +569,7 @@
  "18669": {
   "apply_url": "https://fisevi.com/titulacion-universitaria-de-la-rama-de-ciencias-y-ciencias-de-la-salud-mas-master-en-investigacion-medica-clinica-y-experimental-nivel-3-meces-master-ref-295-26-huvm/",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-09T05:07:26+00:00",
   "code": "295/26 HUVM",
   "company": "FISEVI",
   "contract": "Contrato por circunstancias de la producción (art. 15.2 del Estatuto de los Trabajadores)",
@@ -586,7 +586,7 @@
   "kind": null,
   "listed_deadline": "2026-12-08",
   "location": "Sevilla",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -598,7 +598,7 @@
   "sections": [],
   "source": "fisevi",
   "source_title": "Titulación Universitaria de la rama de Ciencias y Ciencias de la Salud más Máster en Investigación Médica Clínica y Experimental (NIVEL 3 MECES: MÁSTER) REF: 295/26 HUVM",
-  "status": "open",
+  "status": "closed",
   "title": "Titulación Universitaria de la rama de Ciencias y Ciencias de la Salud más Máster en Investigación Médica Clínica y Experimental (NIVEL 3 MECES: MÁSTER)",
   "url": "https://fisevi.com/titulacion-universitaria-de-la-rama-de-ciencias-y-ciencias-de-la-salud-mas-master-en-investigacion-medica-clinica-y-experimental-nivel-3-meces-master-ref-295-26-huvm/"
  },

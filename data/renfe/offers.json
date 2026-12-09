@@ -86,7 +86,7 @@
  "1378334957": {
   "apply_url": "https://empleo.renfe.com/talentcommunity/apply/1378334957/?locale=es_ES",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-09T05:07:26+00:00",
   "code": null,
   "company": "Renfe Operadora",
   "contract": null,
@@ -103,7 +103,7 @@
   "kind": null,
   "listed_deadline": null,
   "location": "Madrid",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -121,7 +121,7 @@
   ],
   "source": "renfe",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "EAE26-11/3613 Técnico/a de Entrada de Control de Gestión",
   "url": "https://empleo.renfe.com/job/Madrid-EAE26-113613-T%C3%A9cnicoa-de-Entrada-de-Control-de-Gesti%C3%B3n-Madr/1378334957/"
  },

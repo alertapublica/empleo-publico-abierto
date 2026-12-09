@@ -9088,7 +9088,7 @@
  "58098": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58098",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-09T05:07:26+00:00",
   "code": "58098",
   "company": "Tragsa",
   "contract": null,
@@ -9104,7 +9104,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-08",
   "location": "Varios",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-12-01",
   "parent_ref": null,
   "place": null,
@@ -9127,7 +9127,7 @@
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Técnico/a BRIF Nacional y cobertura de bajas imprevistas",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=CTI&jobid=58098"
  },

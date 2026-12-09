@@ -71,6 +71,24 @@
   "url": "https://candidato.gpex.es/index.php?modulo=anuncios&pagina=ver.php&id_noticia=894",
   "via": "bolsa"
  },
+ "gpex:8a8ca83fddea": {
+  "access": null,
+  "apply_url": null,
+  "contract": null,
+  "date": "2026-12-09",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-12-09T05:07:26+00:00",
+  "location": null,
+  "process": "GPEX convoca una oferta de empleo para un perfil de BC26395 Personal Administrativo",
+  "process_url": "https://candidato.gpex.es/index.php?modulo=anuncios&pagina=ver.php&id_noticia=904",
+  "source": "gpex",
+  "state": "curso",
+  "system": null,
+  "title": "GPEX convoca una oferta de empleo para un perfil de BC26395 Personal Administrativo",
+  "url": "https://candidato.gpex.es/index.php?modulo=anuncios&pagina=ver.php&id_noticia=904",
+  "via": "bolsa"
+ },
  "gpex:8d8ae94590fd": {
   "access": null,
   "apply_url": null,

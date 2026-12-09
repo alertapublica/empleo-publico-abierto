@@ -246,5 +246,10 @@
   "before": "2026-12-03",
   "kind": "deadline_changed",
   "offer": "bsm:1375747655"
+ },
+ {
+  "at": "2026-12-09T05:07:26+00:00",
+  "kind": "closed",
+  "offer": "bsm:1368200755"
  }
 ]

@@ -60,5 +60,10 @@
   "before": "2026-12-04",
   "kind": "deadline_changed",
   "offer": "renfe:1378505757"
+ },
+ {
+  "at": "2026-12-09T05:07:26+00:00",
+  "kind": "closed",
+  "offer": "renfe:1378334957"
  }
 ]

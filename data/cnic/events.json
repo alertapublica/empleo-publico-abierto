@@ -103,5 +103,25 @@
   "at": "2026-11-27T06:37:28+00:00",
   "kind": "new",
   "offer": "cnic:TTS-DSM-11.26"
+ },
+ {
+  "at": "2026-12-09T05:07:26+00:00",
+  "kind": "closed",
+  "offer": "cnic:IP-JAC-10.26"
+ },
+ {
+  "at": "2026-12-09T05:07:26+00:00",
+  "kind": "closed",
+  "offer": "cnic:PREDOC-EL-11.26"
+ },
+ {
+  "at": "2026-12-09T05:07:26+00:00",
+  "kind": "closed",
+  "offer": "cnic:PREDOC-PGP-10.26"
+ },
+ {
+  "at": "2026-12-09T05:07:26+00:00",
+  "kind": "closed",
+  "offer": "cnic:Postdoc-RFJ-11.26"
  }
 ]
