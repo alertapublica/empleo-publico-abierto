@@ -1,22 +1,22 @@
 {
  "emasesa": {
   "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 439,
+  "lecturas": 440,
   "resultado": "error"
  },
  "idisna": {
   "desde": "2026-12-09T17:37:29+00:00",
-  "lecturas": 2,
+  "lecturas": 3,
   "resultado": "error"
  },
  "ua": {
   "desde": "2026-12-09T09:37:31+00:00",
-  "lecturas": 18,
+  "lecturas": 19,
   "resultado": "error"
  },
  "ull": {
   "desde": "2026-12-09T13:07:30+00:00",
-  "lecturas": 11,
+  "lecturas": 12,
   "resultado": "error"
  }
 }
