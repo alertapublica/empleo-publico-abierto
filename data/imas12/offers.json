@@ -2210,5 +2210,52 @@
   "status": "open",
   "title": "PERSONAL INVESTIGADOR ( REF.2612/02) - DR. F. BARTOLOMÉ",
   "url": "https://fibh12o.fundanetsuite.com/convocatoriaspropias/es/Convocatorias/VerConvocatoria/73"
+ },
+ "74": {
+  "apply_url": "https://fibh12o.fundanetsuite.com/convocatoriaspropias/es/Convocatorias/VerConvocatoria/74",
+  "category": null,
+  "closed_at": null,
+  "code": null,
+  "company": "i+12 (FIBH12O)",
+  "contract": "Indefinido Art.23 Bis de la Ley 14/2011",
+  "country": null,
+  "deadline": "2026-12-13",
+  "deadline_rule": null,
+  "deadline_time": "23:59",
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-09T14:07:27+00:00",
+  "id": "imas12:74",
+  "kind": null,
+  "listed_deadline": "2026-12-13",
+  "location": "Comunidad de Madrid",
+  "missed_runs": 0,
+  "opens_on": "2026-12-09",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 1,
+  "positions": null,
+  "published_on": null,
+  "ref": "74",
+  "region": "Comunidad de Madrid",
+  "sections": [
+   {
+    "html": "<p>CATEGORÍA : ÁREA 2 GUPO II- Titulado superior </p><p>IP_ Dr. Joaquín MArtínez </p><p>REF- 2612/33</p>",
+    "level": 2,
+    "title": "Convocatoria"
+   },
+   {
+    "html": "<ul><li><a href=\"https://fibh12o.fundanetsuite.com/convocatoriaspropias/es/Convocatorias/DescargarDocumentoBases/74\">Bases de la convocatoria</a></li></ul>",
+    "level": 2,
+    "title": "Documentos de la convocatoria"
+   }
+  ],
+  "source": "imas12",
+  "source_title": null,
+  "status": "open",
+  "title": "PERSONAL INVESTIGADOR ( REF 2612/33) - DR. MARTÍNEZ",
+  "url": "https://fibh12o.fundanetsuite.com/convocatoriaspropias/es/Convocatorias/VerConvocatoria/74"
  }
 }

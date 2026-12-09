@@ -3408,5 +3408,47 @@
   "status": "open",
   "title": "Técnico/a en Gobierno del Dato y Transformación Digital -",
   "url": "https://seleccionisdefe.es/convocatoria-2693"
+ },
+ "2694": {
+  "apply_url": "https://seleccionisdefe.es/registro-2694",
+  "category": null,
+  "closed_at": null,
+  "code": "2026-T00223 (3)",
+  "company": "ISDEFE",
+  "contract": "Contrato indefinido",
+  "country": null,
+  "deadline": "2026-12-15",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-09T14:07:27+00:00",
+  "id": "isdefe:2694",
+  "kind": "indefinido",
+  "listed_deadline": "2026-12-15",
+  "location": null,
+  "missed_runs": 0,
+  "opens_on": "2026-12-09",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": null,
+  "published_on": "2026-12-09",
+  "ref": "2694",
+  "region": "Sin ubicación",
+  "sections": [
+   {
+    "html": "<p>En <strong>ISDEFE</strong> - <em>(Ingeniería de Sistemas para la Defensa de España S.A., S.M.E, M.,), empresa dedicada a la Ingeniería de capital público 100% del Ministerio de Defensa -</em>, estamos buscando incorporar un/a:</p><p><em><strong>Ingeniero/a de Navegación Aérea </strong></em></p><p><strong>Titulaciones </strong></p><p>Ingenieriá Aeronáutica</p><p><strong>Funciones habituales:</strong></p><p>- Seguimiento y análisis de normativa sobre seguridad operacional ATM/ANS desarrollada por organismo internacionales y propuestas de desarrollo o modificación de normativa a nivel nacional.</p><p><strong>Requisitos Imprescindibles</strong></p><p>Tener una experiencia máxima de 1 y 4 años.</p><p>MS 365</p><p><strong>Requisitos Valorables</strong></p><p>Experiencia con normativa del Cielo único europeo y normativa EASA en el ámbito de navegación aéreaTécnicas de auditoríaAnálisis de riesgos</p><p>Máster Universitario de Sistemas de Transporte Aéreo (MUSTA)</p><p>Conocimientos en Normativa de navegación aérea: EASA/UE</p><p>Inglés Valorable 700 puntos en TOEIC (listening, reading).</p><p>SE OFRECE CONTRATO INDEFINIDO</p><p><em>(A efectos de procesos de selección, la prueba TOEIC tendrá una validez de dos años desde la fecha de su última realización a través de ISDEFE.<br/>\r\nExcepcionalmente, cuando se exija un nivel mínimo de inglés, la persona podrá repetir la prueba siempre y cuando hayan transcurrido al menos tres meses desde la última convocatoria realizada por ISDEFE.<br/>\r\nEl personal interno se regirá por la política de la empresa).</em></p>",
+    "level": 2,
+    "title": "Perfil del puesto"
+   }
+  ],
+  "source": "isdefe",
+  "source_title": "Ingeniero/a de Navegación Aérea (2026-T00223) (3)",
+  "status": "open",
+  "title": "Ingeniero/a de Navegación Aérea",
+  "url": "https://seleccionisdefe.es/convocatoria-2694"
  }
 }
