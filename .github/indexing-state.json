@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-08",
- "enviados": 0,
+ "enviados": 5,
  "urls": {
   "https://alertapublica.es/ofertas/andalucia-694930/": {
    "acuse": "2026-12-03T05:43:14+00:00",
@@ -8,24 +8,24 @@
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/andalucia-698644/": {
-   "acuse": "2026-12-07T05:15:11+00:00",
+   "acuse": "2026-12-09T05:23:55+00:00",
    "huella": null,
-   "tipo": "URL_UPDATED"
+   "tipo": "URL_DELETED"
   },
   "https://alertapublica.es/ofertas/andalucia-698647/": {
-   "acuse": "2026-12-07T05:15:12+00:00",
+   "acuse": "2026-12-09T05:23:55+00:00",
    "huella": null,
-   "tipo": "URL_UPDATED"
+   "tipo": "URL_DELETED"
   },
   "https://alertapublica.es/ofertas/andalucia-698650/": {
-   "acuse": "2026-12-07T05:15:12+00:00",
+   "acuse": "2026-12-09T05:23:55+00:00",
    "huella": null,
-   "tipo": "URL_UPDATED"
+   "tipo": "URL_DELETED"
   },
   "https://alertapublica.es/ofertas/andalucia-698683/": {
-   "acuse": "2026-12-07T05:15:12+00:00",
+   "acuse": "2026-12-09T05:23:56+00:00",
    "huella": null,
-   "tipo": "URL_UPDATED"
+   "tipo": "URL_DELETED"
   },
   "https://alertapublica.es/ofertas/bsm-1356558055/": {
    "acuse": "2026-11-29T09:30:39+00:00",
@@ -38,8 +38,8 @@
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/bsm-1368200755/": {
-   "acuse": "2026-11-29T09:30:39+00:00",
-   "huella": "973a7899d14d0f430faa4e91d702fd02cf86ff332f9166126cb770655e7c0245",
+   "acuse": "2026-12-09T05:23:56+00:00",
+   "huella": null,
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/bsm-1373793455/": {
