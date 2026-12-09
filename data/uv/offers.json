@@ -1498,6 +1498,63 @@
   "title": "Investigador/a no doctor/a · Digitalización de la movilidad y desarrollo de herramientas tecnológicas de espacios de datos",
   "url": "https://www.uv.es/uvweb/transparencia-uv/es/personas/ptgas/puestos-trabajo-oferta-empleo/convocatorias-seleccion/convocatorias-pas-investigacion/investigador/no-doctor/a/cpi-26-715-1285948739713/ConvPASInves.html?id=1286514548326"
  },
+ "1286515415541": {
+  "apply_url": "https://www.uv.es/uvweb/transparencia-uv/es/personas/ptgas/puestos-trabajo-oferta-empleo/convocatorias-seleccion/convocatorias-pas-investigacion/investigador/no-doctor/a/cpi-26-706-1285948739713/ConvPASInves.html?id=1286515415541",
+  "category": "Investigador/a no doctor/a",
+  "closed_at": null,
+  "code": "CPI-26-706",
+  "company": "Universitat de València",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-23",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-09T07:37:26+00:00",
+  "id": "uv:1286515415541",
+  "kind": null,
+  "listed_deadline": "2026-12-23",
+  "location": "Comunitat Valenciana",
+  "missed_runs": 0,
+  "opens_on": "2026-12-10",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": 1,
+  "published_on": "2026-12-09",
+  "ref": "1286515415541",
+  "region": "Comunitat Valenciana",
+  "sections": [
+   {
+    "html": "<p><a href=\"https://www.uv.es/pasinvest/CONVOCATORIAS%202026/CPI-26-706-L.I-AEI-MICIU/CPI-26-706-710-711-717-ingl.pdf\">ENGLISH INFORMATION</a></p>",
+    "level": 2,
+    "title": "Notas informativas"
+   },
+   {
+    "html": "<ul><li>Nombre: CPI-26-706</li><li>Grupo: A</li><li>Categoría: Investigador/a no doctor/a</li><li>Proyecto: CPI-26-706, «Física experimental de partículas, astroparticulas, nuclear y sus aplicaciones».</li><li>Responsable del proyecto de investigación: VERONICA SANZ GONZALEZ</li></ul>",
+    "level": 2,
+    "title": "Plaza"
+   },
+   {
+    "html": "<ul><li>Fecha publicación DOGV: 09-12-2026</li><li><a href=\"https://www.uv.es/pasinvest/CONVOCATORIAS%202026/CPI-26-706-L.I-AEI-MICIU/convocatoria-CPI-26-706-710-711-717-DOGV-cast.zip\">URL publicación DOGV</a></li><li>Nº plazas convocadas: 1</li></ul>",
+    "level": 2,
+    "title": "Convocatoria"
+   },
+   {
+    "html": "<ul><li>Plazo de presentación: Del 10 al 23 de desembre de 2026.</li><li><a href=\"https://webges.uv.es/uvEntreuWeb/#/login?idform=PI03947_CPI26706\">Solicitud electrónica</a></li></ul>",
+    "level": 2,
+    "title": "Solicitudes"
+   }
+  ],
+  "source": "uv",
+  "source_title": null,
+  "status": "open",
+  "title": "Investigador/a no doctor/a · Física experimental de partículas, astroparticulas, nuclear y sus aplicaciones",
+  "url": "https://www.uv.es/uvweb/transparencia-uv/es/personas/ptgas/puestos-trabajo-oferta-empleo/convocatorias-seleccion/convocatorias-pas-investigacion/investigador/no-doctor/a/cpi-26-706-1285948739713/ConvPASInves.html?id=1286515415541"
+ },
  "1286515491115": {
   "apply_url": "https://www.uv.es/uvweb/transparencia-uv/es/personas/ptgas/puestos-trabajo-oferta-empleo/convocatorias-seleccion/convocatorias-pas-investigacion/tecnico-medio-investigacion/cpi-26-705-1285948739300/ConvPASInves.html?id=1286515491115",
   "category": "Técnico Medio de Investigación",
@@ -1601,5 +1658,290 @@
   "status": "open",
   "title": "Técnico Medio de Investigación · Tecnologías avanzadas de detección de luz de centelleo para la física de neutrinos. (CIPROM/2026/030)",
   "url": "https://www.uv.es/uvweb/transparencia-uv/es/personas/ptgas/puestos-trabajo-oferta-empleo/convocatorias-seleccion/convocatorias-pas-investigacion/tecnico-medio-investigacion/cpi-26-713-1285948739300/ConvPASInves.html?id=1286515495333"
+ },
+ "1286515515688": {
+  "apply_url": "https://www.uv.es/uvweb/transparencia-uv/es/personas/ptgas/puestos-trabajo-oferta-empleo/convocatorias-seleccion/convocatorias-pas-investigacion/investigador-formacion/cpi-26-708-1285948739964/ConvPASInves.html?id=1286515515688",
+  "category": "Investigador en formación",
+  "closed_at": null,
+  "code": "CPI-26-708",
+  "company": "Universitat de València",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-23",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-09T07:37:26+00:00",
+  "id": "uv:1286515515688",
+  "kind": null,
+  "listed_deadline": "2026-12-23",
+  "location": "Comunitat Valenciana",
+  "missed_runs": 0,
+  "opens_on": "2026-12-10",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": 2,
+  "published_on": "2026-12-09",
+  "ref": "1286515515688",
+  "region": "Comunitat Valenciana",
+  "sections": [
+   {
+    "html": "<p><a href=\"https://www.uv.es/pasinvest/CONVOCATORIAS%202026/CPI-26-708-CIPROM/CPI-26-708-712-ING.pdf\">ENGLISH INFORMATION</a></p>",
+    "level": 2,
+    "title": "Notas informativas"
+   },
+   {
+    "html": "<ul><li>Nombre: CPI-26-708</li><li>Grupo: A</li><li>Subgrupo: A1</li><li>Categoría: Investigador/a en formació</li><li>Proyecto: «Factores de coloquialización y alfabetización en el español del siglo XX. CPI-26-708. (CIPROM/2026/056)»</li><li>Responsable del proyecto de investigación: SALVADOR PONS BORDERIA</li></ul>",
+    "level": 2,
+    "title": "Plaza"
+   },
+   {
+    "html": "<ul><li>Fecha publicación DOGV: 09-12-2026</li><li><a href=\"https://www.uv.es/pasinvest/CONVOCATORIAS%202026/CPI-26-708-CIPROM/CONV-CPI-26-708-712-DOGV.zip\">URL publicación DOGV</a></li><li>Nº plazas convocadas: 2</li></ul>",
+    "level": 2,
+    "title": "Convocatoria"
+   },
+   {
+    "html": "<ul><li>Plazo de presentación: Del 10 de desembre al 23 de desembre de 2026.</li><li><a href=\"https://webges.uv.es/uvEntreuWeb/#/login?idform=PI03945_CPI26708\">Solicitud electrónica</a></li></ul>",
+    "level": 2,
+    "title": "Solicitudes"
+   }
+  ],
+  "source": "uv",
+  "source_title": null,
+  "status": "open",
+  "title": "Investigador en formación · Factores de coloquialización y alfabetización en el español del siglo XX. (CIPROM/2026/056)",
+  "url": "https://www.uv.es/uvweb/transparencia-uv/es/personas/ptgas/puestos-trabajo-oferta-empleo/convocatorias-seleccion/convocatorias-pas-investigacion/investigador-formacion/cpi-26-708-1285948739964/ConvPASInves.html?id=1286515515688"
+ },
+ "1286515516465": {
+  "apply_url": "https://www.uv.es/uvweb/transparencia-uv/es/personas/ptgas/puestos-trabajo-oferta-empleo/convocatorias-seleccion/convocatorias-pas-investigacion/investigador-formacion/cpi-26-712-1285948739964/ConvPASInves.html?id=1286515516465",
+  "category": "Investigador en formación",
+  "closed_at": null,
+  "code": "CPI-26-712",
+  "company": "Universitat de València",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-23",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-09T07:37:26+00:00",
+  "id": "uv:1286515516465",
+  "kind": null,
+  "listed_deadline": "2026-12-23",
+  "location": "Comunitat Valenciana",
+  "missed_runs": 0,
+  "opens_on": "2026-12-10",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": 1,
+  "published_on": "2026-12-09",
+  "ref": "1286515516465",
+  "region": "Comunitat Valenciana",
+  "sections": [
+   {
+    "html": "<p><a href=\"https://www.uv.es/pasinvest/CONVOCATORIAS%202026/CPI-26-712-CIPROM/CPI-26-708-712-ING.pdf\">ENGLISH INFORMATION</a></p>",
+    "level": 2,
+    "title": "Notas informativas"
+   },
+   {
+    "html": "<ul><li>Nombre: CPI-26-712</li><li>Grupo: A</li><li>Subgrupo: A1</li><li>Categoría: Investigador/a en formació</li><li>Proyecto: «Identification and functional analysis of potential therapeutic targets and biomarkers in fibrosis. CPI-26-712. (CIPROM/2026/042)»</li><li>Responsable del proyecto de investigación: MARIA DOLORES BARRACHINA SANCHO</li></ul>",
+    "level": 2,
+    "title": "Plaza"
+   },
+   {
+    "html": "<ul><li>Fecha publicación DOGV: 09-12-2026</li><li><a href=\"https://www.uv.es/pasinvest/CONVOCATORIAS%202026/CPI-26-712-CIPROM/CONV-CPI-26-708-712-DOGV.zip\">URL publicación DOGV</a></li><li>Nº plazas convocadas: 1</li></ul>",
+    "level": 2,
+    "title": "Convocatoria"
+   },
+   {
+    "html": "<ul><li>Plazo de presentación: Del 10 de desembre al 23 de desembre de 2026.</li><li><a href=\"https://webges.uv.es/uvEntreuWeb/#/login?idform=PI03946_CPI26712\">Solicitud electrónica</a></li></ul>",
+    "level": 2,
+    "title": "Solicitudes"
+   }
+  ],
+  "source": "uv",
+  "source_title": null,
+  "status": "open",
+  "title": "Investigador en formación · Identification and functional analysis of potential therapeutic targets and biomarkers in fibrosis. (CIPROM/2026/042)",
+  "url": "https://www.uv.es/uvweb/transparencia-uv/es/personas/ptgas/puestos-trabajo-oferta-empleo/convocatorias-seleccion/convocatorias-pas-investigacion/investigador-formacion/cpi-26-712-1285948739964/ConvPASInves.html?id=1286515516465"
+ },
+ "1286515728657": {
+  "apply_url": "https://www.uv.es/uvweb/transparencia-uv/es/personas/ptgas/puestos-trabajo-oferta-empleo/convocatorias-seleccion/convocatorias-pas-investigacion/investigador/no-doctor/a/cpi-26-710-1285948739713/ConvPASInves.html?id=1286515728657",
+  "category": "Investigador/a no doctor/a",
+  "closed_at": null,
+  "code": "CPI-26-710",
+  "company": "Universitat de València",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-23",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-09T07:37:26+00:00",
+  "id": "uv:1286515728657",
+  "kind": null,
+  "listed_deadline": "2026-12-23",
+  "location": "Comunitat Valenciana",
+  "missed_runs": 0,
+  "opens_on": "2026-12-10",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": 1,
+  "published_on": "2026-12-09",
+  "ref": "1286515728657",
+  "region": "Comunitat Valenciana",
+  "sections": [
+   {
+    "html": "<p><a href=\"https://www.uv.es/pasinvest/CONVOCATORIAS%202026/CPI-26-710-L.I-AEI-MICIU-FEDER/CPI-26-706-710-711-717-ingl.pdf\">ENGLISH INFORMATION</a></p>",
+    "level": 2,
+    "title": "Notas informativas"
+   },
+   {
+    "html": "<ul><li>Nombre: CPI-26-710</li><li>Grupo: A</li><li>Subgrupo: A1</li><li>Categoría: Investigador/a no doctor/a</li><li>Proyecto: CPI-26-710, a cargo de la línea de investigación: «Astrofísica relativista i d'altes energies».</li><li>Responsable del proyecto de investigación: MANEL PERUCHO PLA</li></ul>",
+    "level": 2,
+    "title": "Plaza"
+   },
+   {
+    "html": "<ul><li>Fecha publicación DOGV: 09-12-2026</li><li><a href=\"https://www.uv.es/pasinvest/CONVOCATORIAS%202026/CPI-26-710-L.I-AEI-MICIU-FEDER/convocatoria-CPI-26-706-710-711-717-DOGV-cast.zip\">URL publicación DOGV</a></li><li>Nº plazas convocadas: 1</li></ul>",
+    "level": 2,
+    "title": "Convocatoria"
+   },
+   {
+    "html": "<ul><li>Plazo de presentación: Del 10 al 23 de desembre de 2026.</li><li><a href=\"https://webges.uv.es/uvEntreuWeb/#/login?idform=PI03948_CPI26710\">Solicitud electrónica</a></li></ul>",
+    "level": 2,
+    "title": "Solicitudes"
+   }
+  ],
+  "source": "uv",
+  "source_title": null,
+  "status": "open",
+  "title": "Investigador/a no doctor/a · Astrofísica relativista i d'altes energies",
+  "url": "https://www.uv.es/uvweb/transparencia-uv/es/personas/ptgas/puestos-trabajo-oferta-empleo/convocatorias-seleccion/convocatorias-pas-investigacion/investigador/no-doctor/a/cpi-26-710-1285948739713/ConvPASInves.html?id=1286515728657"
+ },
+ "1286515729313": {
+  "apply_url": "https://www.uv.es/uvweb/transparencia-uv/es/personas/ptgas/puestos-trabajo-oferta-empleo/convocatorias-seleccion/convocatorias-pas-investigacion/investigador/no-doctor/a/cpi-26-711-1285948739713/ConvPASInves.html?id=1286515729313",
+  "category": "Investigador/a no doctor/a",
+  "closed_at": null,
+  "code": "CPI-26-711",
+  "company": "Universitat de València",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-23",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-09T07:37:26+00:00",
+  "id": "uv:1286515729313",
+  "kind": null,
+  "listed_deadline": "2026-12-23",
+  "location": "Comunitat Valenciana",
+  "missed_runs": 0,
+  "opens_on": "2026-12-10",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": 1,
+  "published_on": "2026-12-09",
+  "ref": "1286515729313",
+  "region": "Comunitat Valenciana",
+  "sections": [
+   {
+    "html": "<p><a href=\"https://www.uv.es/pasinvest/CONVOCATORIAS%202026/CPI-26-711-L.I/CPI-26-706-710-711-717-ingl.pdf\">ENGLISH INFORMATION</a></p>",
+    "level": 2,
+    "title": "Notas informativas"
+   },
+   {
+    "html": "<ul><li>Nombre: CPI-26-711</li><li>Grupo: A</li><li>Subgrupo: A1</li><li>Categoría: Investigador/a no doctor/a</li><li>Proyecto: CPI-26-711», a cargo de la línea de investigación: «Estudios e investigaciones de informalidad laboral, precariedad y pobreza».</li><li>Responsable del proyecto de investigación: RAUL LORENTE CAMPOS</li></ul>",
+    "level": 2,
+    "title": "Plaza"
+   },
+   {
+    "html": "<ul><li>Fecha publicación DOGV: 09-12-2026</li><li><a href=\"https://www.uv.es/pasinvest/CONVOCATORIAS%202026/CPI-26-711-L.I/convocatoria-CPI-26-706-710-711-717-DOGV-cast.zip\">URL publicación DOGV</a></li><li>Nº plazas convocadas: 1</li></ul>",
+    "level": 2,
+    "title": "Convocatoria"
+   },
+   {
+    "html": "<ul><li>Plazo de presentación: Del 10 al 23 de desembre de 2026.</li><li><a href=\"https://webges.uv.es/uvEntreuWeb/#/login?idform=PI03949_CPI26711\">Solicitud electrónica</a></li></ul>",
+    "level": 2,
+    "title": "Solicitudes"
+   }
+  ],
+  "source": "uv",
+  "source_title": null,
+  "status": "open",
+  "title": "Investigador/a no doctor/a · Estudios e investigaciones de informalidad laboral, precariedad y pobreza",
+  "url": "https://www.uv.es/uvweb/transparencia-uv/es/personas/ptgas/puestos-trabajo-oferta-empleo/convocatorias-seleccion/convocatorias-pas-investigacion/investigador/no-doctor/a/cpi-26-711-1285948739713/ConvPASInves.html?id=1286515729313"
+ },
+ "1286515765355": {
+  "apply_url": "https://www.uv.es/uvweb/transparencia-uv/es/personas/ptgas/puestos-trabajo-oferta-empleo/convocatorias-seleccion/convocatorias-pas-investigacion/investigador/doctor/a/cpi-26-717-1285948739776/ConvPASInves.html?id=1286515765355",
+  "category": "Investigador/a doctor/a",
+  "closed_at": null,
+  "code": "CPI-26-717",
+  "company": "Universitat de València",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-23",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-09T07:37:26+00:00",
+  "id": "uv:1286515765355",
+  "kind": null,
+  "listed_deadline": "2026-12-23",
+  "location": "Comunitat Valenciana",
+  "missed_runs": 0,
+  "opens_on": "2026-12-10",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": 1,
+  "published_on": "2026-12-09",
+  "ref": "1286515765355",
+  "region": "Comunitat Valenciana",
+  "sections": [
+   {
+    "html": "<p><a href=\"https://www.uv.es/pasinvest/CONVOCATORIAS%202026/CPI-26-717-L.I-CIPROM/CPI-26-706-710-711-717-ingl.pdf\">ENGLISH INFORMATION</a></p>",
+    "level": 2,
+    "title": "Notas informativas"
+   },
+   {
+    "html": "<ul><li>Nombre: CPI-26-717</li><li>Grupo: A</li><li>Subgrupo: A1</li><li>Categoría: Investigador/a doctor/a</li><li>Proyecto: CPI-26-717, a cargo de la línea de investigación: «Investigación sobre lengua hablada y diacronía».</li><li>Responsable del proyecto de investigación: SALVADOR PONS BORDERIA</li></ul>",
+    "level": 2,
+    "title": "Plaza"
+   },
+   {
+    "html": "<ul><li>Fecha publicación DOGV: 09-12-2026</li><li><a href=\"https://www.uv.es/pasinvest/CONVOCATORIAS%202026/CPI-26-717-L.I-CIPROM/convocatoria-CPI-26-706-710-711-717-DOGV-cast.zip\">URL publicación DOGV</a></li><li>Nº plazas convocadas: 1</li></ul>",
+    "level": 2,
+    "title": "Convocatoria"
+   },
+   {
+    "html": "<ul><li>Plazo de presentación: Del 10 al 23 de desembre de 2026.</li><li><a href=\"https://webges.uv.es/uvEntreuWeb/#/login?idform=PI03950_CPI26717\">Solicitud electrónica</a></li></ul>",
+    "level": 2,
+    "title": "Solicitudes"
+   }
+  ],
+  "source": "uv",
+  "source_title": null,
+  "status": "open",
+  "title": "Investigador/a doctor/a · Investigación sobre lengua hablada y diacronía",
+  "url": "https://www.uv.es/uvweb/transparencia-uv/es/personas/ptgas/puestos-trabajo-oferta-empleo/convocatorias-seleccion/convocatorias-pas-investigacion/investigador/doctor/a/cpi-26-717-1285948739776/ConvPASInves.html?id=1286515765355"
  }
 }
