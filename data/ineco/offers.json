@@ -932,7 +932,7 @@
  "3205940": {
   "apply_url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3205940",
   "category": null,
-  "closed_at": "2026-12-03T13:07:27+00:00",
+  "closed_at": null,
   "code": "26790",
   "company": "Ineco",
   "contract": null,
@@ -949,7 +949,7 @@
   "kind": null,
   "listed_deadline": null,
   "location": "Madrid",
-  "missed_runs": 3,
+  "missed_runs": 0,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -987,7 +987,7 @@
   ],
   "source": "ineco",
   "source_title": "26790 - Consultor/a de Inteligencia Artificial",
-  "status": "closed",
+  "status": "open",
   "title": "Consultor/a de Inteligencia Artificial",
   "url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3205940"
  },

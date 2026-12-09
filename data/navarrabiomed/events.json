@@ -62,5 +62,10 @@
   "before": "2026-12-02",
   "kind": "deadline_changed",
   "offer": "navarrabiomed:26-44"
+ },
+ {
+  "at": "2026-12-09T11:07:24+00:00",
+  "kind": "closed",
+  "offer": "navarrabiomed:26-44"
  }
 ]

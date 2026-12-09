@@ -1,17 +1,27 @@
 {
  "aena": {
   "desde": "2026-12-09T10:37:23+00:00",
-  "lecturas": 1,
+  "lecturas": 2,
   "resultado": "error"
  },
  "emasesa": {
   "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 424,
+  "lecturas": 425,
+  "resultado": "error"
+ },
+ "fgv": {
+  "desde": "2026-12-09T11:07:24+00:00",
+  "lecturas": 1,
+  "resultado": "error"
+ },
+ "idisna": {
+  "desde": "2026-12-09T11:07:24+00:00",
+  "lecturas": 1,
   "resultado": "error"
  },
  "ua": {
   "desde": "2026-12-09T09:37:31+00:00",
-  "lecturas": 3,
+  "lecturas": 4,
   "resultado": "error"
  }
 }
