@@ -1,7 +1,22 @@
 {
+ "emacsa": {
+  "desde": "2026-12-09T08:07:22+00:00",
+  "lecturas": 1,
+  "resultado": "error"
+ },
  "emasesa": {
   "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 418,
+  "lecturas": 419,
+  "resultado": "error"
+ },
+ "idibaps": {
+  "desde": "2026-12-09T08:07:22+00:00",
+  "lecturas": 1,
+  "resultado": "error"
+ },
+ "puertos": {
+  "desde": "2026-12-09T08:07:22+00:00",
+  "lecturas": 1,
   "resultado": "error"
  }
 }
