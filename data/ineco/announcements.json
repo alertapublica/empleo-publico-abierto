@@ -1059,6 +1059,24 @@
   "url": "https://inecoreposicionespecifica.people-experts.com/ineco#section-10",
   "via": "tasa"
  },
+ "ineco:414df3f78dd6": {
+  "access": "libre",
+  "apply_url": "https://inecoreposicionordinaria.people-experts.com/ineco",
+  "contract": "indefinido",
+  "date": "2026-12-09",
+  "deadline": "2026-12-14",
+  "deadline_time": "11:59",
+  "first_seen": "2026-12-09T17:07:30+00:00",
+  "location": null,
+  "process": "Tasa de reposición ordinaria 2026 (TRO26)",
+  "process_url": "https://inecoreposicionordinaria.people-experts.com/ineco",
+  "source": "ineco",
+  "state": "abierto",
+  "system": "concurso-oposicion",
+  "title": "PUBLICACIÓN DE CORRECCIÓN DE ERRORES EN EL ANEXO ESPECÍFICO DEL PUESTO TRO26-ECS-066 INCLUIDO EN EL BLOQUE 5 DE LA RELACIÓN DE PUESTOS OFERTADOS CORRESPONDIENTES A LA TASA DE REPOSICIÓN ORDINARIA 2026 EN LA EMPRESA INECO.",
+  "url": "https://inecoreposicionordinaria.people-experts.com/ineco#section-7",
+  "via": "tasa"
+ },
  "ineco:444a9045e8fa": {
   "access": "libre",
   "apply_url": null,
@@ -3902,6 +3920,24 @@
   "system": "concurso-oposicion",
   "title": "PUBLICACIÓN DE LA RELACIÓN DE PERSONAS CANDIDATAS QUE OBTIENEN PLAZA EN LOS PUESTOS INCLUIDOS EN LA CONVOCATORIA DE REPESCA 2 DE PUESTOS DE TRABAJO INDEFINIDOS CORRESPONDIENTE A PLAZAS NO CUBIERTAS EN LAS TASAS DE REPOSICIÓN DE LOS AÑOS 2022, 2023, 2024 Y 2025 EN LA EMPRESA INECO.",
   "url": "https://inecoreposicionespecifica.people-experts.com/ineco#section-10",
+  "via": "tasa"
+ },
+ "ineco:f9ccdd4d9f34": {
+  "access": "libre",
+  "apply_url": null,
+  "contract": "indefinido",
+  "date": "2026-12-09",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-12-09T17:07:30+00:00",
+  "location": null,
+  "process": "Tasa de reposición específica 2026 (TRE26)",
+  "process_url": "https://inecoreposicionespecifica.people-experts.com/ineco",
+  "source": "ineco",
+  "state": "curso",
+  "system": "concurso-oposicion",
+  "title": "PUBLICACIÓN DE LA RELACIÓN PROVISIONAL DE PERSONAS ADMITIDAS Y PENDIENTES DE SUBSANACIÓN DEL BLOQUE 2 DE LA RELACIÓN DE PUESTOS OFERTADOS CORRESPONDIENTES A LA TASA DE REPOSICIÓN ESPECÍFICA 2026 EN LA EMPRESA INECO.",
+  "url": "https://inecoreposicionespecifica.people-experts.com/ineco#section-9",
   "via": "tasa"
  },
  "ineco:fdb2f6df18db": {
