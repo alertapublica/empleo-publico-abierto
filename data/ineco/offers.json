@@ -3970,7 +3970,7 @@
  "3277555": {
   "apply_url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3277555",
   "category": null,
-  "closed_at": "2026-12-03T11:37:29+00:00",
+  "closed_at": null,
   "code": "28012",
   "company": "Ineco",
   "contract": null,
@@ -3987,7 +3987,7 @@
   "kind": null,
   "listed_deadline": null,
   "location": "Barcelona",
-  "missed_runs": 3,
+  "missed_runs": 0,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -4025,7 +4025,7 @@
   ],
   "source": "ineco",
   "source_title": "28012 - Director/a de Obra Ferroviaria",
-  "status": "closed",
+  "status": "open",
   "title": "Director/a de Obra Ferroviaria",
   "url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3277555"
  },
