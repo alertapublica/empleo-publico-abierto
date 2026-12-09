@@ -275,5 +275,52 @@
   "status": "open",
   "title": "2 places + 2 reserves de Responsable d’Arquitectura de Dades",
   "url": "https://www.tmb.cat/ca/w/oferta-10255-responsable-d-arquitectura-de-dades"
+ },
+ "10257": {
+  "apply_url": "https://www.tmb.cat/ca/w/oferta-10257-responsable-medicina-assistencial",
+  "category": null,
+  "closed_at": null,
+  "code": "10257",
+  "company": "TMB",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-20",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-09T05:37:27+00:00",
+  "id": "tmb:10257",
+  "kind": "indefinido",
+  "listed_deadline": "2026-12-20",
+  "location": "Barcelona",
+  "missed_runs": 0,
+  "opens_on": "2026-12-10",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 1,
+  "positions": null,
+  "published_on": null,
+  "ref": "10257",
+  "region": "Cataluña",
+  "sections": [
+   {
+    "html": "<p>Convocatòria de procés de selecció, per oposició, per a la cobertura, amb caràcter indefinit, de 1 plaça de reserva estructural de Responsable de Medicina Assistencial, amb categoria professional Tècnic agregat J, adscrita a la Direcció de Salut, Seguretat i Benestar Laboral de l’Àrea per a les Persones de TMB.</p>\n<p>Requisits de participació:</p>\n\n<ul>\n<li><strong>Titulació acadèmica:</strong> \n<ul>\n<li>Llicenciatura/grau universitari en Medicina.</li>\n<li>Una de les següents especialitats en Medicina:\n<ul>\n<li>Medicina del treball</li>\n<li>Medicina Física i Rehabilitació</li>\n<li>Medicina Familiar i Comunitària</li>\n<li>Cirurgia Ortopèdica i Traumatologia</li>\n<li>Medicina Interna</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n\n<ul>\n<li><strong>Experiència professional:</strong> mínim 3 anys com a metge/ssa en entorns assistencials, treballant en gestió d’accidents de treball i contingències comunes en mútues o salut laboral.</li>\n</ul>\n\n<p>Documentació per a la inscripció (<strong>tot en un únic document</strong>):</p>\n<ul>\n<li><strong>Curriculum vitae</strong> actualitzat amb el <strong>detall de l’experiència professional exigida en el punt 3.5</strong>.</li>\n<li><strong>Titulació</strong> <strong>acadèmica exigida al punt 3.3. </strong></li>\n<li><strong>Document acreditatiu de l'especialitat en medicina exigida al punt 3.4.</strong></li>\n<li><strong>Document d’identitat</strong>.</li>\n<li><strong>Document acreditatiu, si es cau, dels mèrits exigits sol.licitats al punt 8.2.</strong></li>\n</ul>",
+    "level": 2,
+    "title": "Descripció"
+   },
+   {
+    "html": "<p><a href=\"https://www.tmb.cat/documents/20182/2114529/Bases+Responsable+Medicina+Assistencial.pdf/e7fd8a89-79af-6bfa-9a3f-cb7d7efd00fb?t=1796285328143\">Bases de la convocatoria (PDF)</a></p>",
+    "level": 2,
+    "title": "Bases de la convocatòria"
+   }
+  ],
+  "source": "tmb",
+  "source_title": null,
+  "status": "open",
+  "title": "Responsable Medicina Assistencial",
+  "url": "https://www.tmb.cat/ca/w/oferta-10257-responsable-medicina-assistencial"
  }
 }
