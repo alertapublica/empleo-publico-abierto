@@ -5988,5 +5988,22 @@
   "at": "2026-12-10T05:07:28+00:00",
   "kind": "closed",
   "offer": "tragsa:58997"
+ },
+ {
+  "at": "2026-12-10T09:07:25+00:00",
+  "kind": "reopened",
+  "offer": "tragsa:58718"
+ },
+ {
+  "after": "2026-12-16",
+  "at": "2026-12-10T09:07:25+00:00",
+  "before": "2026-12-09",
+  "kind": "deadline_changed",
+  "offer": "tragsa:58718"
+ },
+ {
+  "at": "2026-12-10T09:07:25+00:00",
+  "kind": "closed",
+  "offer": "tragsa:58933"
  }
 ]
