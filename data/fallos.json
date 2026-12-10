@@ -1,32 +1,32 @@
 {
- "emasesa": {
-  "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 442,
+ "adif": {
+  "desde": "2026-12-10T06:07:25+00:00",
+  "lecturas": 1,
   "resultado": "error"
  },
- "fgv": {
-  "desde": "2026-12-10T05:37:22+00:00",
+ "emasesa": {
+  "desde": "2026-11-19T08:07:34+00:00",
+  "lecturas": 443,
+  "resultado": "error"
+ },
+ "enaire": {
+  "desde": "2026-12-10T06:07:25+00:00",
   "lecturas": 1,
   "resultado": "error"
  },
  "idival": {
   "desde": "2026-12-10T05:07:28+00:00",
-  "lecturas": 2,
-  "resultado": "error"
- },
- "puertos": {
-  "desde": "2026-12-10T05:37:22+00:00",
-  "lecturas": 1,
+  "lecturas": 3,
   "resultado": "error"
  },
  "ua": {
   "desde": "2026-12-09T09:37:31+00:00",
-  "lecturas": 21,
+  "lecturas": 22,
   "resultado": "error"
  },
  "ull": {
   "desde": "2026-12-09T13:07:30+00:00",
-  "lecturas": 14,
+  "lecturas": 15,
   "resultado": "error"
  }
 }
