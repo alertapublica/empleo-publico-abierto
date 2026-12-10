@@ -2,7 +2,7 @@
  "7749": {
   "apply_url": "https://www.idisna.es/portal/seccion.aspx?N=7749",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-10T11:07:26+00:00",
   "code": null,
   "company": "IdiSNA",
   "contract": "Actividades científico-técnicas",
@@ -19,7 +19,7 @@
   "kind": null,
   "listed_deadline": "2026-12-10",
   "location": "Navarra",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -37,7 +37,7 @@
   ],
   "source": "idisna",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Ref. 26-33 Personal de apoyo a la investigación",
   "url": "https://www.idisna.es/portal/seccion.aspx?N=7749"
  },
