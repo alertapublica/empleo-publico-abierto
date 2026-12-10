@@ -404,7 +404,7 @@
  "8794773": {
   "apply_url": "https://recruitment.irbbarcelona.org/jobs/8794773-research-associate-ref-pd-26-22",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-10T16:07:26+00:00",
   "code": "PD/26/22",
   "company": "IRB Barcelona",
   "contract": null,
@@ -421,7 +421,7 @@
   "kind": null,
   "listed_deadline": "2026-12-10",
   "location": "Barcelona",
-  "missed_runs": 2,
+  "missed_runs": 3,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -439,7 +439,7 @@
   ],
   "source": "irb",
   "source_title": "Research Associate (Ref. PD/26/22)",
-  "status": "open",
+  "status": "closed",
   "title": "Research Associate",
   "url": "https://recruitment.irbbarcelona.org/jobs/8794773-research-associate-ref-pd-26-22"
  },
