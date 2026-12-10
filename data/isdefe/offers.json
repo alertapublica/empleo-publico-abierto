@@ -3492,5 +3492,47 @@
   "status": "open",
   "title": "Técnico/a especialista en HCL Notes/Domino",
   "url": "https://seleccionisdefe.es/convocatoria-2695"
+ },
+ "2696": {
+  "apply_url": "https://seleccionisdefe.es/registro-2696",
+  "category": null,
+  "closed_at": null,
+  "code": "2026-T00387 2",
+  "company": "ISDEFE",
+  "contract": "Contrato indefinido",
+  "country": null,
+  "deadline": "2026-12-16",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-10T14:07:25+00:00",
+  "id": "isdefe:2696",
+  "kind": "indefinido",
+  "listed_deadline": "2026-12-16",
+  "location": "A Coruña",
+  "missed_runs": 0,
+  "opens_on": "2026-12-10",
+  "parent_ref": null,
+  "place": "A Coruña",
+  "portal_tries": 0,
+  "positions": null,
+  "published_on": "2026-12-10",
+  "ref": "2696",
+  "region": "Galicia",
+  "sections": [
+   {
+    "html": "<p>En <strong>ISDEFE</strong> - <em>(Ingeniería de Sistemas para la Defensa de España S.A., S.M.E, M.,), empresa dedicada a la Ingeniería de capital público 100% del Ministerio de Defensa -</em>, estamos buscando incorporar un/a Consultor/a en Inteligencia Artificial (IA) Generativa.</p><p><strong>Titulaciones </strong></p><p>Titulaciones STEM, ADE, Económicas o Derecho</p><p><strong>Funciones habituales:</strong></p><p>Realización de trabajos de investigación, estudios y análisis sobre los impactos de la IA a distintos niveles (sociales, éticos, económicos, normativos, etc.). Identificación, coordinación y dinamización de think tanks centrados en IA. Interlocución y reuniones con administraciones, organismos, instituciones académicas y agentes del ecosistema IA en general. Apoyo a la gestión de proyectos innovadores en el ámbito de la IA. Revisión editorial, evaluación, preparación y maquetación de documentación, informes técnicos y material de apoyo. Elaboración de presentaciones de alto impacto.  </p><p><strong>Requisitos imprescindibles que debe cumplir el/la candidato/a:</strong></p><p>De 5 a 12 años de experiencia.</p><p>Consultoría estratégica en el uso de la IA Generativa, enfocada a la investigación de sus impactos, con un enfoque multidisciplinar, de investigación aplicada y anticipación de soluciones regulatorias. </p><p>Es importante que tenga experiencia en:</p><p>- Aplicación práctica de modelos de lenguaje LLM en casos de uso reales en empresas.<br/>\r\n- Participación activa o coordinación de think tanks en tecnologías disruptivas, preferiblemente relacionados con IA.<br/>\r\n- Participación activa o dinamización de comunidades (empresariales, académicas, etc.) en torno a tecnologías emergentes o en transferencia tecnológica a empresas.<br/>\r\n- Gestión de proyectos de innovación en tecnologías disruptivas como la IA.<br/>\r\n- Elaboración de documentación estratégica de alto nivel e informes técnicos de apoyo a la toma de decisiones. <br/>\r\n- Capacidades de divulgación de conocimiento técnico complejo a todo tipo de audiencias, técnicas y no técnicas. </p><p><strong>Requisitos Valorables</strong></p><p>Experiencia en :</p><p>- Participación en centros tecnológicos, grupos de investigación o redes académicas especializadas en inteligencia artificial o procesamiento del lenguaje natural.<br/>\r\n- Colaboraciones público-privadas como incubadoras o aceleradoras tecnológicas.</p><p>Conocimientos en creación y ajuste de modelos de lenguaje .</p><p>Ingles valorable 700 puntos TOEIC</p><p><em>(A efectos de procesos de selección, la prueba TOEIC tendrá una validez de dos años desde la fecha de su última realización a través de ISDEFE. Excepcionalmente, cuando se exija un nivel mínimo de inglés, la persona podrá repetir la prueba siempre y cuando hayan transcurrido al menos tres meses desde la última convocatoria realizada por ISDEFE. El personal interno se regirá por la política de la empresa).</em></p><p>SE OFRECE CONTRATO INDEFINIDO<br/>\r\n </p>",
+    "level": 2,
+    "title": "Perfil del puesto"
+   }
+  ],
+  "source": "isdefe",
+  "source_title": "Consultor/a en Inteligencia Artificial (IA) Generativa, (A Coruña) (2026-T00387)2",
+  "status": "open",
+  "title": "Consultor/a en Inteligencia Artificial (IA) Generativa, (A Coruña)",
+  "url": "https://seleccionisdefe.es/convocatoria-2696"
  }
 }

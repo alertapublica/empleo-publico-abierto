@@ -467,5 +467,99 @@
   "status": "open",
   "title": "Investigador/a Postdoctoral EPIC",
   "url": "https://www.fibao.es/ofertas/ficha/1515/"
+ },
+ "1516": {
+  "apply_url": "https://www.fibao.es/ofertas/ficha/1516/",
+  "category": null,
+  "closed_at": null,
+  "code": "101/2026",
+  "company": "FIBAO",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-20",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-10T14:07:25+00:00",
+  "id": "fibao:1516",
+  "kind": null,
+  "listed_deadline": "2026-12-20",
+  "location": "Andalucía",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": null,
+  "published_on": "2026-12-10",
+  "ref": "1516",
+  "region": "Andalucía",
+  "sections": [
+   {
+    "html": "<p>FIBAO e ibs.GRANADA convocan un contrato de investigación, en régimen de concurrencia competitiva, con dedicación\r\na tiempo completo, en el marco del art. 23 bis de la Ley de la Ciencia, vinculado a la Red de Terapias avanzadas TERAV+, con nº de expediente RD24/0014/0005, financiada por el Instituto de Salud Carlos III, y Cofinanciada por la Unión Europea. Titulación requerida: Doctorado en área Biomedicina.</p>",
+    "level": 2,
+    "title": "Convocatoria"
+   },
+   {
+    "html": "<ul><li><a href=\"https://www.fibao.es/media/uploads/101.__ctto_invest._postdoc_red_terav_(f).pdf\">Bases de la convocatoria</a></li></ul>",
+    "level": 2,
+    "title": "Documentación"
+   }
+  ],
+  "source": "fibao",
+  "source_title": "101/2026.- Investigador/a Postdoctoral Red TerAv+",
+  "status": "open",
+  "title": "Investigador/a Postdoctoral Red TerAv+",
+  "url": "https://www.fibao.es/ofertas/ficha/1516/"
+ },
+ "1517": {
+  "apply_url": "https://www.fibao.es/ofertas/ficha/1517/",
+  "category": null,
+  "closed_at": null,
+  "code": "102/2026",
+  "company": "FIBAO",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-20",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-10T14:07:25+00:00",
+  "id": "fibao:1517",
+  "kind": null,
+  "listed_deadline": "2026-12-20",
+  "location": "Andalucía",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": null,
+  "published_on": "2026-12-10",
+  "ref": "1517",
+  "region": "Andalucía",
+  "sections": [
+   {
+    "html": "<p>FIBAO e ibs.GRANADA convocan un contrato de investigación, en régimen de concurrencia competitiva, con dedicación a tiempo completo, vinculado a la línea de investigación del proyecto titulado “Tailored exercise interventions for Dementia Prevention, TEIDe”, financiado por la Consejería de Presidencia, Sanidad y Emergencias, según Resolución por la que se conceden subvenciones, en régimen de concurrencia no competitiva, en materia de salud y consumo para 2025, con nº de expediente HOR-2025-03, en el marco de la convocatoria europea ERA4Health NutriBrain 2024, Grant Agreement nº 101095426.</p>",
+    "level": 2,
+    "title": "Convocatoria"
+   },
+   {
+    "html": "<ul><li><a href=\"https://www.fibao.es/media/uploads/102.__ctto._invest._postdoct_teide(f).pdf\">Bases de la convocatoria</a></li></ul>",
+    "level": 2,
+    "title": "Documentación"
+   }
+  ],
+  "source": "fibao",
+  "source_title": "102/2026.- Investigador/a Postdoctoral proyecto TEIDE",
+  "status": "open",
+  "title": "Investigador/a Postdoctoral proyecto TEIDE",
+  "url": "https://www.fibao.es/ofertas/ficha/1517/"
  }
 }
