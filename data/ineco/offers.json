@@ -4669,7 +4669,7 @@
   "kind": "beca",
   "listed_deadline": null,
   "location": "Madrid",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -8984,9 +8984,9 @@
    }
   ],
   "source": "ineco",
-  "source_title": "28660 - Técnico de Apoyo a la Dirección de Proyectos Ferroviarios",
+  "source_title": "28660 - Técnico/a de Apoyo a la Dirección de Proyectos Ferroviarios",
   "status": "open",
-  "title": "Técnico de Apoyo a la Dirección de Proyectos Ferroviarios",
+  "title": "Técnico/a de Apoyo a la Dirección de Proyectos Ferroviarios",
   "url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3344926"
  },
  "3345220": {

@@ -1,27 +1,17 @@
 {
  "emasesa": {
   "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 454,
-  "resultado": "error"
- },
- "fgv": {
-  "desde": "2026-12-10T11:37:25+00:00",
-  "lecturas": 1,
-  "resultado": "error"
- },
- "idisna": {
-  "desde": "2026-12-10T11:37:25+00:00",
-  "lecturas": 1,
+  "lecturas": 455,
   "resultado": "error"
  },
  "ua": {
   "desde": "2026-12-09T09:37:31+00:00",
-  "lecturas": 33,
+  "lecturas": 34,
   "resultado": "error"
  },
  "ull": {
   "desde": "2026-12-09T13:07:30+00:00",
-  "lecturas": 26,
+  "lecturas": 27,
   "resultado": "error"
  }
 }
