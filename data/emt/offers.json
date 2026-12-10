@@ -6,7 +6,7 @@
   "code": null,
   "company": "EMT Madrid",
   "contract": null,
-  "deadline": "2026-12-31",
+  "deadline": "2026-12-10",
   "deadline_time": null,
   "department": null,
   "detail_ok": true,
@@ -15,7 +15,7 @@
   "first_seen": "2026-11-11T10:37:23+00:00",
   "id": "emt:Convocatoria-1-plaza-Jefe-a-de-Departamento-de-PRL",
   "kind": null,
-  "listed_deadline": "2026-12-31",
+  "listed_deadline": "2026-12-10",
   "location": "Madrid",
   "missed_runs": 0,
   "opens_on": "2026-06-10",
@@ -28,7 +28,7 @@
   "region": "Comunidad de Madrid",
   "sections": [
    {
-    "html": "<p>10/06/2026 - 31/12/2026</p>",
+    "html": "<p>10/06/2026 - 10/12/2026</p>",
     "level": 2,
     "title": "Periodo de inscripción"
    },

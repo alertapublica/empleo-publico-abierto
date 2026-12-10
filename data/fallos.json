@@ -1,27 +1,27 @@
 {
  "emasesa": {
   "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 450,
+  "lecturas": 451,
+  "resultado": "error"
+ },
+ "idisna": {
+  "desde": "2026-12-10T10:07:25+00:00",
+  "lecturas": 1,
   "resultado": "error"
  },
  "idival": {
   "desde": "2026-12-10T05:07:28+00:00",
-  "lecturas": 10,
-  "resultado": "error"
- },
- "puertos": {
-  "desde": "2026-12-10T09:37:26+00:00",
-  "lecturas": 1,
+  "lecturas": 11,
   "resultado": "error"
  },
  "ua": {
   "desde": "2026-12-09T09:37:31+00:00",
-  "lecturas": 29,
+  "lecturas": 30,
   "resultado": "error"
  },
  "ull": {
   "desde": "2026-12-09T13:07:30+00:00",
-  "lecturas": 22,
+  "lecturas": 23,
   "resultado": "error"
  }
 }

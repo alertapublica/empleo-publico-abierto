@@ -40,5 +40,12 @@
   "before": "2026-12-08",
   "kind": "deadline_changed",
   "offer": "emt:Convocatoria-25-plazas-Operador-Primera-Bicimad-Ma"
+ },
+ {
+  "after": "2026-12-10",
+  "at": "2026-12-10T10:07:25+00:00",
+  "before": "2026-12-31",
+  "kind": "deadline_changed",
+  "offer": "emt:Convocatoria-1-plaza-Jefe-a-de-Departamento-de-PRL"
  }
 ]
