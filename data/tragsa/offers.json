@@ -38915,6 +38915,103 @@
   "title": "Arquitecto/a Superior - Proyectos Emergencias (Paterna, Valencia)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58778"
  },
+ "58780": {
+  "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58780",
+  "category": "Específica",
+  "closed_at": null,
+  "code": "58780",
+  "company": "Tragsa",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-28",
+  "deadline_rule": null,
+  "deadline_time": "23:59",
+  "department": "Recursos Humanos",
+  "detail_ok": true,
+  "detail_version": 3,
+  "family": "Técnicos Titulados",
+  "first_seen": "2026-12-10T15:37:26+00:00",
+  "id": "tragsa:58780",
+  "kind": "temporal",
+  "listed_deadline": "2026-12-28",
+  "location": "Sede Madrid Tragsa",
+  "missed_runs": 0,
+  "opens_on": "2026-12-10",
+  "parent_ref": null,
+  "place": "Madrid",
+  "portal_tries": 1,
+  "positions": 1,
+  "published_on": "2026-12-10",
+  "ref": "58780",
+  "region": "Comunidad de Madrid",
+  "sections": [
+   {
+    "html": "<p>Empresa de Transformación Agraria, S.A., S.M.E., M.P., empresa matriz del GRUPO TRAGSA, especializada en trabajos relacionados con el desarrollo del medio rural y conservación de la naturaleza, busca incorporar 1 Licenciado/a o Diplomado/a/Graduado/a + Master Oficial para prestar apoyo en Análisis de Datos en la Comunidad de Madrid.</p>",
+    "level": 2,
+    "title": "Proyecto/ Motivo contratación"
+   },
+   {
+    "html": "<ul><li>Sede Madrid Tragsa</li></ul>",
+    "level": 2,
+    "title": "Lugar de Trabajo"
+   },
+   {
+    "html": "<ul><li>Seguimiento de la masa salarial anual.</li><li>Análisis y digitalización de datos de Recursos Humanos (RRHH), en las áreas de nómina y control de gestión.</li><li>Gestión, explotación y validación de datos retributivos mediante Human Resources Information System (HRIS) o similar.</li><li>Colaboración en procesos de inspección y requerimientos, para la aportación de datos.</li><li>Elaboración de informes y cuadros de mando para la Dirección de RRHH.</li><li>Propuesta de mejoras en procesos retributivos mediante automatización e IA.</li><li>Modelización de costes labores.</li></ul>",
+    "level": 2,
+    "title": "Funciones y Tareas"
+   },
+   {
+    "html": "<p>El cumplimiento de los requisitos y/o méritos deberá justificarse mediante la realización de pruebas de valoración y/o adjuntando la documentación necesaria en el apartado “Anexos” del cuestionario de inscripción. El Grupo Tragsa se reserva la facultad de solicitar en cualquier momento del proceso los documentos acreditativos de los datos consignados en la solicitud, así como de requerir la ampliación de la información contenida en el curriculum vitae, siempre que esta sea necesaria para la acreditación de los requisitos y/o méritos detallados en la vacante ofertada.</p>FormaciónTitulación<ul><li>Poseer la titulación de Licenciatura o Diplomatura/Grado + Máster Oficial en las especialidades de matemáticas, ingeniería informática, análisis de datos, finanzas, contabilidad, ciencias empresariales, administración y gestión de empresas y economía (nivel 3 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades).</li></ul>Experiencia Previa<ul><li>Al menos 6 meses de experiencia en desarrollo de automatizaciones y manejo de bases de datos (experiencia académica y/o con contrato laboral).</li></ul>",
+    "level": 2,
+    "title": "Requisitos Específicos"
+   },
+   {
+    "html": "Titulación<ul><li>Poseer la titulación de Licenciatura o Diplomatura/Grado + Máster Oficial en las especialidades de matemáticas, ingeniería informática, análisis de datos, finanzas, contabilidad, ciencias empresariales, administración y gestión de empresas y economía (nivel 3 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades).</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Poseer la titulación de Licenciatura o Diplomatura/Grado + Máster Oficial en las especialidades de matemáticas, ingeniería informática, análisis de datos, finanzas, contabilidad, ciencias empresariales, administración y gestión de empresas y economía (nivel 3 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades).</li></ul>",
+    "level": 3,
+    "title": "Titulación"
+   },
+   {
+    "html": "<ul><li>Al menos 6 meses de experiencia en desarrollo de automatizaciones y manejo de bases de datos (experiencia académica y/o con contrato laboral).</li></ul>",
+    "level": 3,
+    "title": "Experiencia Previa"
+   },
+   {
+    "html": "FormaciónFormación Complementaria<ul><li>Formación en IA.</li><li>Formación de al menos 1500 horas en Análisis de Datos.</li></ul>Otros Factores Meritorios<ul><li>Conocimiento de automatización a través de herramientas Microsoft Office 365. (Se comprobará en valoración técnica).</li><li>Manejo de nivel medio o superior de Python. (Se comprobará en valoración técnica).</li><li>Conocimientos en Lenguaje SQL. (Se comprobará en valoración técnica).</li><li>Experiencia académica y/o con contrato laboral en el manejo de bases de datos con SQL-Server.</li></ul>",
+    "level": 2,
+    "title": "Méritos (Valorables)"
+   },
+   {
+    "html": "Formación Complementaria<ul><li>Formación en IA.</li><li>Formación de al menos 1500 horas en Análisis de Datos.</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Formación en IA.</li><li>Formación de al menos 1500 horas en Análisis de Datos.</li></ul>",
+    "level": 3,
+    "title": "Formación Complementaria"
+   },
+   {
+    "html": "<ul><li>Conocimiento de automatización a través de herramientas Microsoft Office 365. (Se comprobará en valoración técnica).</li><li>Manejo de nivel medio o superior de Python. (Se comprobará en valoración técnica).</li><li>Conocimientos en Lenguaje SQL. (Se comprobará en valoración técnica).</li><li>Experiencia académica y/o con contrato laboral en el manejo de bases de datos con SQL-Server.</li></ul>",
+    "level": 3,
+    "title": "Otros Factores Meritorios"
+   },
+   {
+    "html": "<ul><li>Se ofrece:<br/><br/>- Contrato de duración determinada estimada de 6 meses con posibilidad de prórroga hasta un máximo de 12 meses en total, si procede<br/>- Jornada completa. <br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 10/12/2026 hasta el próximo 28/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "level": 2,
+    "title": "Observaciones"
+   }
+  ],
+  "source": "tragsa",
+  "source_title": null,
+  "status": "open",
+  "title": "Licenciado/a o Diplomado/a/Graduado/a + Master Oficial - Análisis de Datos (Madrid)",
+  "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58780"
+ },
  "58781": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58781",
   "category": "Específica",
