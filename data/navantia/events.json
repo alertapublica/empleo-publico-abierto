@@ -1116,5 +1116,10 @@
   "before": "2026-12-09",
   "kind": "deadline_changed",
   "offer": "navantia:1377828155"
+ },
+ {
+  "at": "2026-12-10T12:37:36+00:00",
+  "kind": "closed",
+  "offer": "navantia:1378114255"
  }
 ]

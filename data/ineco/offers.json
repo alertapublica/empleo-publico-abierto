@@ -4669,7 +4669,7 @@
   "kind": "beca",
   "listed_deadline": null,
   "location": "Madrid",
-  "missed_runs": 1,
+  "missed_runs": 2,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -16180,6 +16180,68 @@
   "status": "open",
   "title": "Técnico/a en gestión del cambio en aeropuertos",
   "url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3385312"
+ },
+ "3385316": {
+  "apply_url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3385316",
+  "category": null,
+  "closed_at": null,
+  "code": "29171",
+  "company": "Ineco",
+  "contract": null,
+  "country": "España",
+  "deadline": null,
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-10T12:37:36+00:00",
+  "id": "ineco:3385316",
+  "kind": null,
+  "listed_deadline": null,
+  "location": "Madrid",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": 1,
+  "published_on": "2026-12-10",
+  "ref": "3385316",
+  "region": "Comunidad de Madrid",
+  "sections": [
+   {
+    "html": "<p>CONSULTORÍA</p>",
+    "level": 2,
+    "title": "Oficina"
+   },
+   {
+    "html": "<p>Ingeniería y consultoría de referencia en el ámbito de la movilidad sostenible y la transformación digital<br/><br/>Ineco lleva 55 años diseñando soluciones integrales, innovadoras y tecnológicas que han permitido avanzar hacia un nuevo modelo de movilidad más sostenible y más segura. Soluciones que contribuyen de manera directa en la mejora de la calidad de vida de millones de personas.<br/><br/>Con un equipo multidisciplinar de más de 6.000 profesionales, la empresa está presente en todos los continentes donde despliega su experiencia y capacidad para afrontar trabajos técnicamente complejos gracias a su conocimiento especializado y a la aplicación de la tecnología más avanzada y vanguardista.</p>",
+    "level": 2,
+    "title": "Descripción"
+   },
+   {
+    "html": "<p>1 - Definir, realizar y documentar supervisiones de cumplimiento normativo de los estados transitorios asociados a la Gestión del Cambio y de los estados finales de los proyectos en aeropuertos certificados conforme al Reglamento (UE) 139/14, verificando su adecuación a la normativa aplicable y a las instrucciones y procedimientos vigentes.<br/>2 - Generar registros de aplicación del programa de supervisión de cumplimiento, informes de evaluación, documentación de las actuaciones realizadas y cualquier otra evidencia técnica necesaria para los procesos de supervisión.<br/>3 - Realizar el seguimiento de los planes de implantación, subsanación y acciones correctoras derivados de los procesos de supervisión, así como preparar documentación y asistir a reuniones asociadas a los procesos de supervisión del cumplimiento.</p>",
+    "level": 2,
+    "title": "Funciones"
+   },
+   {
+    "html": "<p> Buscamos perfiles con conocimientos en alguno de estos ámbitos: <br/>*Gestiones del cambio en entornos aeroportuarios.  <br/>*Seguridad operacional y gestiones de riesgos. <br/>*Operaciones aeroportuarias y procedimientos operativos. <br/>*Normativa, certificación y supervisión del cumplimiento regulatorio. <br/>*Infraestructuras aeroportuarias y desarrollo de proyectos.<br/>*Definición y gestión de escenarios en obras aeroportuarias.<br/> Titulación:Preferentemente en el ámbito  Aeronáutico (Máster o grado en ámbito aeronáutico/aeroespacial, Gestión y Operaciones del Transporte Aéreo u Otras titulaciones (Valorable otras titulaciones si cumplen los criterios de experiencia)<br/></p>",
+    "level": 2,
+    "title": "Requisitos"
+   },
+   {
+    "html": "<p>¿Qué te podemos ofrecer?<br/>- Incorporarte a una compañía pública referente en la ingeniería y consultoría del transporte con más de 6.000 profesionales.<br/>- Contamos con beneficios flexibles adaptables a cada persona.<br/>- Formación continua. En INECO aportamos la formación en idiomas y la formación en las disciplinas técnicas que se requieran para desarrollar tu carrera profesional.<br/>- Conciliación entre la vida personal y profesional. Disponemos de múltiples medidas de conciliación.<br/>- Acceso a numerosos descuentos y promociones exclusivos para nuestros profesionales.<br/>Formar parte de una empresa como INECO se traduce en oportunidad: la diversidad de oferta con la que contamos significa que puedes desarrollar tu trayectoria profesional en el ámbito que mejor responda a tus intereses, así como ir aprendiendo en las distintas áreas de la compañía.<br/></p>",
+    "level": 2,
+    "title": "Se ofrece"
+   }
+  ],
+  "source": "ineco",
+  "source_title": "29171 - Técnico/a en gestión del cambio en aeropuertos",
+  "status": "open",
+  "title": "Técnico/a en gestión del cambio en aeropuertos",
+  "url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3385316"
  },
  "3385892": {
   "apply_url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3385892",
