@@ -2051,7 +2051,7 @@
   "kind": "temporal",
   "listed_deadline": "2026-12-12",
   "location": "La Línea (Cádiz)",
-  "missed_runs": 1,
+  "missed_runs": 0,
   "opens_on": "2026-12-09",
   "parent_ref": null,
   "place": null,

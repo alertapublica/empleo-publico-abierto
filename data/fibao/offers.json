@@ -561,5 +561,52 @@
   "status": "open",
   "title": "Investigador/a Postdoctoral proyecto TEIDE",
   "url": "https://www.fibao.es/ofertas/ficha/1517/"
+ },
+ "1518": {
+  "apply_url": "https://www.fibao.es/ofertas/ficha/1518/",
+  "category": null,
+  "closed_at": null,
+  "code": "103/2026",
+  "company": "FIBAO",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-20",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-10T14:37:27+00:00",
+  "id": "fibao:1518",
+  "kind": null,
+  "listed_deadline": "2026-12-20",
+  "location": "Andalucía",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": null,
+  "published_on": "2026-12-10",
+  "ref": "1518",
+  "region": "Andalucía",
+  "sections": [
+   {
+    "html": "<p>FIBAO e ibs.GRANADA convocan un contrato de apoyo a la investigación, en régimen de concurrencia competitiva, con\r\ndedicación a tiempo completo, vinculado al desarrollo de actividades científico técnicas de apoyo a la investigación en la línea de investigación del grupo de ibs.GRANADA TEC01-Práctica segura en el uso de medicamentos, a desarrollar en el Servicio de Farmacia del Hospital Universitario Clínico San Cecilio, en la Facultad de Medicina de la Universidad de Granada y en el Centro Genyo. Titulación requerida: Licenciatura o Grado en Biotecnología y/o Biomedicina</p>",
+    "level": 2,
+    "title": "Convocatoria"
+   },
+   {
+    "html": "<ul><li><a href=\"https://www.fibao.es/media/uploads/103.__ctto_invest._form_grupo_tec01(f).pdf\">Bases de la convocatoria</a></li></ul>",
+    "level": 2,
+    "title": "Documentación"
+   }
+  ],
+  "source": "fibao",
+  "source_title": "103/2026.- Investigador/a en Formación Grupo TECE01",
+  "status": "open",
+  "title": "Investigador/a en Formación Grupo TECE01",
+  "url": "https://www.fibao.es/ofertas/ficha/1518/"
  }
 }

@@ -741,5 +741,17 @@
   "before": "2026-12-18",
   "kind": "deadline_changed",
   "offer": "idibell:2399"
+ },
+ {
+  "at": "2026-12-10T14:37:27+00:00",
+  "kind": "reopened",
+  "offer": "idibell:2297"
+ },
+ {
+  "after": "2026-12-31",
+  "at": "2026-12-10T14:37:27+00:00",
+  "before": "2026-12-04",
+  "kind": "deadline_changed",
+  "offer": "idibell:2297"
  }
 ]
