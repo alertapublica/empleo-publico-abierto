@@ -2030,5 +2030,62 @@
   "status": "open",
   "title": "Técnico/a Nivel II para el Registro de Cáncer de Granada",
   "url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/699451.html"
+ },
+ "700429": {
+  "apply_url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/700429.html",
+  "category": null,
+  "closed_at": null,
+  "code": null,
+  "company": "Agencia de Servicios Sociales y Dependencia de Andalucía",
+  "contract": "Duración determinada- interinidad",
+  "country": null,
+  "deadline": "2026-12-12",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-10T13:37:32+00:00",
+  "id": "andalucia:700429",
+  "kind": "temporal",
+  "listed_deadline": "2026-12-12",
+  "location": "La Línea (Cádiz)",
+  "missed_runs": 0,
+  "opens_on": "2026-12-09",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": 1,
+  "published_on": "2026-12-09",
+  "ref": "700429",
+  "region": "Andalucía",
+  "sections": [
+   {
+    "html": "<p><strong>Tipo de convocatoria:</strong> Oferta genérica SAE</p><p><strong>Titulación oficial requerida:</strong> Grados superiores de FP (CFGS)/ Formación profesional de segundo grado</p>",
+    "level": 2,
+    "title": "Datos de la convocatoria"
+   },
+   {
+    "html": "<p>Las propias del puesto</p>",
+    "level": 2,
+    "title": "Funciones"
+   },
+   {
+    "html": "<ul><li><strong>RNE.</strong> Tener la nacionalidad española (DNI en vigor).</li><li><strong>RED.</strong> Tener cumplidos dieciséis años de edad y no exceder de la edad ordinaria de jubilación.</li><li><strong>RCF.</strong> Poseer la capacidad funcional necesaria para el desempeño del puesto.</li><li><strong>RPP.</strong> Haber superado periodo de prueba para el mismo puesto al que opta en la Agencia, en el caso de haber trabajado con anterioridad en la misma.</li><li><strong>RSE.</strong> No haber sido la persona separada mediante expediente disciplinario del servicio de cualquiera de las administraciones públicas, ni hallarse inhabilitado/a para el ejercicio de la función pública.</li><li><strong>RPA.</strong> No ostentar la condición de personal laboral indefinido de la Agencia (salvo el personal fijo discontinuo e indefinido no fijo) en el mismo subgrupo para el que se presenta la solicitud.</li><li><strong>RDS.</strong> No haber sido la persona condenada por sentencia firme por algún delito contra la libertad e indemnidad sexual, que incluye la agresión y abuso sexual, acoso sexual, exhibicionismo y provocación sexual, prostitución y hn explotación sexual y corrupción de menores, así como por trata de seres humanos.</li></ul><p>Las personas que participan por el cupo de discapacidad, además de los requisitos anteriores, deberán cumplir el siguiente requisito:</p><p><strong>RDI. </strong>Estar en posesión de la documentación relacionada con la discapacidad. </p><ol><li>Informe acreditativo de la discapacidad y del grado correspondiente emitido por el órgano competente en materia de discapacidad.</li><li>Informe acreditativo de la capacidad funcional emitido por el órgano competente en materia de discapacidad.</li></ol><p><strong>MÉRITOS BAREMABLES:</strong></p><p>Los correspondientes según la publicación de la Oferta de Trabajo o la Convocatoria, en su caso. </p><p><br/> </p>",
+    "level": 2,
+    "title": "Otros requisitos"
+   },
+   {
+    "html": "<ul><li><a href=\"https://gdc.paas.junta-andalucia.es/sites/default/files/2026-12/COMUNI~1_1.PDF\">Convocatoria Monitor cocina en La Línea</a></li></ul>",
+    "level": 2,
+    "title": "Convocatoria y bases de la oferta"
+   }
+  ],
+  "source": "andalucia",
+  "source_title": null,
+  "status": "open",
+  "title": "Monitora o monitor de cocina para la Comunidad Terapéutica de La Línea (Cádiz) de la Agencia Servicios sociales y Dependencia de Andalucía",
+  "url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/700429.html"
  }
 }
