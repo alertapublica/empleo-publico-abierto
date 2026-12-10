@@ -376,5 +376,47 @@
   "status": "open",
   "title": "Ref.50_2026. Graduados en Investigación",
   "url": "https://ibsal.es/convocatorias/ref-50_2026-graduados-en-investigacion/"
+ },
+ "30394": {
+  "apply_url": "https://ibsal.es/convocatorias/ref-51_2026-tecnico-fp-superior/",
+  "category": null,
+  "closed_at": null,
+  "code": null,
+  "company": "FIBSAL",
+  "contract": "Contrato Indefinido: actividades científicas- técnicas (art 23. Bis de la ley 14/2011 LCTI)",
+  "country": null,
+  "deadline": "2026-12-18",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-10T08:07:25+00:00",
+  "id": "ibsal:30394",
+  "kind": null,
+  "listed_deadline": "2026-12-18",
+  "location": "Salamanca",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 1,
+  "positions": null,
+  "published_on": null,
+  "ref": "30394",
+  "region": "Castilla y León",
+  "sections": [
+   {
+    "html": "Requisitos imprescindibles\n<ul>\n<li>Tener la nacionalidad española o de cualquiera de los Estados Miembros de la Unión Europea o la que en virtud de los tratados internacionales celebrados por la Unión Europea y ratificados por España sea de aplicación a la libre circulación de trabajadores. Igualmente podrán acceder a la presente convocatoria las personas extranjeras de cualquier nacionalidad con residencia legal en España y que, asimismo, dispongan de permiso de trabajo en vigor.</li>\n<li>Tener cumplidos 18 años y no exceder de la edad mínima de jubilación. En caso de titulaciones obtenidas en el extranjero, deberá solicitarse su homologación al Ministerio de Educación, Cultura y Deporte.</li>\n<li>Las personas con grado de discapacidad igual o superior al 33% podrán participar en este proceso selectivo en igualdad de condiciones con las demás personas aspirantes, debiendo ser indicada esta circunstancia en la solicitud.</li>\n<li>Estar en posesión de la titulación de <strong>Técnico Superior FPII de Laboratorio Clínico y Biomédico.</strong></li>\n</ul>\nFunciones a desempeñar\n<ul>\n<li>Manejo de muestras de pacientes con hemopatías malignas,</li>\n<li>procesamiento y expansión, almacenamiento, estudios de citometría de flujo.</li>\n<li>Creación y cumplimentación de base de datos nacionales e internacional para los estudios.</li>\n<li>Coordinación con otros centros del Grupo Español de SMD (GESMD) para</li>\n<li>Identificación de pacientes, muestras y envío de resultados al proyecto.</li>\n</ul>\nFicheros disponibles\n<a href=\"https://ibsal.es/wp-content/uploads/2026/12/ConvocatoriaRef.51_2026DiciembreVIFPIITerapiaCelularHema.pdf\">Criterios y proceso de selección</a>",
+    "level": 2,
+    "title": "Convocatoria"
+   }
+  ],
+  "source": "ibsal",
+  "source_title": null,
+  "status": "open",
+  "title": "Ref.51_2026. Técnico FP Superior",
+  "url": "https://ibsal.es/convocatorias/ref-51_2026-tecnico-fp-superior/"
  }
 }
