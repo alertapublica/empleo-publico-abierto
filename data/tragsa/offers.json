@@ -40124,14 +40124,14 @@
  "58803": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58803",
   "category": "Específica",
-  "closed_at": "2026-12-04T05:07:28+00:00",
+  "closed_at": null,
   "code": "58803",
   "company": "Tragsa",
   "contract": null,
   "country": null,
-  "deadline": "2026-12-03",
+  "deadline": "2026-12-14",
   "deadline_rule": null,
-  "deadline_time": "23:59",
+  "deadline_time": null,
   "department": "Cuenca",
   "detail_ok": true,
   "detail_version": 3,
@@ -40139,9 +40139,9 @@
   "first_seen": "2026-11-18T13:37:30+00:00",
   "id": "tragsa:58803",
   "kind": "temporal",
-  "listed_deadline": "2026-12-03",
+  "listed_deadline": "2026-12-14",
   "location": "Cuenca",
-  "missed_runs": 1,
+  "missed_runs": 0,
   "opens_on": "2026-11-18",
   "parent_ref": null,
   "place": "Cuenca",
@@ -40152,7 +40152,7 @@
   "region": "Castilla-La Mancha",
   "sections": [
    {
-    "html": "<p>Empresa de Transformación Agraria, S.A., S.M.E., M.P., empresa matriz del GRUPO TRAGSA, especializada en trabajos relacionados con el desarrollo del medio rural y conservación de la naturaleza, busca incorporar 1 Arquitecto/a Técnico/a o Graduado/a en Edificación en Cuenca</p>",
+    "html": "<p>Empresa de Transformación Agraria, S.A., S.M.E., M.P., empresa matriz del GRUPO TRAGSA, especializada en trabajos relacionados con el desarrollo del medio rural y conservación de la naturaleza, busca incorporar 1 Arquitecto/a Técnico/a o Graduado/a en Edificación en Cuenca<br/><br/><br/>En relación al proceso publicado el pasado 18/11/2026 se amplía el plazo de recepción de candidaturas desde el 10/12/2026 hasta el 14/12/2026 a las 23:59 (hora peninsular).</p>",
     "level": 2,
     "title": "Proyecto/ Motivo contratación"
    },
@@ -40217,14 +40217,14 @@
     "title": "Otros Factores Meritorios"
    },
    {
-    "html": "<ul><li>Se ofrece:<br/><br/>- Contrato de duración determinada estimada de 6 meses con posibilidad de prórroga hasta un máximo de 12 meses en total, si procede<br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 18/11/2026 hasta el próximo 03/12/2026 a las 23:59 (hora peninsular). <br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "html": "<ul><li>Se ofrece:<br/><br/>- Contrato de duración determinada estimada de 6 meses con posibilidad de prórroga hasta un máximo de 12 meses en total, si procede<br/><br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
     "level": 2,
     "title": "Observaciones"
    }
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "closed",
+  "status": "open",
   "title": "Arquitecto/a Técnico/a o Graduado/a en Edificación (Cuenca)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58803"
  },

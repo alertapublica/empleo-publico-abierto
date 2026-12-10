@@ -1,52 +1,17 @@
 {
- "adif": {
-  "desde": "2026-12-10T12:37:36+00:00",
-  "lecturas": 1,
-  "resultado": "error"
- },
- "cofivacasa": {
-  "desde": "2026-12-10T12:37:36+00:00",
-  "lecturas": 1,
-  "resultado": "error"
- },
  "emasesa": {
   "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 456,
-  "resultado": "error"
- },
- "enaire": {
-  "desde": "2026-12-10T12:37:36+00:00",
-  "lecturas": 1,
-  "resultado": "error"
- },
- "fisevi": {
-  "desde": "2026-12-10T12:37:36+00:00",
-  "lecturas": 1,
-  "resultado": "error"
- },
- "galiciasur": {
-  "desde": "2026-12-10T12:37:36+00:00",
-  "lecturas": 1,
-  "resultado": "error"
- },
- "iisgm": {
-  "desde": "2026-12-10T12:37:36+00:00",
-  "lecturas": 1,
-  "resultado": "error"
- },
- "sepides": {
-  "desde": "2026-12-10T12:37:36+00:00",
-  "lecturas": 1,
+  "lecturas": 457,
   "resultado": "error"
  },
  "ua": {
   "desde": "2026-12-09T09:37:31+00:00",
-  "lecturas": 35,
+  "lecturas": 36,
   "resultado": "error"
  },
  "ull": {
   "desde": "2026-12-09T13:07:30+00:00",
-  "lecturas": 28,
+  "lecturas": 29,
   "resultado": "error"
  }
 }
