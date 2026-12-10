@@ -107,7 +107,7 @@
  "C78/26": {
   "apply_url": "https://www.irycis.org/media/upload/arxius/Documentacion/Convocatorias/2026/78%2026%20CONVOCATORIA.pdf",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-10T05:07:28+00:00",
   "code": "C78/26",
   "company": "Fundación para la Investigación Biomédica del Hospital Universitario Ramón y Cajal",
   "contract": null,
@@ -124,7 +124,7 @@
   "kind": null,
   "listed_deadline": "2026-12-09",
   "location": "Madrid",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-27",
   "parent_ref": null,
   "place": null,
@@ -136,7 +136,7 @@
   "sections": [],
   "source": "irycis",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Técnico de Grado Superior FPII en Laboratorio Clínico y Biomédico",
   "url": "https://www.irycis.org/media/upload/arxius/Documentacion/Convocatorias/2026/78%2026%20CONVOCATORIA.pdf"
  },
@@ -179,7 +179,7 @@
  "C80/26": {
   "apply_url": "https://www.irycis.org/media/upload/arxius/Documentacion/Convocatorias/2026/80%2026%20CONVOCATORIA.pdf",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-10T05:07:28+00:00",
   "code": "C80/26",
   "company": "Fundación para la Investigación Biomédica del Hospital Universitario Ramón y Cajal",
   "contract": null,
@@ -196,7 +196,7 @@
   "kind": null,
   "listed_deadline": "2026-12-09",
   "location": "Madrid",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-12-02",
   "parent_ref": null,
   "place": null,
@@ -208,7 +208,7 @@
   "sections": [],
   "source": "irycis",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Grado / Licenciatura en Ciencias de la Salud",
   "url": "https://www.irycis.org/media/upload/arxius/Documentacion/Convocatorias/2026/80%2026%20CONVOCATORIA.pdf"
  }

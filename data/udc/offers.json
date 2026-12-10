@@ -1994,5 +1994,213 @@
   "status": "open",
   "title": "Xestor de investigación a tempo completo · Of. Captación Persoal Inv. (ESCI)",
   "url": "https://sede.udc.gal/services/electronic_board/EXP2026/013415"
+ },
+ "2026-cp-302": {
+  "apply_url": "https://sede.udc.gal/services/electronic_board/EXP2026/013464",
+  "category": null,
+  "closed_at": null,
+  "code": "2026/CP/302",
+  "company": "Universidade da Coruña",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-17",
+  "deadline_rule": "5 días hábiles a partir del día siguiente al de la publicación en el tablón de anuncios de la Sede electrónica de la UDC",
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-10T05:07:28+00:00",
+  "id": "udc:2026-cp-302",
+  "kind": null,
+  "listed_deadline": null,
+  "location": "Galicia",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": null,
+  "published_on": "2026-12-10",
+  "ref": "2026-cp-302",
+  "region": "Galicia",
+  "sections": [
+   {
+    "html": "<p>Ayudas para la consolidación y estructuración de unidades de investigación competitivas en las universidades públicas del SUG (Modalidad A: Grupos de Referencia Competitiva)</p>",
+    "level": 2,
+    "title": "Proyecto"
+   },
+   {
+    "html": "<p>5 días hábiles a partir del día siguiente al de la publicación en el tablón de anuncios de la Sede electrónica de la UDC.</p>",
+    "level": 2,
+    "title": "Plazo de presentación"
+   },
+   {
+    "html": "<ul><li><a href=\"https://sede.udc.gal/services/electronic_board/EXP2026/013464/document?logicalId=aa51ee32-5916-40df-9896-6195ff706226&amp;documentCsv=JGHENJQG1O5UJU5DDN0BHCN0\">Anuncio GL [pdf]</a></li><li><a href=\"https://sede.udc.gal/services/electronic_board/EXP2026/013464/document?logicalId=0d7d3d72-e409-4f21-a170-4bf557f81423&amp;documentCsv=ET8KCODL5MQDSVC9L43OEET6\">Anuncio ES [pdf]</a></li></ul>",
+    "level": 2,
+    "title": "Documentos"
+   }
+  ],
+  "source": "udc",
+  "source_title": "Conv. contrat. 2026/CP/302. CITIC",
+  "status": "open",
+  "title": "Colaborador de investigación a tempo parcial · CITIC",
+  "url": "https://sede.udc.gal/services/electronic_board/EXP2026/013464"
+ },
+ "2026-cp-303": {
+  "apply_url": "https://sede.udc.gal/services/electronic_board/EXP2026/013465",
+  "category": null,
+  "closed_at": null,
+  "code": "2026/CP/303",
+  "company": "Universidade da Coruña",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-17",
+  "deadline_rule": "5 días hábiles a partir del día siguiente al de la publicación en el tablón de anuncios de la Sede electrónica de la UDC",
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-10T05:07:28+00:00",
+  "id": "udc:2026-cp-303",
+  "kind": null,
+  "listed_deadline": null,
+  "location": "Galicia",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": null,
+  "published_on": "2026-12-10",
+  "ref": "2026-cp-303",
+  "region": "Galicia",
+  "sections": [
+   {
+    "html": "<p>Sensores cuánticos de afinidad (QASENS)</p>",
+    "level": 2,
+    "title": "Proyecto"
+   },
+   {
+    "html": "<p>5 días hábiles a partir del día siguiente al de la publicación en el tablón de anuncios de la Sede electrónica de la UDC.</p>",
+    "level": 2,
+    "title": "Plazo de presentación"
+   },
+   {
+    "html": "<ul><li><a href=\"https://sede.udc.gal/services/electronic_board/EXP2026/013465/document?logicalId=edfbc341-7488-4307-937b-d3895f713c71&amp;documentCsv=M9J2FTJBAD0EG936KD1ALVGU\">Anuncio GL [pdf]</a></li><li><a href=\"https://sede.udc.gal/services/electronic_board/EXP2026/013465/document?logicalId=89bbe0fb-f5c6-45cf-8f20-5ef8ae0929aa&amp;documentCsv=E33QJL682T6K11FIG2N9ED28\">Anuncio ES [pdf]</a></li></ul>",
+    "level": 2,
+    "title": "Documentos"
+   }
+  ],
+  "source": "udc",
+  "source_title": "Conv. contrat. 2026/CP/303. CICA",
+  "status": "open",
+  "title": "Colaborador de investigación a tempo completo · CICA",
+  "url": "https://sede.udc.gal/services/electronic_board/EXP2026/013465"
+ },
+ "2026-cp-304": {
+  "apply_url": "https://sede.udc.gal/services/electronic_board/EXP2026/013466",
+  "category": null,
+  "closed_at": null,
+  "code": "2026/CP/304",
+  "company": "Universidade da Coruña",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-17",
+  "deadline_rule": "5 días hábiles a partir del día siguiente al de la publicación en el tablón de anuncios de la Sede electrónica de la UDC",
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-10T05:07:28+00:00",
+  "id": "udc:2026-cp-304",
+  "kind": null,
+  "listed_deadline": null,
+  "location": "Galicia",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": null,
+  "published_on": "2026-12-10",
+  "ref": "2026-cp-304",
+  "region": "Galicia",
+  "sections": [
+   {
+    "html": "<p>Sensores cuánticos de afinidad (QASENS)</p>",
+    "level": 2,
+    "title": "Proyecto"
+   },
+   {
+    "html": "<p>5 días hábiles a partir del día siguiente al de la publicación en el tablón de anuncios de la Sede electrónica de la UDC.</p>",
+    "level": 2,
+    "title": "Plazo de presentación"
+   },
+   {
+    "html": "<ul><li><a href=\"https://sede.udc.gal/services/electronic_board/EXP2026/013466/document?logicalId=819533f3-27cf-41a7-8579-e8eeb44237ca&amp;documentCsv=EG1NC9LVVR124V8Q0MV2S6CO\">Anuncio GL [pdf]</a></li><li><a href=\"https://sede.udc.gal/services/electronic_board/EXP2026/013466/document?logicalId=a0f3903c-b484-44a0-acdf-0d97bf875387&amp;documentCsv=QUE46DKI7SM47M5JN5QU7UNB\">Anuncio ES [pdf]</a></li></ul>",
+    "level": 2,
+    "title": "Documentos"
+   }
+  ],
+  "source": "udc",
+  "source_title": "Conv. contrat. 2026/CP/304. CICA",
+  "status": "open",
+  "title": "Colaborador de investigación a tempo completo · CICA",
+  "url": "https://sede.udc.gal/services/electronic_board/EXP2026/013466"
+ },
+ "2026-cp-305": {
+  "apply_url": "https://sede.udc.gal/services/electronic_board/EXP2026/013467",
+  "category": null,
+  "closed_at": null,
+  "code": "2026/CP/305",
+  "company": "Universidade da Coruña",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-17",
+  "deadline_rule": "5 días hábiles a partir del día siguiente al de la publicación en el tablón de anuncios de la Sede electrónica de la UDC",
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-10T05:07:28+00:00",
+  "id": "udc:2026-cp-305",
+  "kind": null,
+  "listed_deadline": null,
+  "location": "Galicia",
+  "missed_runs": 0,
+  "opens_on": null,
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": null,
+  "published_on": "2026-12-10",
+  "ref": "2026-cp-305",
+  "region": "Galicia",
+  "sections": [
+   {
+    "html": "<p>Axuda para a consolidación e estruturación de unidades de investigación competitivas - GRC</p>",
+    "level": 2,
+    "title": "Proyecto"
+   },
+   {
+    "html": "<p>5 días hábiles a partir del día siguiente al de la publicación en el tablón de anuncios de la Sede electrónica de la UDC.</p>",
+    "level": 2,
+    "title": "Plazo de presentación"
+   },
+   {
+    "html": "<ul><li><a href=\"https://sede.udc.gal/services/electronic_board/EXP2026/013467/document?logicalId=4eafefd4-b67b-4794-a5e8-f89a3c061105&amp;documentCsv=6F56L8B8EHD0P7EIUFLJVETJ\">Anuncio GL [pdf]</a></li><li><a href=\"https://sede.udc.gal/services/electronic_board/EXP2026/013467/document?logicalId=435a5098-40c9-44b8-b9b5-a8e0574692b3&amp;documentCsv=KV0FN4GLVSLQ62010T0OOUOV\">Anuncio ES [pdf]</a></li></ul>",
+    "level": 2,
+    "title": "Documentos"
+   }
+  ],
+  "source": "udc",
+  "source_title": "Conv. contrat. 2026/CP/305. Facultade de informática",
+  "status": "open",
+  "title": "Técnico de apoio á investigación a tempo completo · Facultade de informática",
+  "url": "https://sede.udc.gal/services/electronic_board/EXP2026/013467"
  }
 }

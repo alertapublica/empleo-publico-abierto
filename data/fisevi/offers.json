@@ -461,7 +461,7 @@
  "18641": {
   "apply_url": "https://fisevi.com/ciencias-de-la-salud-biologia-o-biomedicina-master-de-investigacion-e-industria-farmaceutica-nivel-3-meces-master-ref-312-26-huvm/",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-10T05:07:28+00:00",
   "code": "312/26 HUVM",
   "company": "FISEVI",
   "contract": "Contrato de sustitución de persona trabajadora (art. 15.3 del Estatuto de los Trabajadores)",
@@ -478,7 +478,7 @@
   "kind": null,
   "listed_deadline": "2026-12-09",
   "location": "Sevilla",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -490,7 +490,7 @@
   "sections": [],
   "source": "fisevi",
   "source_title": "Ciencias de la salud, Biología o Biomedicina + Máster de Investigación e Industria Farmacéutica (NIVEL 3 MECES: MÁSTER) REF: 312/26 HUVM",
-  "status": "open",
+  "status": "closed",
   "title": "Ciencias de la salud, Biología o Biomedicina + Máster de Investigación e Industria Farmacéutica (NIVEL 3 MECES: MÁSTER)",
   "url": "https://fisevi.com/ciencias-de-la-salud-biologia-o-biomedicina-master-de-investigacion-e-industria-farmaceutica-nivel-3-meces-master-ref-312-26-huvm/"
  },

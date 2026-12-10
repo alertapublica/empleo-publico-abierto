@@ -260,7 +260,7 @@
  "58/2026 P23019": {
   "apply_url": "https://www.udl.cat/ca/serveis/personal/PAS/Concursos/PasGeneral/ProjectesTemporals/",
   "category": "Personal tècnic, de gestió i d'administració i serveis",
-  "closed_at": null,
+  "closed_at": "2026-12-10T05:07:28+00:00",
   "code": "58/2026 P23019",
   "company": "Universitat de Lleida",
   "contract": null,
@@ -277,7 +277,7 @@
   "kind": null,
   "listed_deadline": "2026-12-09",
   "location": "Cataluña",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-25",
   "parent_ref": null,
   "place": null,
@@ -307,7 +307,7 @@
   ],
   "source": "udl",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Personal tècnic, de gestió i d'administració i serveis · P23019 – Biocalcificaciones en suelos agrícolas como estrategia de secuestro de carbono",
   "url": "https://tauler.seu-e.cat/detall?idEns=14&idEdicte=660576"
  }
