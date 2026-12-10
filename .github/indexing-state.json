@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-10",
- "enviados": 6,
+ "enviados": 7,
  "urls": {
   "https://alertapublica.es/ofertas/andalucia-694930/": {
    "acuse": "2026-12-03T05:43:14+00:00",
@@ -593,8 +593,8 @@
    "tipo": "URL_DELETED"
   },
   "https://alertapublica.es/ofertas/navantia-1378114255/": {
-   "acuse": "2026-11-29T10:14:52+00:00",
-   "huella": "ae876f1801eeb5b315be8555efb1b60cfb2dc9761351b40ec9f691d3aa0547a2",
+   "acuse": "2026-12-10T12:45:28+00:00",
+   "huella": null,
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/navantia-1379069855/": {
