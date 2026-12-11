@@ -38495,14 +38495,14 @@
  "58774": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58774",
   "category": "Específica",
-  "closed_at": "2026-12-05T07:07:29+00:00",
+  "closed_at": null,
   "code": "58774",
   "company": "Tragsatec",
   "contract": null,
   "country": null,
-  "deadline": "2026-12-04",
+  "deadline": "2026-12-15",
   "deadline_rule": null,
-  "deadline_time": "23:59",
+  "deadline_time": null,
   "department": "Ingeniería y Edificación",
   "detail_ok": true,
   "detail_version": 3,
@@ -38510,9 +38510,9 @@
   "first_seen": "2026-11-20T06:50:19+00:00",
   "id": "tragsa:58774",
   "kind": "temporal",
-  "listed_deadline": "2026-12-04",
+  "listed_deadline": "2026-12-15",
   "location": "Sede Madrid Tragsatec",
-  "missed_runs": 1,
+  "missed_runs": 0,
   "opens_on": "2026-11-20",
   "parent_ref": null,
   "place": "Madrid",
@@ -38523,7 +38523,7 @@
   "region": "Comunidad de Madrid",
   "sections": [
    {
-    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 2 Arquitectos/as, Ingenieros/as o Ingenieros/as Técnicos/as/Graduados/as en Ingeniería + Máster Oficial en Ingeniería para prestar apoyo en la coordinación del equipo de alojamientos turísticos en la Comunidad de Madrid.</p>",
+    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 2 Arquitectos/as, Ingenieros/as o Ingenieros/as Técnicos/as/Graduados/as en Ingeniería + Máster Oficial en Ingeniería para prestar apoyo en la coordinación del equipo de alojamientos turísticos en la Comunidad de Madrid.<br/><br/>En relación al proceso publicado el pasado 20/11/2026 se amplía el plazo de recepción de candidaturas desde el 11/12/2026 hasta el 15/12/2026 a las 23:59 (hora peninsular).</p>",
     "level": 2,
     "title": "Proyecto/ Motivo contratación"
    },
@@ -38583,14 +38583,14 @@
     "title": "Otros Factores Meritorios"
    },
    {
-    "html": "<ul><li>Se ofrece:<br/><br/>-Contrato de duración determinada estimada de 6 meses con posibilidad de prorroga por otros 6 meses, si procede. En caso de formalizarse un contrato en prácticas/formativo la titulación aportada por el candidato/a debe estar relacionada con la tareas del puesto ofertado, realizando actividades propias de la titulación a la que se vincula su contrato en prácticas permitiéndole obtener una práctica profesional adecuada al nivel de estudios cursados.<br/><br/>-Jornada completa.<br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 20/11/2026 hasta el próximo 04/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "html": "<ul><li>Se ofrece:<br/><br/>-Contrato de duración determinada estimada de 6 meses con posibilidad de prorroga por otros 6 meses, si procede. En caso de formalizarse un contrato en prácticas/formativo la titulación aportada por el candidato/a debe estar relacionada con la tareas del puesto ofertado, realizando actividades propias de la titulación a la que se vincula su contrato en prácticas permitiéndole obtener una práctica profesional adecuada al nivel de estudios cursados.<br/><br/>-Jornada completa.<br/><br/>En relación al proceso publicado el pasado 20/11/2026 se amplía el plazo de recepción de candidaturas desde el 11/12/2026 hasta el 15/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
     "level": 2,
     "title": "Observaciones"
    }
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "closed",
+  "status": "open",
   "title": "Arquitectos/as, Ingenieros/as o Ingenieros/as Técnicos/as/Graduados/as en Ingeniería + Máster Oficial en Ingeniería - Apoyo a Coordinación de Equipo Alojamientos Turísticos (Madrid)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58774"
  },
