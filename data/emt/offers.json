@@ -156,7 +156,7 @@
   "code": null,
   "company": "EMT Madrid",
   "contract": null,
-  "deadline": "2026-12-31",
+  "deadline": "2026-12-11",
   "deadline_time": null,
   "department": null,
   "detail_ok": true,
@@ -165,7 +165,7 @@
   "first_seen": "2026-11-11T10:37:23+00:00",
   "id": "emt:Convocatoria-1-plazaJefe-a-de-Division-Subdireccio",
   "kind": null,
-  "listed_deadline": "2026-12-31",
+  "listed_deadline": "2026-12-11",
   "location": "Madrid",
   "missed_runs": 0,
   "opens_on": "2026-07-18",
@@ -178,7 +178,7 @@
   "region": "Comunidad de Madrid",
   "sections": [
    {
-    "html": "<p>18/07/2026 - 31/12/2026</p>",
+    "html": "<p>18/07/2026 - 11/12/2026</p>",
     "level": 2,
     "title": "Periodo de inscripción"
    },
@@ -188,7 +188,7 @@
     "title": "La convocatoria"
    },
    {
-    "html": "<ul><li><a href=\"https://www.emtmadrid.es/getattachment/62f07d50-348d-41c9-9427-ef6806ddf9f4/20260717-JL003-01-Bases-Convocatoria.aspx\">1. Bases convocatoria 17-07-2026</a></li></ul>",
+    "html": "<ul><li><a href=\"https://www.emtmadrid.es/getattachment/62f07d50-348d-41c9-9427-ef6806ddf9f4/20260717-JL003-01-Bases-Convocatoria.aspx\">1. Bases convocatoria 17-07-2026</a></li><li><a href=\"https://www.emtmadrid.es/getattachment/d7b5fbc7-52d7-4823-9d02-bac09d81851b/20261211-JL003-02-Finalizacion-Convocatoria.aspx\">2. Finalización convocatoria 11-12-2026</a></li></ul>",
     "level": 2,
     "title": "Documentos"
    }
