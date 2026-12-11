@@ -30,9 +30,27 @@
   "process_url": "https://www.etsa.es/conductor-a-repartidor-a-de-vehiculos-ligeros-con-adr-2/",
   "source": "etsa",
   "state": "curso",
-  "system": null,
+  "system": "concurso",
   "title": "Bases Convocatoria",
   "url": "https://www.etsa.es/etsa/wp-content/uploads/1.-Bases-conv_Conduc-RAD_Indef_INF-RH-2026-048.pdf",
+  "via": "otro"
+ },
+ "etsa:14c9b796b771": {
+  "access": "libre",
+  "apply_url": null,
+  "contract": "temporal",
+  "date": "2026-11-19",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-12-11T14:07:29+00:00",
+  "location": null,
+  "process": "Conductor/a repartidor/a de vehículos ligeros con ADR (RH2026048)",
+  "process_url": "https://www.etsa.es/conductor-a-repartidor-a-de-vehiculos-ligeros-con-adr-2/",
+  "source": "etsa",
+  "state": "curso",
+  "system": "concurso",
+  "title": "Resultado fase concurso",
+  "url": "https://www.etsa.es/etsa/wp-content/uploads/5.-Oferta_RH2026048_resultado-fase-concurso-1.pdf",
   "via": "otro"
  },
  "etsa:1de50535f83c": {
@@ -48,7 +66,7 @@
   "process_url": "https://www.etsa.es/conductor-a-repartidor-a-de-vehiculos-ligeros-con-adr-2/",
   "source": "etsa",
   "state": "curso",
-  "system": null,
+  "system": "concurso",
   "title": "Listado definitivo de admitidos/as",
   "url": "https://www.etsa.es/etsa/wp-content/uploads/4.-Oferta_RH2026048_Listado-definitivo-admitidos.pdf",
   "via": "otro"
@@ -84,7 +102,7 @@
   "process_url": "https://www.etsa.es/conductor-a-repartidor-a-de-vehiculos-ligeros-con-adr-2/",
   "source": "etsa",
   "state": "curso",
-  "system": null,
+  "system": "concurso",
   "title": "Listado provisional de admitidos/as",
   "url": "https://www.etsa.es/etsa/wp-content/uploads/3.-Oferta_RH2026048_Listado-provisional-admitidos_Subsanaciones.pdf",
   "via": "otro"
