@@ -1,7 +1,12 @@
 {
  "emasesa": {
   "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 490,
+  "lecturas": 491,
+  "resultado": "error"
+ },
+ "galiciasur": {
+  "desde": "2026-12-11T16:37:31+00:00",
+  "lecturas": 1,
   "resultado": "error"
  }
 }
