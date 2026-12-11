@@ -96,5 +96,29 @@
   "at": "2026-12-03T05:07:25+00:00",
   "kind": "closed",
   "offer": "hunosa:P2026.03"
+ },
+ {
+  "at": "2026-12-11T12:07:23+00:00",
+  "kind": "reopened",
+  "offer": "hunosa:P2026.02"
+ },
+ {
+  "after": "2026-12-14",
+  "at": "2026-12-11T12:07:23+00:00",
+  "before": "2026-12-02",
+  "kind": "deadline_changed",
+  "offer": "hunosa:P2026.02"
+ },
+ {
+  "at": "2026-12-11T12:07:23+00:00",
+  "kind": "reopened",
+  "offer": "hunosa:P2026.03"
+ },
+ {
+  "after": "2026-12-14",
+  "at": "2026-12-11T12:07:23+00:00",
+  "before": "2026-12-02",
+  "kind": "deadline_changed",
+  "offer": "hunosa:P2026.03"
  }
 ]

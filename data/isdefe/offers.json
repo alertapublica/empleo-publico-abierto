@@ -3660,5 +3660,47 @@
   "status": "open",
   "title": "Consultor/a Sistemas de Telecomunicaciones",
   "url": "https://seleccionisdefe.es/convocatoria-2699"
+ },
+ "2700": {
+  "apply_url": "https://seleccionisdefe.es/registro-2700",
+  "category": null,
+  "closed_at": null,
+  "code": "2026-T00436 (2)",
+  "company": "ISDEFE",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-17",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-11T12:07:23+00:00",
+  "id": "isdefe:2700",
+  "kind": null,
+  "listed_deadline": "2026-12-17",
+  "location": null,
+  "missed_runs": 0,
+  "opens_on": "2026-12-11",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": null,
+  "published_on": "2026-12-11",
+  "ref": "2700",
+  "region": "Sin ubicación",
+  "sections": [
+   {
+    "html": "<p>En <strong>ISDEFE</strong> - <em>(Ingeniería de Sistemas para la Defensa de España S.A., S.M.E, M.,), empresa dedicada a la Ingeniería de capital público 100% del Ministerio de Defensa -</em>, estamos buscando incorporar un/a <strong>Ingeniero/a de Sistemas Terrestres acorazados</strong></p><p><strong>Titulaciones </strong></p><p>Titulación STEM</p><p><strong>Funciones habituales:</strong></p><p>Apoyo a la Definición y Seguimiento de Programas de Vehículos de Acorazados de Cadenas de la DGAM. <br/>\r\nApoyo técnico y de gestión de programas<br/>\r\nAnálisis de documentación de diseño y fabricación de los proyectos. <br/>\r\nElaboración de documentación técnica. <br/>\r\nElaboración y seguimiento de requisitos de diseño y fabricación en las diferentes fases del ciclo de vida. <br/>\r\nSeguimiento a las tareas propias de gestión de proyectos.</p><p><strong>Requisitos imprescindibles que debe cumplir el/la candidato/a:</strong></p><ul>\n<li>Experiencia entre 5 y 12 años.</li>\n<li>Mínimo 3 años de proyectos de vehículos</li>\n<li>Paquetes informáticos: MS office.</li>\n</ul><p><strong>Requisitos valorable que debe cumplir el/la candidato/a:</strong></p><ul>\n<li>Ingeniería mecánica de vehículos pesados</li>\n<li>Balística y comportamiento de materiales</li>\n<li>Sistemas de armas y municiones</li>\n<li>Sistemas de comunicaciones</li>\n<li>Paquetes informáticos: DOORS, CATIA, SOLID EDGE</li>\n</ul><p>Inglés valorable 700 puntos TOEIC</p>",
+    "level": 2,
+    "title": "Perfil del puesto"
+   }
+  ],
+  "source": "isdefe",
+  "source_title": "Ingeniero/a de Sistemas Terrestres acorazados (2026-T00436) (2)",
+  "status": "open",
+  "title": "Ingeniero/a de Sistemas Terrestres acorazados",
+  "url": "https://seleccionisdefe.es/convocatoria-2700"
  }
 }
