@@ -33,7 +33,7 @@ jobs:
     timeout-minutes: 45
     environment:
       name: github-pages
-      url: ${{ steps.despliegue.outputs.page_url }}
+      url: ${{ steps.despliegue.outputs.page_url || steps.despliegue_reintento.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -91,7 +91,16 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
+      # deploy-pages a veces no encuentra el artefacto recién subido («No artifacts named "github-pages"»,
+      # actions/deploy-pages#451): se reintenta una vez tras 30 s. Si vuelve a fallar, la ejecución se para aquí.
       - id: despliegue
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - name: Esperar antes de reintentar la publicación
+        if: steps.despliegue.outcome == 'failure'
+        run: sleep 30
+      - id: despliegue_reintento
+        if: steps.despliegue.outcome == 'failure'
         uses: actions/deploy-pages@v5
 
       # Avisos a Google con la Indexing API de las fichas con marcado JobPosting que cambian (empleo/indexing.py),
