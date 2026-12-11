@@ -2305,5 +2305,62 @@
   "status": "open",
   "title": "Auxiliar Medio Natural Biodiversidad",
   "url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/700552.html"
+ },
+ "700561": {
+  "apply_url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/700561.html",
+  "category": null,
+  "closed_at": null,
+  "code": "2493",
+  "company": "Fundación Pública Andaluza Progreso y Salud, M.P.",
+  "contract": "Indefinido",
+  "country": null,
+  "deadline": "2027-01-07",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-11T11:07:27+00:00",
+  "id": "andalucia:700561",
+  "kind": "indefinido",
+  "listed_deadline": "2027-01-07",
+  "location": "Sevilla (Sevilla)",
+  "missed_runs": 0,
+  "opens_on": "2026-12-11",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": 1,
+  "published_on": "2026-12-11",
+  "ref": "700561",
+  "region": "Andalucía",
+  "sections": [
+   {
+    "html": "<p><strong>Tipo de convocatoria:</strong> Oferta de empleo</p><p><strong>Titulación oficial requerida:</strong> Grado Universitario/ Licenciatura e Ingenierías/ Diplomaturas e Ingenierías Técnicas</p><p><strong>Titulación específica requerida:</strong> Doctorado o titulaciones equivalentes, reconocidas u homologadas por la autoridad educativa competente en el país de contratación.</p>",
+    "level": 2,
+    "title": "Datos de la convocatoria"
+   },
+   {
+    "html": "<p>Llevará a cabo las siguientes funciones:</p><ul><li>Supervisión del equipo de análisis de los datos de los distintos proyectos.</li><li>Vigilancia tecnológica de nuevas soluciones analíticas.</li><li>Desarrollo, testeo e implementación de nuevas soluciones analíticas.</li><li>Elaboración de informes.</li><li>Escritura de artículos científicos en los proyectos que los requieran.</li><li>Comunicación de los resultados a los patrocinadores de los estudios.</li><li>Investigación en Machine Learning dentro de la plataforma de Medicina Computacional</li></ul>",
+    "level": 2,
+    "title": "Funciones"
+   },
+   {
+    "html": "<p>Requisitos mínimos:</p><ul><li>Doctorado o titulaciones equivalentes, reconocidas u homologadas por la autoridad educativa competente en el país de contratación.</li><li>Experiencia demostrable de al menos 4 años como investigador/a posdoctoral.</li><li>Nivel de inglés: B2 Marco Común Europeo de Referencia para las Lenguas (MCREL) o similar. Dicho nivel se evidenciará mediante la presentación del título correspondiente o en su defecto con la superación de una prueba de nivel durante el proceso de selección (oral y escrita).</li><li>Estar en posesión de la documentación reglada para su contratación laboral en España.</li><li>Aportar la documentación, en un archivo único, que acredite el cumplimiento de los requisitos anteriormente indicados, en el momento de su inscripción en la convocatoria (títulos académicos y formativos, vida laboral o documentación acreditativa equivalente para aquellas personas que no tengan nacionalidad española y DNI/NIE o equivalente).</li></ul><p>Requisitos valorables:</p><ul><li>Más de años de 2 experiencia relacionados con actividades de investigación en el ámbito de la salud.</li><li>Capacidad demostrada para la obtención de financiación competitiva en convocatorias de ayudas y proyectos de investigación.</li><li>Publicación de artículos científicos en el ámbito del análisis de grandes cantidades de datos, machine learning y similares.</li><li>Experiencia coordinando estudiantes de doctorado y máster.</li><li>Experiencia en el desarrollo de herramientas y bases de datos orientadas al apoyo en el diagnóstico clínico en humanos.</li><li>Experiencia en el desarrollo de flujos de trabajo en entornos virtualizados (Docker/singularity, Conda, etc.).</li><li>Experiencia en programación en Python, R y Bash.</li><li>Experiencia en el uso de sistemas de control de versiones</li><li>Conocimientos avanzados en sistemas Linux y en entornos de computación de altas prestaciones (HPC).</li><li>Conocimientos en técnicas de ciencia de datos, aprendizaje automático y aprendizaje profundo.</li><li>Experiencia en comunicaciones orales de resultados científicos.</li></ul>",
+    "level": 2,
+    "title": "Otros requisitos"
+   },
+   {
+    "html": "<ul><li><a href=\"https://ws140.sspa.juntadeandalucia.es/ofertasempleo/?idoferta=Inscripción para Conv.2493\">Inscríbete</a></li><li><a href=\"https://www.juntadeandalucia.es/sites/default/files/2026-12/CONV.2493.docx%28F%29.pdf\">Información Convocatoria 2493</a></li></ul>",
+    "level": 2,
+    "title": "Convocatoria y bases de la oferta"
+   }
+  ],
+  "source": "andalucia",
+  "source_title": "Investigador/a Posdoctoral en Machine Learning - 2493",
+  "status": "open",
+  "title": "Investigador/a Posdoctoral en Machine Learning",
+  "url": "https://www.juntadeandalucia.es/organismos/transparencia/empleo-publico/entidades-instrumentales/ofertas-empleo/detalle/700561.html"
  }
 }
