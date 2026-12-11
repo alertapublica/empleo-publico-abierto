@@ -1,11 +1,16 @@
 {
  "emasesa": {
   "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 491,
+  "lecturas": 492,
   "resultado": "error"
  },
- "galiciasur": {
-  "desde": "2026-12-11T16:37:31+00:00",
+ "fisevi": {
+  "desde": "2026-12-11T17:07:27+00:00",
+  "lecturas": 1,
+  "resultado": "error"
+ },
+ "puertos": {
+  "desde": "2026-12-11T17:07:27+00:00",
   "lecturas": 1,
   "resultado": "error"
  }
