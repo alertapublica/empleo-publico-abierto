@@ -5,7 +5,10 @@ sociedades mercantiles y consorcios del sector público andaluz, desde noviembre
 con «Sólo convocatorias en plazo de solicitud» (`field_ofem_fecha_fin_value[1]=1`) y 50 por página
 trae una tabla con el puesto, el contrato, el estado y la entidad, y arriba «14 recursos
 disponibles»: las filas leídas tienen que cuadrar con esa cifra (con más de 50, se pasa de página;
-más de `MAX_PAGES`, se detiene). Sin ninguna, «No se encontraron resultados coincidentes…».
+más de `MAX_PAGES`, se detiene). Sin ninguna, «No se encontraron resultados coincidentes…». Alguna fila
+trae la celda de la entidad vacía (700465 y 700504, de la Agencia de Servicios Sociales y Dependencia, el
+2026-12-11; la ficha tampoco la da): vale la entidad de otra fila del listado que el título nombre tal cual
+(«…en Málaga de la Agencia de Servicios Sociales y Dependencia de Andalucía»); sin ella, se detiene.
 
 La ficha tiene campos con nombre fijo: tipo de convocatoria, código (no siempre, y a veces es un
 texto como «Según convocatoria en la Agencia»), fecha de publicación, «Plazo de solicitud:
@@ -84,11 +87,22 @@ def parse_list(html: str) -> tuple[int, list[dict]]:
         link = row.select_one("td[headers=view-field-ofem-denominacion-puesto-table-column] a[href]")
         entity = row.select_one("td[headers=view-field-organismo-table-column]")
         ref = re.search(r"/detalle/(\d+)\.html$", link["href"]) if link else None
-        if ref is None or entity is None or not _clean(entity.get_text(" ")):
+        if ref is None or entity is None:
             raise SourceLayoutError("Junta de Andalucía: fila sin enlace a la ficha o sin entidad")
         found.append({"ref": ref.group(1), "url": urljoin(SITE, link["href"]),
                       "title": _clean(link.get_text(" ")), "entity": _clean(entity.get_text(" "))})
     return int(total.group(1)), found
+
+
+def fill_entities(rows: list[dict]) -> None:
+    """Entidad vacía: la de otra fila del listado que el título nombre tal cual; sin una sola, se detiene."""
+    known = {row["entity"] for row in rows if row["entity"]}
+    for row in rows:
+        if not row["entity"]:
+            named = [entity for entity in known if entity in row["title"]]
+            if len(named) != 1:
+                raise SourceLayoutError(f"Junta de Andalucía: fila {row['ref']} sin entidad ni una del listado en el título")
+            row["entity"] = named[0]
 
 
 def _block(soup: BeautifulSoup, name: str):
@@ -194,6 +208,7 @@ class AndaluciaSource(Source):
             page += 1
         if len(rows) != total:
             raise SourceLayoutError(f"Junta de Andalucía: se leen {len(rows)} convocatorias y la página dice {total}")
+        fill_entities(rows)
         return rows
 
     def list_offers(self, http: Client) -> list[ListedOffer]:

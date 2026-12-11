@@ -41,6 +41,7 @@ def at(*args):
 
 
 FPS = "Fundación Pública Andaluza Progreso y Salud, M.P."
+ASSDA = "Agencia de Servicios Sociales y Dependencia de Andalucía"
 CODE_TITLE = "Técnico/a Auxiliar en Caracterización Molecular y Cultivo Celular"
 
 
@@ -142,6 +143,20 @@ class Andalucia(unittest.TestCase):
                      FICHA.format(1): "andalucia-ficha-sae.html", FICHA.format(2): "andalucia-ficha-educacion.html"})
         offers = andalucia.AndaluciaSource(at(2026, 11, 12, 12, 0)).list_offers(http)
         self.assertEqual([o.ref for o in offers], ["1", "2"])
+
+    def test_entidad_vacia_la_del_titulo_si_esta_en_el_listado(self):  # 700465, 2026-12-11
+        title = ("Administrativa o Administrativo en el Servicio de Valoración de la Dependencia en Málaga de la "
+                 "Agencia de Servicios Sociales y Dependencia de Andalucía")
+        http = Http({andalucia.PAGE: listing(("700465", title, ""), ("700429", "Monitora", ASSDA)),
+                     FICHA.format(700465): "andalucia-ficha-sae.html", FICHA.format(700429): "andalucia-ficha-sae.html"})
+        offers = andalucia.AndaluciaSource(at(2026, 11, 12, 12, 0)).list_offers(http)
+        self.assertEqual([(o.ref, o.company) for o in offers], [("700429", ASSDA), ("700465", ASSDA)])
+
+    def test_entidad_vacia_sin_una_del_listado_en_el_titulo_se_detiene(self):
+        for rows in ([("1", "Administrativo en Málaga", ""), ("2", "Monitora", ASSDA)],
+                     [("1", "Administrativo", " ")]):
+            with self.subTest(rows=rows), self.assertRaises(SourceLayoutError):
+                andalucia.AndaluciaSource(at(2026, 11, 12, 12, 0)).list_offers(Http({andalucia.PAGE: listing(*rows)}))
 
 
 if __name__ == "__main__":
