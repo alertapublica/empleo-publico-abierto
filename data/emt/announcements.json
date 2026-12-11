@@ -1761,6 +1761,24 @@
   "url": "https://www.emtmadrid.es/getattachment/21e42160-2666-4c62-92fa-0118ae38899a/6-Listado-provisional-solicitudes-06-05-2024.aspx",
   "via": "otro"
  },
+ "emt:7e66dd7c6e3a": {
+  "access": null,
+  "apply_url": null,
+  "contract": null,
+  "date": "2026-12-11",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-12-11T13:07:37+00:00",
+  "location": null,
+  "process": "Convocatoria plazas Personal de Conducción de autobús en línea",
+  "process_url": "https://www.emtmadrid.es/Elementos-Cabecera/Enlaces-Pie-vertical/EMPRESA/Empleo/Convocatoria-plazas-Personal-de-Conduccion-de-aut.aspx",
+  "source": "emt",
+  "state": "curso",
+  "system": null,
+  "title": "25. Relación resultados pruebas prácticas del 9 al 11 de diciembre 11-12-2026",
+  "url": "https://www.emtmadrid.es/getattachment/f7950816-2a9f-44c5-bb04-10270c7dd4e3/20261211-AB003-25-Relacion-Resultados-Pruebas-Prac.aspx",
+  "via": "otro"
+ },
  "emt:80b659919e48": {
   "access": null,
   "apply_url": null,
@@ -2878,6 +2896,25 @@
   "system": null,
   "title": "15. Resolución provisional convocatoria 15-07-2024",
   "url": "https://www.emtmadrid.es/getattachment/c9b2b788-6b3b-455a-b025-d672a65476e4/15-Resolucion-provisional-convocatoria-15-07-2024.aspx",
+  "via": "otro"
+ },
+ "emt:cf10cf5a607f": {
+  "access": null,
+  "apply_url": null,
+  "contract": null,
+  "date": "",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-12-11T13:07:37+00:00",
+  "location": null,
+  "position": 41,
+  "process": "Convocatoria plazas Personal de Conducción de autobús en línea",
+  "process_url": "https://www.emtmadrid.es/Elementos-Cabecera/Enlaces-Pie-vertical/EMPRESA/Empleo/Convocatoria-plazas-Personal-de-Conduccion-de-aut.aspx",
+  "source": "emt",
+  "state": "curso",
+  "system": null,
+  "title": "Para más información, pulsa este enlace",
+  "url": "https://www.emtmadrid.es/getattachment/f1053040-fe1a-4edf-a99c-eddbe67468fe/20261211-AB003-26-Convocatoria-Examen-Practico-11.aspx",
   "via": "otro"
  },
  "emt:cfce8bfea4a2": {
