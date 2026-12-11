@@ -1,32 +1,32 @@
 {
  "andalucia": {
   "desde": "2026-12-11T08:07:27+00:00",
-  "lecturas": 3,
+  "lecturas": 4,
   "resultado": "error"
  },
  "emasesa": {
   "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 476,
+  "lecturas": 477,
   "resultado": "error"
  },
  "fgv": {
   "desde": "2026-12-11T09:07:26+00:00",
-  "lecturas": 1,
+  "lecturas": 2,
   "resultado": "error"
  },
  "lafe": {
   "desde": "2026-12-10T21:07:27+00:00",
-  "lecturas": 10,
+  "lecturas": 11,
   "resultado": "error"
  },
  "ua": {
   "desde": "2026-12-09T09:37:31+00:00",
-  "lecturas": 55,
+  "lecturas": 56,
   "resultado": "error"
  },
  "ull": {
   "desde": "2026-12-09T13:07:30+00:00",
-  "lecturas": 48,
+  "lecturas": 49,
   "resultado": "error"
  }
 }

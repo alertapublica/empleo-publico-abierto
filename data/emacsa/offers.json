@@ -158,5 +158,57 @@
   "status": "closed",
   "title": "Auxiliar Técnico Operaciones",
   "url": "https://cuestionarios.emacsa.es/convocatoria/28"
+ },
+ "30": {
+  "apply_url": "https://cuestionarios.emacsa.es/convocatoria/30",
+  "category": null,
+  "closed_at": null,
+  "code": null,
+  "company": "EMACSA",
+  "contract": null,
+  "country": null,
+  "deadline": "2027-01-12",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-11T09:37:29+00:00",
+  "id": "emacsa:30",
+  "kind": null,
+  "listed_deadline": "2027-01-12",
+  "location": "Córdoba",
+  "missed_runs": 0,
+  "opens_on": "2026-12-12",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": 1,
+  "published_on": "2026-12-11",
+  "ref": "30",
+  "region": "Andalucía",
+  "sections": [
+   {
+    "html": "<p>12 de diciembre - 12 de enero</p>",
+    "level": 2,
+    "title": "Plazo de inscripción"
+   },
+   {
+    "html": "<p>Proceso selectivo para la cobertura de 1 plaza de Técnico de Grado Medio en Telecomunicaciones en EMACSA</p>",
+    "level": 2,
+    "title": "La convocatoria"
+   },
+   {
+    "html": "<ul><li><a href=\"https://cuestionarios.emacsa.es/convocatorias/DescargarDoc.aspx?idApartadoDoc=Njc%3d\">Convocatoria y bases</a></li></ul>",
+    "level": 2,
+    "title": "Convocatoria y bases"
+   }
+  ],
+  "source": "emacsa",
+  "source_title": null,
+  "status": "open",
+  "title": "Técnico de Grado Medio en Telecomunicaciones",
+  "url": "https://cuestionarios.emacsa.es/convocatoria/30"
  }
 }
