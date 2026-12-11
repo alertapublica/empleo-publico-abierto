@@ -11,7 +11,7 @@ dos al año, con otro formato).
 **El listado no da el plazo**: «Fin» va vacía en todas las filas, y en la ficha, «Fecha fin del plazo de
 presentación de solicitudes», también. El plazo está en un párrafo de la ficha: «El plazo de presentación de
 solicitudes comenzará el 23 de noviembre de 2026 y finalizará el 4 de diciembre de 2026» (a veces «el día 28 de
-octubre», «finalizará 4 de diciembre», sin hora). Debajo se acumulan las novedades: listas de admitidos, «Plazo para
+octubre», «comenzará 10 de diciembre», «finalizará 4 de diciembre», «de 2.026», sin hora). Debajo se acumulan las novedades: listas de admitidos, «Plazo para
 reclamar desde…», «Plazo para presentar alegaciones…», que no se miran. Una ficha sin ese párrafo, con dos plazos
 distintos o con una ampliación o prórroga del plazo de solicitudes detiene la fuente (por párrafo: no cuentan las de
 alegaciones, reclamaciones o subsanación ni las negadas, como «No modifica ni amplía plazos establecidos para
@@ -65,9 +65,9 @@ SUBAREA = re.compile(r"Sub[áa]reas?(?:\s*:\s*|\s+de\s+|\s+)(?P<subarea>(?!de$).
 PROJECT = re.compile(r"\bproyecto\s+«([^«»]+)»")
 MONTH = r"[a-záéíóú]+"
 PERIOD = re.compile(
-    rf"El\s+plazo\s+(?:de|para\s+la)\s+presentación\s+de\s+solicitudes\s+comenzará\s+el\s+(?:día\s+)?(\d{{1,2}})\s+de\s+"
-    rf"({MONTH})(?:\s+del?\s+(\d{{4}})\b)?,?\s+y\s+finalizará\s+(?:el\s+)?(?:día\s+)?(\d{{1,2}})\s+de\s+({MONTH})\s+"
-    rf"del?\s+(\d{{4}})\b", re.I)
+    rf"El\s+plazo\s+(?:de|para\s+la)\s+presentación\s+de\s+solicitudes\s+comenzará\s+(?:el\s+)?(?:día\s+)?(\d{{1,2}})\s+de\s+"
+    rf"({MONTH})(?:\s+del?\s+(\d\.?\d{{3}})\b)?,?\s+y\s+finalizará\s+(?:el\s+)?(?:día\s+)?(\d{{1,2}})\s+de\s+({MONTH})\s+"
+    rf"del?\s+(\d\.?\d{{3}})\b", re.I)  # «2.026», de la 2026_53_I
 # Una ampliación o prórroga del plazo de solicitudes detiene: un párrafo que nombra la ampliación y las solicitudes,
 # no otros plazos (alegaciones, reclamaciones, subsanación) y no la niega («No modifica ni amplía plazos establecidos
 # para presentación de solicitudes», 2026_26_I; «no se amplía», «no supone una ampliación»).
@@ -141,6 +141,7 @@ def period(text: str, ref: str) -> tuple[str, str]:
     found = set()
     for match in PERIOD.finditer(text):  # el mismo plazo escrito dos veces («3» y «03») vale
         first_day, first_month, first_year, last_day, last_month, last_year = match.groups()
+        first_year, last_year = first_year and first_year.replace(".", ""), last_year.replace(".", "")
         last = spanish_date(last_day, last_month, last_year)
         first = spanish_date(first_day, first_month, first_year or last_year)
         if first and last and first > last and not first_year:  # «… el 22 de diciembre y finalizará el 8 de enero de 2027»

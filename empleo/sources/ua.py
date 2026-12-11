@@ -11,7 +11,8 @@ de su última resolución.
 La ficha trae la resolución de la convocatoria («…para la contratación temporal/indefinida…», de
 donde sale el contrato), la categoría, el enlace a las bases en el DOGV y la pestaña «Solicitudes» con
 «PLAZO DE PRESENTACIÓN DE SOLICITUDES: Del 09 al 20 de noviembre de 2026» (sin hora; alguna, con los meses en
-valenciano: «Del 26 de novembre al 10 de desembre de 2026»). El plazo se abre
+valenciano: «Del 26 de novembre al 10 de desembre de 2026»; alguna, sin «Del»: «10 al 23 de diciembre de 2026»,
+de la I-PI 53-26). El plazo se abre
 al día siguiente de la publicación y dura unas dos semanas, así que solo se abren las fichas
 publicadas en los últimos `HORIZON_DAYS` días (decidido con el usuario el 2026-11-15). La pestaña
 «Resoluciones» (listas de personas) no se lee. Las fichas antiguas redirigen al login de UACloud: se
@@ -43,7 +44,7 @@ FICHA = re.compile(r"^https://ssp\.ua\.es/es/selecinvest/0[34]-[a-z-]+/(\d{4})/(
 CODE = re.compile(r"^Convocatoria\s+(I-[A-Z]+\s+\d+-\d+)$")
 DAY = re.compile(r"\d{2}/\d{2}/\d{4}")
 PERIOD = re.compile(
-    r"PLAZO DE PRESENTACI[ÓO]N DE SOLICITUDES:\s*Del\s+(\d{1,2})(?:\s+(?:de\s+|d['’])([a-záéíóúç]+))?(?:\s+de\s+(\d{4}))?"
+    r"PLAZO DE PRESENTACI[ÓO]N DE SOLICITUDES:\s*(?:Del\s+)?(\d{1,2})(?:\s+(?:de\s+|d['’])([a-záéíóúç]+))?(?:\s+de\s+(\d{4}))?"
     r"\s+al\s+(\d{1,2})\s+(?:de\s+|d['’])([a-záéíóúç]+)\s+de\s+(\d{4})", re.I)
 VALENCIAN = "gener febrer març abril maig juny juliol agost setembre octubre novembre desembre".split()
 CONTRACT = re.compile(r"contrataci[óo]n (temporal|indefinida)", re.I)
