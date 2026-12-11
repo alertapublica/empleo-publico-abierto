@@ -310,5 +310,59 @@
   "status": "closed",
   "title": "Personal tècnic, de gestió i d'administració i serveis · P23019 – Biocalcificaciones en suelos agrícolas como estrategia de secuestro de carbono",
   "url": "https://tauler.seu-e.cat/detall?idEns=14&idEdicte=660576"
+ },
+ "59/2026 B26009": {
+  "apply_url": "https://www.udl.cat/ca/serveis/personal/PAS/Concursos/PasGeneral/ProjectesTemporals/",
+  "category": "Personal tècnic, de gestió i d'administració i serveis",
+  "closed_at": null,
+  "code": "59/2026 B26009",
+  "company": "Universitat de Lleida",
+  "contract": null,
+  "country": null,
+  "deadline": "2027-01-08",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-11T08:07:27+00:00",
+  "id": "udl:59/2026 B26009",
+  "kind": null,
+  "listed_deadline": "2027-01-08",
+  "location": "Cataluña",
+  "missed_runs": 0,
+  "opens_on": "2026-12-14",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": 1,
+  "published_on": "2026-12-11",
+  "ref": "59/2026 B26009",
+  "region": "Cataluña",
+  "sections": [
+   {
+    "html": "<p>Resolució (59/2026 B26009) de la Universitat de Lleida, per la qual es convoca concurs de mèrits i capacitats per formalitzar un contracte laboral de Personal Tècnic, de Gestió i d’Administració i Serveis a càrrec d’activitats de recerca i transferència</p>\n\n<p><a href=\"https://tauler.seu-e.cat/detall?idEns=14&amp;idEdicte=663889\">Publicació tauler e-seu UdL</a></p>\n<a href=\"https://www.udl.cat/export/sites/universitat-lleida/ca/serveis/personal/.galleries/docs/PAS/Concursos/sollicituds-projectes-ORDI-2026/sollicitud_59_2026_B26009_EMSA.pdf\">Sol·licitud</a>",
+    "lang": "ca",
+    "level": 2,
+    "title": "La convocatoria"
+   },
+   {
+    "html": "<p>B26009 – DISSENY TERMO-MECÀNIC I AVALUACIÓ DE DIÒSIT D’EMMAGATZEMATGE D’ENERGIA TÈRMICA</p>",
+    "level": 2,
+    "title": "Proyecto"
+   },
+   {
+    "html": "<p>Donar suport a les activitats de recerca, anàlisi i experimentació, així com a la gestió i el manteniment del material i dels equips de laboratori.</p>",
+    "lang": "ca",
+    "level": 2,
+    "title": "Objeto del contrato"
+   }
+  ],
+  "source": "udl",
+  "source_title": null,
+  "status": "open",
+  "title": "Personal tècnic, de gestió i d'administració i serveis · B26009 – disseny termo-mecànic i avaluació de diòsit d’emmagatzematge d’energia tèrmica",
+  "url": "https://tauler.seu-e.cat/detall?idEns=14&idEdicte=663889"
  }
 }
