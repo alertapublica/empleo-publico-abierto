@@ -38,6 +38,7 @@ FAILING_TOO_LONG = timedelta(hours=2)
 # lectura en rojo. Cuando vuelvan a leerse bien, el resumen pide quitarlas de aquí.
 PAUSED = {
     "emasesa": "HTTP 403 desde el 19/11/2026: comprobación anti-bots de Cloudflare, también desde una IP doméstica",
+    "lafe": "HTTP 500 desde el 10/12/2026; desde una IP doméstica, sin respuesta en 30 s",
 }
 
 
