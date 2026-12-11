@@ -94,6 +94,10 @@ class Ficha(unittest.TestCase):
         self.assertEqual(ua._period("PLAZO DE PRESENTACIÓN DE SOLICITUDES: Del 22 de diciembre de 2026 al 9 de enero de 2027"),
                          ("2026-12-22", "2027-01-09"))
 
+    def test_plazo_sin_del(self):  # I-PI 53-26
+        self.assertEqual(ua._period("PLAZO DE PRESENTACIÓN DE SOLICITUDES: 10 al 23 de diciembre de 2026"),
+                         ("2026-12-10", "2026-12-23"))
+
     def test_plazo_con_los_meses_en_valenciano(self):
         self.assertEqual(ua._period("PLAZO DE PRESENTACIÓN DE SOLICITUDES: Del 26 de novembre al 10 de desembre de 2026"),
                          ("2026-11-26", "2026-12-10"))

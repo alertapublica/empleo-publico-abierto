@@ -147,6 +147,8 @@ class Period(unittest.TestCase):
                 ("2026-12-22", "2027-01-08"),
             "El plazo para la presentación de solicitudes comenzará el 23 de noviembre de 2026, y finalizará el 4 de "
             "diciembre del 2026.": ("2026-11-23", "2026-12-04"),
+            "El plazo de presentación de solicitudes comenzará 10 de diciembre de 2026 y finalizará el 23 de diciembre "
+            "de 2.026.": ("2026-12-10", "2026-12-23"),  # 2026_53_I
         }
         for text, expected in cases.items():
             self.assertEqual(ull.period(text, "x"), expected, text)
