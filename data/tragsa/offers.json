@@ -50373,6 +50373,103 @@
   "title": "Veterinario/a (sustitución) - Centro acogida animal (Meis, Pontevedra)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=59064"
  },
+ "59066": {
+  "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=59066",
+  "category": "Específica",
+  "closed_at": null,
+  "code": "59066",
+  "company": "Tragsatec",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-28",
+  "deadline_rule": null,
+  "deadline_time": "23:59",
+  "department": "Valencia",
+  "detail_ok": true,
+  "detail_version": 3,
+  "family": "Técnicos Titulados",
+  "first_seen": "2026-12-11T10:37:25+00:00",
+  "id": "tragsa:59066",
+  "kind": "temporal",
+  "listed_deadline": "2026-12-28",
+  "location": "Paterna (La Andana o Parque Tecnológico), con desplazamientos a campo.",
+  "missed_runs": 0,
+  "opens_on": "2026-12-11",
+  "parent_ref": null,
+  "place": "Paterna",
+  "portal_tries": 1,
+  "positions": 3,
+  "published_on": "2026-12-11",
+  "ref": "59066",
+  "region": "Comunitat Valenciana",
+  "sections": [
+   {
+    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 3 Ingeniero/a de Montes o Graduado/a en Ingeniería Forestal + Máster Oficial en Ingeniería de Montes o en Sistemas y/o Tecnologías de Información Geográfica - Ordenaciones de Montes (Paterna) en València/Valencia</p>",
+    "level": 2,
+    "title": "Proyecto/ Motivo contratación"
+   },
+   {
+    "html": "<ul><li><br/>Paterna (La Andana o Parque Tecnológico), con desplazamientos a campo.</li></ul>",
+    "level": 2,
+    "title": "Lugar de Trabajo"
+   },
+   {
+    "html": "<ul><li>Redacción de Planes de Ordenación de Montes</li><li>Redacción de Proyectos de Gestión Forestal</li><li>Salidas a campo para reconocimientos para toma de datos</li></ul>",
+    "level": 2,
+    "title": "Funciones y Tareas"
+   },
+   {
+    "html": "<p>El cumplimiento de los requisitos y/o méritos deberá justificarse mediante la realización de pruebas de valoración y/o adjuntando la documentación necesaria en el apartado “Anexos” del cuestionario de inscripción. El Grupo Tragsa se reserva la facultad de solicitar en cualquier momento del proceso los documentos acreditativos de los datos consignados en la solicitud, así como de requerir la ampliación de la información contenida en el curriculum vitae, siempre que esta sea necesaria para la acreditación de los requisitos y/o méritos detallados en la vacante ofertada.</p>FormaciónTitulación<ul><li>Posees la titulación de Ingeniería de Montes o Grado en Ingeniería Forestal + Master Oficial (nivel 3 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades) en Ingeniería de Montes o en Sistemas y/o Tecnologías de Información Geográfica</li></ul>Otros Requisitos Imprescindibles<ul><li>Carnet de conducir tipo B válido en España y en vigor</li><li>Manejo de ArcGis y/o QGis (se comprobará en valoración técnica)</li></ul>",
+    "level": 2,
+    "title": "Requisitos Específicos"
+   },
+   {
+    "html": "Titulación<ul><li>Posees la titulación de Ingeniería de Montes o Grado en Ingeniería Forestal + Master Oficial (nivel 3 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades) en Ingeniería de Montes o en Sistemas y/o Tecnologías de Información Geográfica</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Posees la titulación de Ingeniería de Montes o Grado en Ingeniería Forestal + Master Oficial (nivel 3 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades) en Ingeniería de Montes o en Sistemas y/o Tecnologías de Información Geográfica</li></ul>",
+    "level": 3,
+    "title": "Titulación"
+   },
+   {
+    "html": "<ul><li>Carnet de conducir tipo B válido en España y en vigor</li><li>Manejo de ArcGis y/o QGis (se comprobará en valoración técnica)</li></ul>",
+    "level": 3,
+    "title": "Otros Requisitos Imprescindibles"
+   },
+   {
+    "html": "FormaciónFormación Complementaria<ul><li>Formación y/o Cursos en Sistemas de Información Geográfica (GIS)</li></ul>Experiencia Previa<ul><li>Desde 6 meses Hasta 2 años de experiencia en Redacción de planes de ordenación de montes según la metodología de la Comunidad Valenciana (con contrato laboral y/o académica)</li><li>Desde 6 meses Hasta 2 años de experiencia en Proyectos forestales en el Sector Público (con contrato laboral y/o académica)</li></ul>",
+    "level": 2,
+    "title": "Méritos (Valorables)"
+   },
+   {
+    "html": "Formación Complementaria<ul><li>Formación y/o Cursos en Sistemas de Información Geográfica (GIS)</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Formación y/o Cursos en Sistemas de Información Geográfica (GIS)</li></ul>",
+    "level": 3,
+    "title": "Formación Complementaria"
+   },
+   {
+    "html": "<ul><li>Desde 6 meses Hasta 2 años de experiencia en Redacción de planes de ordenación de montes según la metodología de la Comunidad Valenciana (con contrato laboral y/o académica)</li><li>Desde 6 meses Hasta 2 años de experiencia en Proyectos forestales en el Sector Público (con contrato laboral y/o académica)</li></ul>",
+    "level": 3,
+    "title": "Experiencia Previa"
+   },
+   {
+    "html": "<ul><li>SE OFRECE:<br/>Contrato de duración determinada con una  duración estimada de 3 años y 11 meses,  asociado a la ejecución del encargo detallado en la publicación para el plan de Recuperación, Transformación  y Resiliencia o con financiación  que provenga de Fondos de la Unión Europea. <br/>- Jornada completa: 37'5 horas/semana<br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 11/12/2026 hasta el próximo 28/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "level": 2,
+    "title": "Observaciones"
+   }
+  ],
+  "source": "tragsa",
+  "source_title": null,
+  "status": "open",
+  "title": "Ingeniero/a de Montes o Graduado/a en Ingeniería Forestal + Máster Oficial en Ingeniería de Montes o en Sistemas y/o Tecnologías de Información Geográfica - Ordenaciones de Montes (Paterna)",
+  "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=59066"
+ },
  "59071": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=59071",
   "category": "Específica",

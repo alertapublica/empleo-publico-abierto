@@ -1,62 +1,32 @@
 {
- "adif": {
-  "desde": "2026-12-11T10:07:34+00:00",
-  "lecturas": 1,
-  "resultado": "error"
- },
  "andalucia": {
   "desde": "2026-12-11T08:07:27+00:00",
-  "lecturas": 5,
-  "resultado": "error"
- },
- "bsm": {
-  "desde": "2026-12-11T10:07:34+00:00",
-  "lecturas": 1,
+  "lecturas": 6,
   "resultado": "error"
  },
  "emasesa": {
   "desde": "2026-11-19T08:07:34+00:00",
-  "lecturas": 478,
+  "lecturas": 479,
   "resultado": "error"
  },
- "fgc": {
-  "desde": "2026-12-11T10:07:34+00:00",
-  "lecturas": 1,
-  "resultado": "error"
- },
- "fisevi": {
-  "desde": "2026-12-11T10:07:34+00:00",
-  "lecturas": 1,
-  "resultado": "error"
- },
- "galiciasur": {
-  "desde": "2026-12-11T10:07:34+00:00",
+ "fgv": {
+  "desde": "2026-12-11T10:37:25+00:00",
   "lecturas": 1,
   "resultado": "error"
  },
  "lafe": {
   "desde": "2026-12-10T21:07:27+00:00",
-  "lecturas": 12,
-  "resultado": "error"
- },
- "navantia": {
-  "desde": "2026-12-11T10:07:34+00:00",
-  "lecturas": 1,
-  "resultado": "error"
- },
- "renfe": {
-  "desde": "2026-12-11T10:07:34+00:00",
-  "lecturas": 1,
+  "lecturas": 13,
   "resultado": "error"
  },
  "ua": {
   "desde": "2026-12-09T09:37:31+00:00",
-  "lecturas": 57,
+  "lecturas": 58,
   "resultado": "error"
  },
  "ull": {
   "desde": "2026-12-09T13:07:30+00:00",
-  "lecturas": 50,
+  "lecturas": 51,
   "resultado": "error"
  }
 }
