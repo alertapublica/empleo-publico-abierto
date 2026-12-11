@@ -3618,5 +3618,47 @@
   "status": "open",
   "title": "Experto/a en Aseguramiento de la Calidad del SW. Oficina de Seguridad y Calidad TIC.",
   "url": "https://seleccionisdefe.es/convocatoria-2698"
+ },
+ "2699": {
+  "apply_url": "https://seleccionisdefe.es/registro-2699",
+  "category": null,
+  "closed_at": null,
+  "code": "2026-T00270 (2)",
+  "company": "ISDEFE",
+  "contract": "Contrato indefinido",
+  "country": null,
+  "deadline": "2026-12-17",
+  "deadline_rule": null,
+  "deadline_time": null,
+  "department": null,
+  "detail_ok": true,
+  "detail_version": 1,
+  "family": null,
+  "first_seen": "2026-12-11T11:37:25+00:00",
+  "id": "isdefe:2699",
+  "kind": "indefinido",
+  "listed_deadline": "2026-12-17",
+  "location": null,
+  "missed_runs": 0,
+  "opens_on": "2026-12-11",
+  "parent_ref": null,
+  "place": null,
+  "portal_tries": 0,
+  "positions": null,
+  "published_on": "2026-12-11",
+  "ref": "2699",
+  "region": "Sin ubicación",
+  "sections": [
+   {
+    "html": "<p>En <strong>ISDEFE</strong> - <em>(Ingeniería de Sistemas para la Defensa de España S.A., S.M.E, M.,), empresa dedicada a la Ingeniería de capital público 100% del Ministerio de Defensa -</em>, estamos buscando incorporar un/a Consultor/a Sistemas de Telecomunicaciones </p><p><strong>Titulaciones </strong></p><p>Titulación STEM, preferiblemente Telecomunicaciones</p><p><strong>Funciones habituales:</strong></p><p>Análisis de necesidades y definición de requisitos de servicios y sistemas de telecomunicaciones de la UME.<br/>\r\nElaborar estudios y realizar análisis de alternativas tecnológicas.<br/>\r\nRealizar los estudios técnicos para la climatización y suministro de energía a los equipos de comunicaciones.<br/>\r\nApoyo en la supervisión de la correcta ejecución de los contratos.<br/>\r\n     </p><p><strong>Requisitos imprescindibles que debe cumplir el/la candidato/a:</strong></p><p>Entre 5 y 12 años de experiencia</p><ul>\n<li>Experiencia en diseño, instalación y configuración de redes móviles y core 5G y sistemas SATCOM.</li>\n<li>Experiencia en instalaciones de sistemas auxiliares de telecomunicaciones (SAI, Refrigeración, etc.).</li>\n<li>Experiencia en coordinación e integración de redes backbone y LAN como RedIRIS, SARA, I3D u otras similares.</li>\n<li>Experiencia en despliegue de redes y sistemas de comunicaciones.</li>\n</ul><p>Conocimientos en:</p><ul>\n<li>Arquitecturas de telecomunicaciones.</li>\n<li>Redes y Servicios de telecomunicaciones.</li>\n</ul><p><strong>Requisitos valorables: </strong></p><ul>\n<li>Certificación contemplada dentro del programa oficial de certificación de Ericsson en 5G.    </li>\n<li>Certificaciones en redes y sistemas (ej. Cisco CCNA/CCNP, VMware, Microsoft, etc.).</li>\n</ul><p><strong>Inglés valorable 700 TOEIC</strong></p><p><strong>SE OFRECE CONTRATO INDEFINIDO</strong><br/>\r\n </p>",
+    "level": 2,
+    "title": "Perfil del puesto"
+   }
+  ],
+  "source": "isdefe",
+  "source_title": "Consultor/a Sistemas de Telecomunicaciones (2026-T00270) (2)",
+  "status": "open",
+  "title": "Consultor/a Sistemas de Telecomunicaciones",
+  "url": "https://seleccionisdefe.es/convocatoria-2699"
  }
 }

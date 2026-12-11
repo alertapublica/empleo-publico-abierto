@@ -71,6 +71,24 @@
   "url": "https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-indefinido/tasa-reposicion-especifica-estudios-sociologicos-estadisticos-tragsatec/Paginas/default.aspx",
   "via": "tasa"
  },
+ "tragsa:26e56698dee9": {
+  "access": "libre",
+  "apply_url": null,
+  "contract": "indefinido",
+  "date": "2026-12-11",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-12-11T11:37:25+00:00",
+  "location": null,
+  "process": "Tasa de reposición específica 2026 Grupo Tragsa",
+  "process_url": "https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-indefinido/tasas-reposicion-especifica-2025-2026/Paginas/tre-2026-grupo-tragsa.aspx",
+  "source": "tragsa",
+  "state": "curso",
+  "system": "concurso-oposicion",
+  "title": "Publicación de las relaciones definitivas de personas admitidas y excluidas en la convocatoria del proceso selectivo de la tasa de reposición específica 2026 del Grupo Tragsa (Tragsa y Tragsatec).",
+  "url": "https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-indefinido/tasas-reposicion-especifica-2025-2026/Paginas/tre-2026-grupo-tragsa.aspx",
+  "via": "tasa"
+ },
  "tragsa:28baae0b2bdd": {
   "access": "libre",
   "apply_url": null,

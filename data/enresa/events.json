@@ -48,5 +48,12 @@
   "at": "2026-12-11T08:07:27+00:00",
   "kind": "new",
   "offer": "enresa:DO-DE-26-035"
+ },
+ {
+  "after": "2026-12-28",
+  "at": "2026-12-11T11:37:25+00:00",
+  "before": "2027-02-28",
+  "kind": "deadline_changed",
+  "offer": "enresa:DO-DE-26-035"
  }
 ]

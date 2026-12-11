@@ -134,14 +134,14 @@
   "url": "https://www.enresa.es/esp/empleo"
  },
  "DO-DE-26-035": {
-  "apply_url": "https://www.enresa.es/documentos/Convocatoria_externa_P._Tit._Depto_IRBMA.pdf",
+  "apply_url": "https://www.enresa.es/documentos/Convocatoria_externa_P._Tit._Depto_IRBMA_2.pdf",
   "category": "Acceso libre",
   "closed_at": null,
   "code": "DO-DE-26-035",
   "company": "Enresa",
   "contract": null,
   "country": null,
-  "deadline": "2027-02-28",
+  "deadline": "2026-12-28",
   "deadline_rule": null,
   "deadline_time": null,
   "department": null,
@@ -151,10 +151,10 @@
   "first_seen": "2026-12-11T08:07:27+00:00",
   "id": "enresa:DO-DE-26-035",
   "kind": "indefinido",
-  "listed_deadline": "2027-02-28",
+  "listed_deadline": "2026-12-28",
   "location": null,
   "missed_runs": 0,
-  "opens_on": "2027-02-12",
+  "opens_on": "2026-12-12",
   "parent_ref": null,
   "place": null,
   "portal_tries": 4,
@@ -164,12 +164,12 @@
   "region": "Sin ubicación",
   "sections": [
    {
-    "html": "<p>CONVOCATORIA DE PROCESO SELECTIVO PARA LA COBERTURA DE VACANTE DE UN PUESTO DE TRABAJO DE PERSONAL TITULADO EN EL DEPARTAMENTO DE INGENIERÍA DE RESIDUOS DE MEDIA Y BAJA ACTIVIDAD MEDIANTE ACCESO LIBRE EN LA EMPRESA NACIONAL DE RESIDUOS RADIACTIVOS, S.A., S.M.E. (ENRESA)</p><p>Plazo de presentación de candidaturas: del 12/02/2027 al 28/02/2027.</p>",
+    "html": "<p>CONVOCATORIA DE PROCESO SELECTIVO PARA LA COBERTURA DE VACANTE DE UN PUESTO DE TRABAJO DE PERSONAL TITULADO EN EL DEPARTAMENTO DE INGENIERÍA DE RESIDUOS DE MEDIA Y BAJA ACTIVIDAD MEDIANTE ACCESO LIBRE EN LA EMPRESA NACIONAL DE RESIDUOS RADIACTIVOS, S.A., S.M.E. (ENRESA)</p><p>Plazo de presentación de candidaturas: del 12/12/2026 al 28/12/2026.</p>",
     "level": 2,
     "title": "Convocatoria"
    },
    {
-    "html": "<ul><li><a href=\"https://www.enresa.es/documentos/Convocatoria_externa_P._Tit._Depto_IRBMA.pdf\">Convocatoria de proceso selectivo</a></li><li><a href=\"https://www.enresa.es/documentos/6._Declaracion_DO-DE-26-035.docx\">Anexo Declaración de no estar inhabilitado y de veracidad</a></li><li><a href=\"https://www.enresa.es/documentos/Anexo_Formulario_DO-DE-26-035_2.docx\">Anexo Formulario de presentación de candidatura</a></li></ul>",
+    "html": "<ul><li><a href=\"https://www.enresa.es/documentos/6._Declaracion_DO-DE-26-035.docx\">Anexo Declaración de no estar inhabilitado y de veracidad</a></li><li><a href=\"https://www.enresa.es/documentos/Anexo_Formulario_DO-DE-26-035_2.docx\">Anexo Formulario de presentación de candidatura</a></li><li><a href=\"https://www.enresa.es/documentos/Convocatoria_externa_P._Tit._Depto_IRBMA_2.pdf\">Convocatoria de proceso selectivo</a></li></ul>",
     "level": 2,
     "title": "Documentos de la convocatoria"
    }
