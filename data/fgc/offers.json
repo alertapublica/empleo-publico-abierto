@@ -83,7 +83,7 @@
  "1368497357": {
   "apply_url": "https://treballar.fgc.cat/talentcommunity/apply/1368497357/?locale=ca_ES",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-11T05:07:28+00:00",
   "code": null,
   "company": "Ferrocarrils de la Generalitat de Catalunya",
   "contract": "Durada determinada / Indefinit",
@@ -100,7 +100,7 @@
   "kind": null,
   "listed_deadline": "2026-12-10",
   "location": "Barcelona",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -118,7 +118,7 @@
   ],
   "source": "fgc",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Administratiu/iva Comptabilitat",
   "url": "https://treballar.fgc.cat/job/Barcelona%C2%A0-Administratiuiva-Comptabilitat/1368497357/"
  },

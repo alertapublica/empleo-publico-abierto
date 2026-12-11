@@ -1591,6 +1591,24 @@
   "url": "https://www.emtmadrid.es/getattachment/3f0c0fb9-e497-45c0-a7b5-9c0c47654190/20260421-AB003-05-CV-Ciego-Modelo-Oficial.aspx",
   "via": "otro"
  },
+ "emt:6cac70b38ebc": {
+  "access": null,
+  "apply_url": null,
+  "contract": null,
+  "date": "2026-12-10",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-12-11T05:07:28+00:00",
+  "location": null,
+  "process": "Convocatoria 1 plaza Jefe/a de Departamento de PRL - Transporte",
+  "process_url": "https://www.emtmadrid.es/Elementos-Cabecera/Enlaces-Pie-vertical/EMPRESA/Empleo/Convocatoria-1-plaza-Jefe-a-de-Departamento-de-PRL.aspx",
+  "source": "emt",
+  "state": "finalizado",
+  "system": null,
+  "title": "2. Finalización convocatoria 10-12-2026",
+  "url": "https://www.emtmadrid.es/getattachment/1872b7f1-fbaa-4cb7-9361-3d90fa0e0dbd/20261210-JN002-02-Finalizacion-Convocatoria.aspx",
+  "via": "otro"
+ },
  "emt:6f82ff327c84": {
   "access": null,
   "apply_url": null,
@@ -2272,6 +2290,24 @@
   "system": null,
   "title": "2. Índice temario 01-04-2024",
   "url": "https://www.emtmadrid.es/getattachment/80617812-373c-4b80-8ce5-3a91f5d4f35d/2-Indice-temario-01-04-2024.aspx",
+  "via": "otro"
+ },
+ "emt:a78956af248f": {
+  "access": null,
+  "apply_url": null,
+  "contract": null,
+  "date": "2026-06-09",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-12-11T05:07:28+00:00",
+  "location": null,
+  "process": "Convocatoria 1 plaza Jefe/a de Departamento de PRL - Transporte",
+  "process_url": "https://www.emtmadrid.es/Elementos-Cabecera/Enlaces-Pie-vertical/EMPRESA/Empleo/Convocatoria-1-plaza-Jefe-a-de-Departamento-de-PRL.aspx",
+  "source": "emt",
+  "state": "finalizado",
+  "system": null,
+  "title": "1. Bases convocatoria 09-06-2026",
+  "url": "https://www.emtmadrid.es/getattachment/97afba9b-147c-4b22-92f3-76e3eac13206/20260609-JN002-01-Bases-Convocatoria.aspx",
   "via": "otro"
  },
  "emt:a905cb31f372": {

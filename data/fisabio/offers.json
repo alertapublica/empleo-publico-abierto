@@ -413,7 +413,7 @@
  "889": {
   "apply_url": "https://fisabio.fundanetsuite.com/convocatoriaspropias/es/Convocatorias/VerConvocatoria/889",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-11T05:07:28+00:00",
   "code": "2026/75",
   "company": "FISABIO",
   "contract": null,
@@ -430,7 +430,7 @@
   "kind": null,
   "listed_deadline": "2026-12-10",
   "location": "Comunitat Valenciana",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-25",
   "parent_ref": null,
   "place": null,
@@ -453,7 +453,7 @@
   ],
   "source": "fisabio",
   "source_title": "2026/75 UN/A TÉCNICO/A DE INVESTIGACIÓN (T3)",
-  "status": "open",
+  "status": "closed",
   "title": "UN/A TÉCNICO/A DE INVESTIGACIÓN (T3)",
   "url": "https://fisabio.fundanetsuite.com/convocatoriaspropias/es/Convocatorias/VerConvocatoria/889"
  },

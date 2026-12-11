@@ -47,5 +47,10 @@
   "before": "2026-12-31",
   "kind": "deadline_changed",
   "offer": "emt:Convocatoria-1-plaza-Jefe-a-de-Departamento-de-PRL"
+ },
+ {
+  "at": "2026-12-11T05:07:28+00:00",
+  "kind": "closed",
+  "offer": "emt:Convocatoria-1-plaza-Jefe-a-de-Departamento-de-PRL"
  }
 ]

@@ -2,7 +2,7 @@
  "https://mercasturias.com/ofertas_empleo/BASES_DE_LA_CONVOCATORIA_DEL_PROCESO_SELECTIVO_DICIEMBRE_2026.pdf": {
   "apply_url": "https://mercasturias.com/ofertas_empleo/BASES_DE_LA_CONVOCATORIA_DEL_PROCESO_SELECTIVO_DICIEMBRE_2026.pdf",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-11T05:07:28+00:00",
   "code": null,
   "company": "Mercasturias",
   "contract": null,
@@ -19,7 +19,7 @@
   "kind": "indefinido",
   "listed_deadline": "2026-12-10",
   "location": "Llanera",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -42,7 +42,7 @@
   ],
   "source": "mercasturias",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Operario/a de limpieza, jardinería y conservación",
   "url": "https://mercasturias.com/ofertas_empleo/BASES_DE_LA_CONVOCATORIA_DEL_PROCESO_SELECTIVO_DICIEMBRE_2026.pdf"
  }

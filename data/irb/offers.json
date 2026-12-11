@@ -362,7 +362,7 @@
  "8770358": {
   "apply_url": "https://recruitment.irbbarcelona.org/jobs/8770358-research-assistant-ref-lab-26-19",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-11T05:07:28+00:00",
   "code": "LAB/26/19",
   "company": "IRB Barcelona",
   "contract": null,
@@ -379,7 +379,7 @@
   "kind": null,
   "listed_deadline": "2026-12-10",
   "location": "Barcelona",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -397,7 +397,7 @@
   ],
   "source": "irb",
   "source_title": "Research Assistant (Ref. LAB/26/19)",
-  "status": "open",
+  "status": "closed",
   "title": "Research Assistant",
   "url": "https://recruitment.irbbarcelona.org/jobs/8770358-research-assistant-ref-lab-26-19"
  },

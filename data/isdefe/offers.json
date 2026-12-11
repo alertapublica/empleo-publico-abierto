@@ -3202,7 +3202,7 @@
  "2689": {
   "apply_url": "https://seleccionisdefe.es/registro-2689",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-11T05:07:28+00:00",
   "code": "2026-T00417 (2)",
   "company": "ISDEFE",
   "contract": null,
@@ -3219,7 +3219,7 @@
   "kind": null,
   "listed_deadline": "2026-12-10",
   "location": null,
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-12-02",
   "parent_ref": null,
   "place": null,
@@ -3237,7 +3237,7 @@
   ],
   "source": "isdefe",
   "source_title": "Analista de datos (2026-T00417) (2)",
-  "status": "open",
+  "status": "closed",
   "title": "Analista de datos",
   "url": "https://seleccionisdefe.es/convocatoria-2689"
  },
