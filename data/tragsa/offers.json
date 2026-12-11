@@ -35734,12 +35734,12 @@
  "58725": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=58725",
   "category": "Específica",
-  "closed_at": "2026-12-10T05:07:28+00:00",
+  "closed_at": null,
   "code": "58725",
   "company": "Tragsatec",
   "contract": null,
   "country": null,
-  "deadline": "2026-12-09",
+  "deadline": "2026-12-16",
   "deadline_rule": null,
   "deadline_time": "23:59",
   "department": "Asturias",
@@ -35749,10 +35749,10 @@
   "first_seen": "2026-11-25T11:37:26+00:00",
   "id": "tragsa:58725",
   "kind": "temporal",
-  "listed_deadline": "2026-12-09",
+  "listed_deadline": "2026-12-16",
   "location": "Comunidad de Asturias",
-  "missed_runs": 1,
-  "opens_on": "2026-11-25",
+  "missed_runs": 0,
+  "opens_on": "2026-12-11",
   "parent_ref": null,
   "place": "Oviedo",
   "portal_tries": 1,
@@ -35762,7 +35762,7 @@
   "region": "Asturias",
   "sections": [
    {
-    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 1 Graduado/a en Ingeniería o Ingeniero/a Técnico/a Agrícola o Forestal para realizar prácticas en el apoyo de la evaluación de datos SIGPAC, REA y CUE en Asturias.</p>",
+    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 1 Graduado/a en Ingeniería o Ingeniero/a Técnico/a Agrícola o Forestal para realizar prácticas en el apoyo de la evaluación de datos SIGPAC, REA y CUE en Asturias.<br/><br/>En relación al proceso publicado el pasado 25/11/2026 se amplía el plazo de recepción de candidaturas desde el 11/12/2026 hasta el 16/12/2026 a las 23:59 (hora peninsular).</p>",
     "level": 2,
     "title": "Proyecto/ Motivo contratación"
    },
@@ -35822,14 +35822,14 @@
     "title": "Otros Factores Meritorios"
    },
    {
-    "html": "<ul><li>Se ofrece:<br/>- Contrato de duración determinada estimada de 6 meses con posibilidad de prórroga por otros 6 meses, si procede. En caso de formalizarse un contrato en prácticas/formativo la titulación aportada por el candidato/a debe estar relacionada con las tareas del puesto ofertado, realizando actividades propias de la titulación a la que se vincula su contrato en prácticas permitiéndole obtener una práctica profesional adecuada al nivel de estudios cursados.<br/>- Jornada completa.<br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 25/11/2026 hasta el próximo 09/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 12 horas del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "html": "<ul><li>Se ofrece:<br/>- Contrato de duración determinada estimada de 6 meses con posibilidad de prórroga por otros 6 meses, si procede. En caso de formalizarse un contrato en prácticas/formativo la titulación aportada por el candidato/a debe estar relacionada con las tareas del puesto ofertado, realizando actividades propias de la titulación a la que se vincula su contrato en prácticas permitiéndole obtener una práctica profesional adecuada al nivel de estudios cursados.<br/>- Jornada completa.<br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 11/12/2026 hasta el próximo 16/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 12 horas del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
     "level": 2,
     "title": "Observaciones"
    }
   ],
   "source": "tragsa",
   "source_title": null,
-  "status": "closed",
+  "status": "open",
   "title": "Graduado/a o Ingeniero/a Técnico/a Agrícola o Forestal (prácticas) - Apoyo gestión SIGPAC, REA y CUE (Asturias)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=58725"
  },
@@ -49280,6 +49280,123 @@
   "status": "open",
   "title": "Ingeniería Agrónoma y/o Grado en Ingeniería Técnica + Máster Oficial en Ingeniería Agrónoma o Agronómica_Obras (Burgos)",
   "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=59019"
+ },
+ "59021": {
+  "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=59021",
+  "category": "Específica",
+  "closed_at": null,
+  "code": "59021",
+  "company": "Tragsatec",
+  "contract": null,
+  "country": null,
+  "deadline": "2026-12-28",
+  "deadline_rule": null,
+  "deadline_time": "23:59",
+  "department": "Pesca y Asuntos Marítimos",
+  "detail_ok": true,
+  "detail_version": 3,
+  "family": "Técnicos Titulados",
+  "first_seen": "2026-12-11T12:37:25+00:00",
+  "id": "tragsa:59021",
+  "kind": "temporal",
+  "listed_deadline": "2026-12-28",
+  "location": "Sede Madrid Tragsatec",
+  "missed_runs": 0,
+  "opens_on": "2026-12-11",
+  "parent_ref": null,
+  "place": "Madrid",
+  "portal_tries": 1,
+  "positions": 1,
+  "published_on": "2026-12-11",
+  "ref": "59021",
+  "region": "Comunidad de Madrid",
+  "sections": [
+   {
+    "html": "<p>Tecnologías y Servicios Agrarios, S.A., S.M.E., M.P., empresa filial del GRUPO TRAGSA, especializada en la realización de actividades de ingeniería, consultoría y asistencia técnica en materias agrícolas, ganadería, forestal y medioambiental, busca incorporar 1 Licenciado/a, Ingeniero/a o Graduado/a + Máster Oficial para prestar apoyo en actuaciones con herramientas GIS en el medio marino en la Comunidad de Madrid.</p>",
+    "level": 2,
+    "title": "Proyecto/ Motivo contratación"
+   },
+   {
+    "html": "<ul><li>Sede Madrid Tragsatec</li></ul>",
+    "level": 2,
+    "title": "Lugar de Trabajo"
+   },
+   {
+    "html": "<ul><li>Gestión, procesamiento y explotación de información documental y espacial sobre biodiversidad marina, para su integración en sistemas de información.</li><li>Análisis, definición de modelos de datos y parametrización necesaria para la integración de información en sistemas de información de biodiversidad.</li><li>Elaboración de cartografía y edición de información geográfica asociada a planes de gestión de espacios marinos protegidos y a planes de conservación y recuperación de especies marinas protegidas.</li><li>Mantenimiento y actualización de la aplicación de toma de datos en campo ArcGis Field Maps, y apoyo a personal de campo para la actualización y exportación de datos o generación de mapas para la elaboración de informes.</li></ul>",
+    "level": 2,
+    "title": "Funciones y Tareas"
+   },
+   {
+    "html": "<p>El cumplimiento de los requisitos y/o méritos deberá justificarse mediante la realización de pruebas de valoración y/o adjuntando la documentación necesaria en el apartado “Anexos” del cuestionario de inscripción. El Grupo Tragsa se reserva la facultad de solicitar en cualquier momento del proceso los documentos acreditativos de los datos consignados en la solicitud, así como de requerir la ampliación de la información contenida en el curriculum vitae, siempre que esta sea necesaria para la acreditación de los requisitos y/o méritos detallados en la vacante ofertada.</p>FormaciónTitulación<ul><li>Poseer la titulación de Licenciatura o Grado + Máster en Geografía; Grado en Ingeniería Geomática o Grado en Ingeniería Geomática y Topografía + Máster Oficial en Geomática o Ingeniería en Geodesia y Cartografía; Grado o Ingeniería Técnica + Máster Oficial en Ingeniería Industrial o Ingeniería Industrial; Grado en Ingeniería Ambiental + Máster Oficial en Ingeniería Ambiental, Grado o Ingeniería Técnica + Máster Oficial en Ingeniería de Montes o Ingeniería de Montes (Nivel 3 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades)</li></ul>Idiomas<ul><li>Inglés, Nivel Mínimo B2 (el nivel será verificado durante el transcurso del proceso de Selección).</li></ul>Experiencia Previa<ul><li>Al menos 1 año de experiencia académica y/o con contrato laboral en proyectos relacionados con la biodiversidad, ecología y/o restauración de ecosistemas</li><li>Al menos 1 año de experiencia académica y/o con contrato laboral en el manejo de herramientas GIS/SIG (Sistema de Información Geográfica) (Se comprobará en valoración técnica)</li><li>Al menos 6 meses de experiencia académica y/o con contrato laboral en el manejo de ArcGis Online/Enterprisse (Field Maps, Web AppBuilder, Dashboards) (Se comprobará en valoración técnica)</li></ul>Otros Requisitos Imprescindibles<ul><li>Disponibilidad para asistir a foros y/o congresos de forma puntual</li></ul>",
+    "level": 2,
+    "title": "Requisitos Específicos"
+   },
+   {
+    "html": "Titulación<ul><li>Poseer la titulación de Licenciatura o Grado + Máster en Geografía; Grado en Ingeniería Geomática o Grado en Ingeniería Geomática y Topografía + Máster Oficial en Geomática o Ingeniería en Geodesia y Cartografía; Grado o Ingeniería Técnica + Máster Oficial en Ingeniería Industrial o Ingeniería Industrial; Grado en Ingeniería Ambiental + Máster Oficial en Ingeniería Ambiental, Grado o Ingeniería Técnica + Máster Oficial en Ingeniería de Montes o Ingeniería de Montes (Nivel 3 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades)</li></ul>Idiomas<ul><li>Inglés, Nivel Mínimo B2 (el nivel será verificado durante el transcurso del proceso de Selección).</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Poseer la titulación de Licenciatura o Grado + Máster en Geografía; Grado en Ingeniería Geomática o Grado en Ingeniería Geomática y Topografía + Máster Oficial en Geomática o Ingeniería en Geodesia y Cartografía; Grado o Ingeniería Técnica + Máster Oficial en Ingeniería Industrial o Ingeniería Industrial; Grado en Ingeniería Ambiental + Máster Oficial en Ingeniería Ambiental, Grado o Ingeniería Técnica + Máster Oficial en Ingeniería de Montes o Ingeniería de Montes (Nivel 3 MECES) (titulación homologada en España o certificado de equivalencia emitido por la Secretaría General de Universidades)</li></ul>",
+    "level": 3,
+    "title": "Titulación"
+   },
+   {
+    "html": "<ul><li>Inglés, Nivel Mínimo B2 (el nivel será verificado durante el transcurso del proceso de Selección).</li></ul>",
+    "level": 3,
+    "title": "Idiomas"
+   },
+   {
+    "html": "<ul><li>Al menos 1 año de experiencia académica y/o con contrato laboral en proyectos relacionados con la biodiversidad, ecología y/o restauración de ecosistemas</li><li>Al menos 1 año de experiencia académica y/o con contrato laboral en el manejo de herramientas GIS/SIG (Sistema de Información Geográfica) (Se comprobará en valoración técnica)</li><li>Al menos 6 meses de experiencia académica y/o con contrato laboral en el manejo de ArcGis Online/Enterprisse (Field Maps, Web AppBuilder, Dashboards) (Se comprobará en valoración técnica)</li></ul>",
+    "level": 3,
+    "title": "Experiencia Previa"
+   },
+   {
+    "html": "<ul><li>Disponibilidad para asistir a foros y/o congresos de forma puntual</li></ul>",
+    "level": 3,
+    "title": "Otros Requisitos Imprescindibles"
+   },
+   {
+    "html": "FormaciónFormación Complementaria<ul><li>Formación complementaria de al menos 1500h en el medio marino, conservación y/o gestión de los ecosistemas marinos</li><li>Formación complementaria de al menos 50h en herramientas de GIS/SIG</li></ul>Idiomas<ul><li>Inglés Nivel: C1</li></ul>Experiencia Previa<ul><li>Desde 6 meses Hasta 1 año de experiencia en el uso de herramientas de GIS/SIG en tareas relacionadas con la conservación, biodiversidad y/o ecosistemas marinos (experiencia con contrato laboral) (se comprobará en valoración técnica)</li><li>Desde 6 meses Hasta 1 año de experiencia en proyectos y/o tareas relacionados con la conservación del medio marino (experiencia académica y/o con contrato laboral)</li></ul>Otros Factores Meritorios<ul><li>Conocimientos en herramientas de análisis de datos y/o automatización de tareas (R, PythonGIS) (Se comprobará en valoración técnica)</li></ul>",
+    "level": 2,
+    "title": "Méritos (Valorables)"
+   },
+   {
+    "html": "Formación Complementaria<ul><li>Formación complementaria de al menos 1500h en el medio marino, conservación y/o gestión de los ecosistemas marinos</li><li>Formación complementaria de al menos 50h en herramientas de GIS/SIG</li></ul>Idiomas<ul><li>Inglés Nivel: C1</li></ul>",
+    "level": 3,
+    "title": "Formación"
+   },
+   {
+    "html": "<ul><li>Formación complementaria de al menos 1500h en el medio marino, conservación y/o gestión de los ecosistemas marinos</li><li>Formación complementaria de al menos 50h en herramientas de GIS/SIG</li></ul>",
+    "level": 3,
+    "title": "Formación Complementaria"
+   },
+   {
+    "html": "<ul><li>Inglés Nivel: C1</li></ul>",
+    "level": 3,
+    "title": "Idiomas"
+   },
+   {
+    "html": "<ul><li>Desde 6 meses Hasta 1 año de experiencia en el uso de herramientas de GIS/SIG en tareas relacionadas con la conservación, biodiversidad y/o ecosistemas marinos (experiencia con contrato laboral) (se comprobará en valoración técnica)</li><li>Desde 6 meses Hasta 1 año de experiencia en proyectos y/o tareas relacionados con la conservación del medio marino (experiencia académica y/o con contrato laboral)</li></ul>",
+    "level": 3,
+    "title": "Experiencia Previa"
+   },
+   {
+    "html": "<ul><li>Conocimientos en herramientas de análisis de datos y/o automatización de tareas (R, PythonGIS) (Se comprobará en valoración técnica)</li></ul>",
+    "level": 3,
+    "title": "Otros Factores Meritorios"
+   },
+   {
+    "html": "<ul><li>Se ofrece:<br/><br/>- Contrato de duración determinada con una duración estimada de 29 meses, asociado a la ejecución del encargo detallado en la publicación para el plan de Recuperación, Transformación  y Resiliencia o con financiación  que provenga de Fondos de la Unión Europea.<br/><br/>- Jornada Completa <br/><br/><br/>El plazo de recepción de candidaturas estará abierto desde hoy día 11/12/2026 hasta el próximo 28/12/2026 a las 23:59 (hora peninsular).<br/><br/>No se admitirá ninguna solicitud que no llegue en el tiempo y forma explicitados en la convocatoria. En caso de dudas o problemas con la inscripción puede contactarnos a través del buzón de correo electrónico seleccion@tragsa.es, antes de las 23.59hs (hora peninsular) del penúltimo día laborable del plazo de recepción de candidaturas detallado en la oferta.<br/><br/>Los aspectos generales para la selección de personal eventual, de acuerdo al procedimiento ordinario en Grupo Tragsa, están publicados y accesibles en la web externa corporativa: https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Documents/bases-generales-ofertas-empleo-temporal.pdf</li></ul>",
+    "level": 2,
+    "title": "Observaciones"
+   }
+  ],
+  "source": "tragsa",
+  "source_title": null,
+  "status": "open",
+  "title": "Licenciado/a, Ingeniero/a o Graduado/a + Máster Oficial – GIS/Medio Marino (Madrid)",
+  "url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/ficha-oferta-empleo.aspx?tipo=FTG&jobid=59021"
  },
  "59023": {
   "apply_url": "https://www.tragsa.es/_layouts/15/GrupoTragsa/portal-empleo-acceso.aspx?jobid=59023",
