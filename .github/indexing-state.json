@@ -1,6 +1,6 @@
 {
  "dia": "2026-12-11",
- "enviados": 25,
+ "enviados": 35,
  "urls": {
   "https://alertapublica.es/ofertas/andalucia-694930/": {
    "acuse": "2026-12-03T05:43:14+00:00",
@@ -110,6 +110,11 @@
   "https://alertapublica.es/ofertas/bsm-1378831355/": {
    "acuse": "2026-11-29T09:30:41+00:00",
    "huella": "a5aa4fcad5e064441a422b12133e3feea08d9d6582db0d93c30193b96170f300",
+   "tipo": "URL_UPDATED"
+  },
+  "https://alertapublica.es/ofertas/bsm-1380645655/": {
+   "acuse": "2026-12-11T13:24:50+00:00",
+   "huella": "1be45ad2a2f593cace2024a54abf186ba53c1adcfd614b0d9588463c428e2723",
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/correos-1413479333/": {
@@ -263,14 +268,14 @@
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/navantia-1377759455/": {
-   "acuse": "2026-12-09T13:15:58+00:00",
+   "acuse": "2026-12-11T13:24:50+00:00",
    "huella": null,
-   "tipo": "URL_UPDATED"
+   "tipo": "URL_DELETED"
   },
   "https://alertapublica.es/ofertas/navantia-1377759555/": {
-   "acuse": "2026-12-09T13:15:58+00:00",
+   "acuse": "2026-12-11T13:24:50+00:00",
    "huella": null,
-   "tipo": "URL_UPDATED"
+   "tipo": "URL_DELETED"
   },
   "https://alertapublica.es/ofertas/navantia-1377759655/": {
    "acuse": "2026-12-11T12:48:06+00:00",
@@ -283,14 +288,14 @@
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/navantia-1377760155/": {
-   "acuse": "2026-12-09T13:15:58+00:00",
+   "acuse": "2026-12-11T13:24:50+00:00",
    "huella": null,
-   "tipo": "URL_UPDATED"
+   "tipo": "URL_DELETED"
   },
   "https://alertapublica.es/ofertas/navantia-1377760355/": {
-   "acuse": "2026-12-09T13:15:58+00:00",
+   "acuse": "2026-12-11T13:24:50+00:00",
    "huella": null,
-   "tipo": "URL_UPDATED"
+   "tipo": "URL_DELETED"
   },
   "https://alertapublica.es/ofertas/navantia-1377760555/": {
    "acuse": "2026-12-11T12:48:06+00:00",
@@ -298,9 +303,9 @@
    "tipo": "URL_DELETED"
   },
   "https://alertapublica.es/ofertas/navantia-1377760655/": {
-   "acuse": "2026-12-09T13:15:58+00:00",
+   "acuse": "2026-12-11T13:24:50+00:00",
    "huella": null,
-   "tipo": "URL_UPDATED"
+   "tipo": "URL_DELETED"
   },
   "https://alertapublica.es/ofertas/navantia-1377760955/": {
    "acuse": "2026-12-11T12:48:06+00:00",
@@ -318,9 +323,9 @@
    "tipo": "URL_DELETED"
   },
   "https://alertapublica.es/ofertas/navantia-1377761355/": {
-   "acuse": "2026-12-09T13:15:58+00:00",
+   "acuse": "2026-12-11T13:24:50+00:00",
    "huella": null,
-   "tipo": "URL_UPDATED"
+   "tipo": "URL_DELETED"
   },
   "https://alertapublica.es/ofertas/navantia-1377761955/": {
    "acuse": "2026-12-10T05:15:48+00:00",
@@ -383,9 +388,9 @@
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/navantia-1377768755/": {
-   "acuse": "2026-12-09T13:15:59+00:00",
+   "acuse": "2026-12-11T13:24:50+00:00",
    "huella": null,
-   "tipo": "URL_UPDATED"
+   "tipo": "URL_DELETED"
   },
   "https://alertapublica.es/ofertas/navantia-1377814355/": {
    "acuse": "2026-12-10T05:15:49+00:00",
@@ -1332,6 +1337,11 @@
    "huella": null,
    "tipo": "URL_DELETED"
   },
+  "https://alertapublica.es/ofertas/tragsa-58573/": {
+   "acuse": "2026-12-11T13:24:50+00:00",
+   "huella": "25648fd0166db0795b86f59b12eae6baabfd15e16a31e0ab4dca5d065b7a27af",
+   "tipo": "URL_UPDATED"
+  },
   "https://alertapublica.es/ofertas/tragsa-58578/": {
    "acuse": "2026-12-10T05:15:42+00:00",
    "huella": null,
@@ -1513,9 +1523,9 @@
    "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/tragsa-58693/": {
-   "acuse": "2026-12-06T07:14:53+00:00",
-   "huella": null,
-   "tipo": "URL_DELETED"
+   "acuse": "2026-12-11T13:24:50+00:00",
+   "huella": "63c8c32f738d38aec7742dd9e44f1e5cb90672ca2eca571148656173e82c054c",
+   "tipo": "URL_UPDATED"
   },
   "https://alertapublica.es/ofertas/tragsa-58697/": {
    "acuse": "2026-12-07T07:44:51+00:00",
