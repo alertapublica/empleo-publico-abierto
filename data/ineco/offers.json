@@ -13270,7 +13270,7 @@
  "3375685": {
   "apply_url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3375685",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-12T13:07:25+00:00",
   "code": "29061",
   "company": "Ineco",
   "contract": null,
@@ -13287,7 +13287,7 @@
   "kind": "beca",
   "listed_deadline": null,
   "location": "Madrid",
-  "missed_runs": 2,
+  "missed_runs": 3,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -13325,7 +13325,7 @@
   ],
   "source": "ineco",
   "source_title": "29061 - Becario/a de Ingenieria Industrial especialidad eléctrica o electrónica",
-  "status": "open",
+  "status": "closed",
   "title": "Becario/a de Ingenieria Industrial especialidad eléctrica o electrónica",
   "url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3375685"
  },
@@ -15378,7 +15378,7 @@
  "3383606": {
   "apply_url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3383606",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-12T13:07:25+00:00",
   "code": "29010",
   "company": "Ineco",
   "contract": null,
@@ -15395,7 +15395,7 @@
   "kind": null,
   "listed_deadline": null,
   "location": "Ourense",
-  "missed_runs": 2,
+  "missed_runs": 3,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -15433,7 +15433,7 @@
   ],
   "source": "ineco",
   "source_title": "29010 - Asistente cambiadores de ancho",
-  "status": "open",
+  "status": "closed",
   "title": "Asistente cambiadores de ancho",
   "url": "https://ineco.epreselec.com/Ofertas/Ofertas.aspx?Id_Oferta=3383606"
  },

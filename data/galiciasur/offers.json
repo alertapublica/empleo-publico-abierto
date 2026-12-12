@@ -201,7 +201,7 @@
  "318": {
   "apply_url": "https://empleo.fundacionbiomedica.es/ofertastrabajo/inscripciones/318",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-12T13:07:25+00:00",
   "code": "27/26",
   "company": "Fundación Pública Galega de Investigación Biomédica Galicia Sur",
   "contract": null,
@@ -218,7 +218,7 @@
   "kind": null,
   "listed_deadline": "2026-12-11",
   "location": "Galicia",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-30",
   "parent_ref": null,
   "place": null,
@@ -261,7 +261,7 @@
   ],
   "source": "galiciasur",
   "source_title": "1.1.3.- Investigador/a R2- B (REF: 27/26)",
-  "status": "open",
+  "status": "closed",
   "title": "1.1.3.- Investigador/a R2- B · \"INVESTIGACIÓN TRASLACIONAL EN BIOMARCADORES EN ONCOLOGÍA DIGESTIVA\"",
   "url": "https://empleo.fundacionbiomedica.es/ofertastrabajo/inscripciones/318"
  }
