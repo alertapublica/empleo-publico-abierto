@@ -508,7 +508,7 @@
  "3611": {
   "apply_url": "https://www.uji.es/seu/info-adm/tao/convocatoriesRH?pConv=3611&pConcurso=1&pCategoria=14",
   "category": "Personal tecnòleg o gestor superior",
-  "closed_at": null,
+  "closed_at": "2026-12-12T07:07:32+00:00",
   "code": "23231",
   "company": "Universitat Jaume I",
   "contract": null,
@@ -525,7 +525,7 @@
   "kind": null,
   "listed_deadline": "2026-12-11",
   "location": "Castelló de la Plana",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-27",
   "parent_ref": null,
   "place": null,
@@ -544,7 +544,7 @@
   ],
   "source": "uji",
   "source_title": "23231 plaça de personal tecnòleg o gestor superior per col·laborar en el projecte d’investigació: “26I186 AVALUACIÓ DE L'IMPACTE EN SALUT NEUROCOGNITIVA... (NAMASTE)”, dirigit per Juana María Delgado Saborit de la Unitat Predepartamental de Medicina. Grup d’investigació: Epidemiologia Perinatal, Salut Ambiental i Investigació Clínica",
-  "status": "open",
+  "status": "closed",
   "title": "Personal tecnòleg o gestor superior · 26I186 Avaluació de l'impacte en salut neurocognitiva... (NAMASTE)",
   "url": "https://www.uji.es/seu/info-adm/tao/convocatoriesRH?pConv=3611&pConcurso=1&pCategoria=14"
  },

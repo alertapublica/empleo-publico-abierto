@@ -35,7 +35,7 @@
  "C76/26": {
   "apply_url": "https://www.irycis.org/media/upload/arxius/Documentacion/Convocatorias/2026/76%2026%20CONVOCATORIA%20plazo%20ampliado.pdf",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-12T07:07:32+00:00",
   "code": "C76/26",
   "company": "Fundación para la Investigación Biomédica del Hospital Universitario Ramón y Cajal",
   "contract": null,
@@ -52,7 +52,7 @@
   "kind": null,
   "listed_deadline": "2026-12-11",
   "location": "Madrid",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-16",
   "parent_ref": null,
   "place": null,
@@ -64,7 +64,7 @@
   "sections": [],
   "source": "irycis",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Grado o licenciatura en Derecho, Administración y Dirección de Empresas, Ciencias Económicas, Gestión y Administración Pública o titulaciones afines. Máster Universitario.",
   "url": "https://www.irycis.org/media/upload/arxius/Documentacion/Convocatorias/2026/76%2026%20CONVOCATORIA%20plazo%20ampliado.pdf"
  },

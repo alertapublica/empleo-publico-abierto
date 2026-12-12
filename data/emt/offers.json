@@ -152,7 +152,7 @@
  "Convocatoria-1-plazaJefe-a-de-Division-Subdireccio": {
   "apply_url": "https://www.emtmadrid.es/Elementos-Cabecera/Enlaces-Pie-vertical/EMPRESA/Empleo/Convocatoria-1-plazaJefe-a-de-Division-Subdireccio.aspx",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-12T07:07:32+00:00",
   "code": null,
   "company": "EMT Madrid",
   "contract": null,
@@ -167,7 +167,7 @@
   "kind": null,
   "listed_deadline": "2026-12-11",
   "location": "Madrid",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-07-18",
   "parent_ref": null,
   "place": null,
@@ -195,7 +195,7 @@
   ],
   "source": "emt",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Convocatoria 1 plaza Jefe/a de División PRL y Salud Laboral Recursos Humanos",
   "url": "https://www.emtmadrid.es/Elementos-Cabecera/Enlaces-Pie-vertical/EMPRESA/Empleo/Convocatoria-1-plazaJefe-a-de-Division-Subdireccio.aspx"
  },

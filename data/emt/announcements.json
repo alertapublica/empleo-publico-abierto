@@ -2441,6 +2441,24 @@
   "url": "https://www.emtmadrid.es/getattachment/60e620d8-7dcf-4899-8227-a40dfe960ec0/9-Solicitud-devolucion-tasas-05-12-2024.aspx",
   "via": "otro"
  },
+ "emt:b33c1ea2b080": {
+  "access": null,
+  "apply_url": null,
+  "contract": null,
+  "date": "2026-07-17",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-12-12T07:07:32+00:00",
+  "location": null,
+  "process": "Convocatoria 1 plaza Jefe/a de División PRL y Salud Laboral Recursos Humanos",
+  "process_url": "https://www.emtmadrid.es/Elementos-Cabecera/Enlaces-Pie-vertical/EMPRESA/Empleo/Convocatoria-1-plazaJefe-a-de-Division-Subdireccio.aspx",
+  "source": "emt",
+  "state": "finalizado",
+  "system": null,
+  "title": "1. Bases convocatoria 17-07-2026",
+  "url": "https://www.emtmadrid.es/getattachment/62f07d50-348d-41c9-9427-ef6806ddf9f4/20260717-JL003-01-Bases-Convocatoria.aspx",
+  "via": "otro"
+ },
  "emt:b47dc5867748": {
   "access": null,
   "apply_url": null,
@@ -2952,6 +2970,24 @@
   "system": null,
   "title": "8. Solicitud devolución tasas 28-05-2026",
   "url": "https://www.emtmadrid.es/getattachment/9700a733-d04e-49f5-b714-87b228679751/20260528-AB005-08-Solicitud-Devolucion-Tasas.aspx",
+  "via": "otro"
+ },
+ "emt:cfd2ba9a06be": {
+  "access": null,
+  "apply_url": null,
+  "contract": null,
+  "date": "2026-12-11",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-12-12T07:07:32+00:00",
+  "location": null,
+  "process": "Convocatoria 1 plaza Jefe/a de División PRL y Salud Laboral Recursos Humanos",
+  "process_url": "https://www.emtmadrid.es/Elementos-Cabecera/Enlaces-Pie-vertical/EMPRESA/Empleo/Convocatoria-1-plazaJefe-a-de-Division-Subdireccio.aspx",
+  "source": "emt",
+  "state": "finalizado",
+  "system": null,
+  "title": "2. Finalización convocatoria 11-12-2026",
+  "url": "https://www.emtmadrid.es/getattachment/d7b5fbc7-52d7-4823-9d02-bac09d81851b/20261211-JL003-02-Finalizacion-Convocatoria.aspx",
   "via": "otro"
  },
  "emt:d1f8b33de9f7": {

@@ -59,5 +59,10 @@
   "before": "2026-12-31",
   "kind": "deadline_changed",
   "offer": "emt:Convocatoria-1-plazaJefe-a-de-Division-Subdireccio"
+ },
+ {
+  "at": "2026-12-12T07:07:32+00:00",
+  "kind": "closed",
+  "offer": "emt:Convocatoria-1-plazaJefe-a-de-Division-Subdireccio"
  }
 ]

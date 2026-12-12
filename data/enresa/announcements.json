@@ -459,7 +459,7 @@
   "process": "Personal titulado en el departamento de inversiones financieras (DO-DE-26-041)",
   "process_url": "https://www.enresa.es/esp/empleo",
   "source": "enresa",
-  "state": "curso",
+  "state": "finalizado",
   "system": null,
   "title": "Plazo de candidaturas cerrado. Proceso en curso.",
   "url": "https://www.enresa.es/documentos/Convocatoria_externa_P._Titulado_Inversiones_Financieras.pdf",
@@ -483,6 +483,24 @@
   "system": null,
   "title": "Plazo de candidaturas cerrado. Proceso en curso.",
   "url": "https://www.enresa.es/documentos/Convocatoria_Externa_P._Titulado_Depto._Logistica.pdf",
+  "via": "otro"
+ },
+ "enresa:c72206c774c7": {
+  "access": "libre",
+  "apply_url": null,
+  "contract": "indefinido",
+  "date": "2026-12-11",
+  "deadline": null,
+  "deadline_time": null,
+  "first_seen": "2026-12-12T07:07:32+00:00",
+  "location": null,
+  "process": "Personal titulado en el departamento de inversiones financieras (DO-DE-26-041)",
+  "process_url": "https://www.enresa.es/esp/empleo",
+  "source": "enresa",
+  "state": "finalizado",
+  "system": null,
+  "title": "Proceso finalizado",
+  "url": "https://www.enresa.es/documentos/Convocatoria_externa_P._Titulado_Inversiones_Financieras.pdf",
   "via": "otro"
  },
  "enresa:cef6f07d4e9a": {

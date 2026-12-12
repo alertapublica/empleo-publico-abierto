@@ -3244,7 +3244,7 @@
  "2690": {
   "apply_url": "https://seleccionisdefe.es/registro-2690",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-12T07:07:32+00:00",
   "code": "2025-T00330 (12)",
   "company": "ISDEFE",
   "contract": null,
@@ -3261,7 +3261,7 @@
   "kind": null,
   "listed_deadline": "2026-12-11",
   "location": null,
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-12-03",
   "parent_ref": null,
   "place": null,
@@ -3279,7 +3279,7 @@
   ],
   "source": "isdefe",
   "source_title": "Consultor/a TIC (2025-T00330) (12)",
-  "status": "open",
+  "status": "closed",
   "title": "Consultor/a TIC",
   "url": "https://seleccionisdefe.es/convocatoria-2690"
  },

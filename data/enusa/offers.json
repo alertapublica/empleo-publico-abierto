@@ -38,7 +38,7 @@
  "861-OPTAYM": {
   "apply_url": "https://www.enusa.es/trabaja-con-nosotros/",
   "category": null,
-  "closed_at": null,
+  "closed_at": "2026-12-12T07:07:32+00:00",
   "code": "861-OPTAYM",
   "company": "Enusa",
   "contract": null,
@@ -55,7 +55,7 @@
   "kind": "indefinido",
   "listed_deadline": "2026-12-11",
   "location": "Saelices El Chico (Salamanca)",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": null,
   "parent_ref": null,
   "place": null,
@@ -73,7 +73,7 @@
   ],
   "source": "enusa",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "OPERARIO/A TRATAMIENTO AGUAS, ING PLANTA Y MANTEN- MECA",
   "url": "https://www.enusa.es/trabaja-con-nosotros/"
  },

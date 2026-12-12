@@ -1343,7 +1343,7 @@
  "2026-pi98": {
   "apply_url": "https://ssp.ua.es/es/selecinvest/03-personal-investigador/2026/pi98/convocatoria-i-pi-98-26.html",
   "category": "Investigador/a Colaborador/a",
-  "closed_at": null,
+  "closed_at": "2026-12-12T07:07:32+00:00",
   "code": "I-PI 98-26",
   "company": "Universidad de Alicante",
   "contract": "contratación indefinida",
@@ -1360,7 +1360,7 @@
   "kind": "indefinido",
   "listed_deadline": "2026-12-11",
   "location": "Comunitat Valenciana",
-  "missed_runs": 0,
+  "missed_runs": 1,
   "opens_on": "2026-11-27",
   "parent_ref": null,
   "place": null,
@@ -1388,7 +1388,7 @@
   ],
   "source": "ua",
   "source_title": null,
-  "status": "open",
+  "status": "closed",
   "title": "Personal investigador colaborador para colaborar con la línea de investigación financiada «Investigación para eliminación de contaminantes emergentes en depuradoras»",
   "url": "https://ssp.ua.es/es/selecinvest/03-personal-investigador/2026/pi98/convocatoria-i-pi-98-26.html"
  },
